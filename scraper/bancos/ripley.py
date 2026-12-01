@@ -33,17 +33,23 @@ SECCION_RUBRO = {
 
 
 def _call(s, path: str, data: dict | None = None, method: str = "POST"):
-    r = s.post(API, data=data or {}, timeout=common.TIMEOUT, headers={
-        "x-path-api": path,
-        "x-method-api": method,
-        "content-type": "application/x-www-form-urlencoded",
-        "accept": "application/json, text/plain, */*",
-        "referer": SITIO,
-        "origin": "https://www.bancoripley.cl",
-    })
-    r.raise_for_status()
-    j = r.json()
-    return j.get("data") or []
+    """El proxy reenvía con el método de `x-method-api`; Ripley cambia a veces qué endpoint
+    acepta POST o GET, así que si uno falla se prueba con el otro."""
+    ultimo = None
+    for m in (method, "GET" if method == "POST" else "POST"):
+        r = s.post(API, data=data or {}, timeout=common.TIMEOUT, headers={
+            "x-path-api": path,
+            "x-method-api": m,
+            "content-type": "application/x-www-form-urlencoded",
+            "accept": "application/json, text/plain, */*",
+            "referer": SITIO,
+            "origin": "https://www.bancoripley.cl",
+        })
+        if r.ok and "application/json" in r.headers.get("content-type", ""):
+            return r.json().get("data") or []
+        ultimo = r
+    ultimo.raise_for_status()
+    raise RuntimeError(f"Ripley respondió {ultimo.status_code} sin datos para {path}")
 
 
 def _v(params: dict, key: str) -> str:
@@ -128,11 +134,19 @@ def scrape() -> list[dict]:
             continue
         page, route = sec.get("page"), sec.get("route") or ""
         time.sleep(0.3)
-        if sec.get("isCreate"):
-            beneficios = _call(s, "/api/sp/beneficios/get-active-beneficio", {"idSection": page})
-        else:
-            cajas = _call(s, "/api/sp/beneficios/get-activeBox-beneficio", {"idSection": page})
-            beneficios = [i for c in cajas if (c.get("config") or {}).get("active", True) for i in c.get("items") or []]
+        # Desde dic-2026 la API identifica la sección por su ruta ("restofans"); antes, por "page"
+        beneficios = []
+        for clave in [x for x in (route, page) if x]:
+            try:
+                if sec.get("isCreate"):
+                    beneficios = _call(s, "/api/sp/beneficios/get-active-beneficio", {"idSection": clave})
+                else:
+                    cajas = _call(s, "/api/sp/beneficios/get-activeBox-beneficio", {"idSection": clave})
+                    beneficios = [i for c in cajas if (c.get("config") or {}).get("active", True) for i in c.get("items") or []]
+            except Exception:  # noqa: BLE001
+                beneficios = []
+            if beneficios:
+                break
         for b in beneficios:
             cfg, p = b.get("config") or {}, b.get("params") or {}
             if not cfg.get("active", True) or cfg.get("id") in vistos:
