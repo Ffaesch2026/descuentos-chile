@@ -166,8 +166,9 @@ def main() -> int:
         region = (a.region or "").strip().upper() or ("CL" if rubro in ("combustible", "cumpleanos") else "RM")
         tareas = [{"rubro": rubro, "region": region}]
     else:
-        cal = json.loads(CALENDARIO.read_text("utf-8"))["publicaciones"]
-        tareas = [p for p in cal if p.get("activo") and int(p["dia"]) == hoy.day]
+        calj = json.loads(CALENDARIO.read_text("utf-8"))
+        ajuste = int(calj.get("ajuste_dias", {}).get(f"{hoy:%Y-%m}", 0))
+        tareas = [p for p in calj["publicaciones"] if p.get("activo") and int(p["dia"]) + ajuste == hoy.day]
     if not tareas:
         print(f"Nada que publicar el {hoy:%d-%m-%Y}.")
         return 0
