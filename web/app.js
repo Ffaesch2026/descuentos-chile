@@ -3,6 +3,7 @@ const DAYS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
 const MONTHS = ["Enero","Febrero","Marzo","Abril","Mayo","Junio","Julio","Agosto","Septiembre","Octubre","Noviembre","Diciembre"];
 const CATS = {
   restaurantes: ["Restaurantes", "--r-food"],
+  cafeterias: ["Cafeterías y heladerías", "--r-cafe"],
   supermercados: ["Supermercados", "--r-super"],
   combustible: ["Combustible", "--r-fuel"],
   farmacias: ["Salud y farmacias", "--r-pharma"],

@@ -22,6 +22,7 @@ TIMEOUT = 30
 
 RUBROS = {
     "restaurantes": "Restaurantes",
+    "cafeterias": "Cafeterías y heladerías",
     "supermercados": "Supermercados",
     "combustible": "Combustible",
     "farmacias": "Salud y farmacias",
@@ -121,12 +122,25 @@ _COMBUSTIBLE_RX = re.compile(r"(?<![a-z])(combustible|bencina|copec|shell|aramco
 _POR_LITRO_RX = re.compile(r"(por|/|x)\s*(litro|lt)\b")
 
 
+_CAFE_RX = re.compile(r"(?<![a-z])(cafe|cafes|cafeteria|cafeterias|coffee|heladeria|heladerias|helado|helados|gelato|"
+                      r"gelateria|starbucks|juan valdez|dunkin|barista|tostaduria)(?![a-z])|(?<![a-z])(caff|cafeta|tucafe)")
+_NO_CAFE_RX = re.compile(r"(?<![a-z])(restaurant|restaurante|restoran|bistro|bar|cocina|parrilla|sushi|pizzeria)(?![a-z])")
+
+
+def es_cafeteria(comercio: str) -> bool:
+    """Cafeterías y heladerías (por el nombre del comercio); no los restaurantes que también son café."""
+    n = sin_tildes(comercio or "").lower()
+    return bool(_CAFE_RX.search(n)) and not _NO_CAFE_RX.search(n)
+
+
 def _rubro_final(rubro: str | None, comercio: str, titulo: str, descripcion: str) -> str:
     """Rubro del banco si lo informa, si no el deducido; con dos correcciones para Combustible:
     un descuento "por litro" de una bencinera es Combustible aunque el banco lo ponga en otro
     rubro, y Combustible exige que el comercio o el título hablen de combustible
     (mantenciones o arriendo de autos no lo son)."""
     r = rubro if rubro in RUBROS else adivinar_rubro(comercio, titulo, descripcion)
+    if r == "restaurantes" and es_cafeteria(comercio):
+        return "cafeterias"
     ct = sin_tildes(f"{comercio} {titulo}").lower()
     # Los bancos usan "Vestuario/Hogar" u "Otros" como categoría amplia: si el nombre del comercio
     # indica claramente otro rubro (un cine, una boletería, una farmacia...), gana el nombre

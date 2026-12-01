@@ -27,7 +27,7 @@ MAX_IMAGENES = 10           # límite de un carrusel de Instagram
 
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
-RUBROS = {"restaurantes": "Restaurantes", "supermercados": "Supermercados", "combustible": "Combustible",
+RUBROS = {"restaurantes": "Restaurantes", "cafeterias": "Cafeterías y heladerías", "supermercados": "Supermercados", "combustible": "Combustible",
           "farmacias": "Salud y farmacias", "viajes": "Viajes y transporte", "entretencion": "Entretención",
           "vestuario": "Vestuario y hogar", "delivery": "Delivery", "otros": "Otros"}
 # Mismo orden, nombre y color que la web
@@ -44,7 +44,7 @@ HASHTAG_REGION = {"AP": "arica", "TA": "iquique", "AN": "antofagasta", "AT": "co
                   "VS": "valparaiso", "RM": "santiago", "LI": "rancagua", "ML": "talca", "NB": "chillan",
                   "BI": "concepcion", "AR": "temuco", "LR": "valdivia", "LL": "puertomontt", "AI": "coyhaique",
                   "MA": "puntaarenas"}
-EMOJI = {"restaurantes": "🍽️", "supermercados": "🛒", "combustible": "⛽", "farmacias": "💊", "viajes": "✈️",
+EMOJI = {"restaurantes": "🍽️", "cafeterias": "☕", "supermercados": "🛒", "combustible": "⛽", "farmacias": "💊", "viajes": "✈️",
          "entretencion": "🎬", "vestuario": "🛍️", "delivery": "🛵", "otros": "💳"}
 DSHORT = ["LUN", "MAR", "MIÉ", "JUE", "VIE", "SÁB", "DOM"]
 TIPOS = {"credito": "Crédito", "debito": "Débito", "prepago": "Prepago"}
@@ -197,6 +197,7 @@ body{width:1080px;height:1350px;background:var(--fondo);color:var(--tinta);font-
 .top{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:5px solid var(--tinta);padding-bottom:18px;margin-bottom:22px}
 .top h2{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:46px;letter-spacing:-.02em;line-height:1}
 .top h2 small{display:block;font-family:'Instrument Sans';font-weight:600;font-size:22px;letter-spacing:.1em;text-transform:uppercase;color:var(--etiqueta);margin-bottom:8px}
+.top h2.largo{font-size:36px}
 .top .pg{font-size:24px;font-weight:600;color:var(--suave)}
 .cols{flex:1;display:grid;grid-template-columns:1fr 1fr;gap:22px;align-content:start}
 .col{display:flex;flex-direction:column;gap:14px}
@@ -452,6 +453,41 @@ def _tema(iconos, grande, extra_portada="", franja=None):
     return deco
 
 
+# ---- Ilustración propia de algunos rubros (línea blanca, en la portada y el cierre) ----
+def _taza(x, y, r, op=.85):
+    """Taza de café con plato y vapor."""
+    return _g(f'<path d="M{x - r} {y - r * .45:.0f} h{r * 2} v{r * .55:.0f} q0 {r * .95:.0f} {-r} {r * .95:.0f} q{-r} 0 {-r} {-r * .95:.0f} z"/>'
+              f'<path d="M{x + r} {y - r * .25:.0f} q{r * .55:.0f} 0 {r * .55:.0f} {r * .35:.0f} q0 {r * .35:.0f} {-r * .55:.0f} {r * .35:.0f}"/>'
+              f'<path d="M{x - r * 1.45:.0f} {y + r * 1.15:.0f} h{r * 2.9:.0f}"/>'
+              + "".join(f'<path d="M{x + dx * r:.0f} {y - r * .7:.0f} q{-r * .25:.0f} {-r * .3:.0f} 0 {-r * .6:.0f} q{r * .25:.0f} {-r * .3:.0f} 0 {-r * .6:.0f}"/>'
+                        for dx in (-.45, 0, .45)), op, 5)
+
+
+def _cono(x, y, r, op=.85):
+    """Cono de helado de dos bolas."""
+    return _g(f'<path d="M{x - r * .7:.0f} {y} L{x} {y + r * 1.7:.0f} L{x + r * .7:.0f} {y} z"/>'
+              f'<path d="M{x - r * .45:.0f} {y + r * .45:.0f} l{r * .7:.0f} {r * .55:.0f} M{x + r * .45:.0f} {y + r * .45:.0f} l{-r * .7:.0f} {r * .55:.0f}"/>'
+              f'<path d="M{x - r * .8:.0f} {y} q{-r * .1:.0f} {-r * .75:.0f} {r * .8:.0f} {-r * .75:.0f} q{r * .9:.0f} 0 {r * .8:.0f} {r * .75:.0f}"/>'
+              f'<path d="M{x - r * .6:.0f} {y - r * .7:.0f} q{-r * .05:.0f} {-r * .7:.0f} {r * .6:.0f} {-r * .7:.0f} q{r * .65:.0f} 0 {r * .6:.0f} {r * .7:.0f}"/>', op, 5)
+
+
+def _grano(x, y, r, op=.6, rot=30):
+    return _g(f'<g transform="rotate({rot} {x} {y})"><ellipse cx="{x}" cy="{y}" rx="{r * .7:.0f}" ry="{r}"/>'
+              f'<path d="M{x} {y - r * .9:.0f} q{-r * .35:.0f} {r * .9:.0f} 0 {r * 1.8:.0f}"/></g>', op, 3.5)
+
+
+def _ilus_cafeterias(tipo: str) -> str:
+    if tipo == "portada":
+        return _taza(820, 590, 56) + _cono(970, 540, 42) + _grano(720, 500, 13) + _grano(1015, 680, 11, .5, -20)
+    if tipo == "cierre":
+        return _taza(800, 820, 56, .7) + _cono(960, 770, 42, .7)
+    return ""
+
+
+ILUSTRACION_RUBRO = {"cafeterias": _ilus_cafeterias}
+RUBRO_ACTUAL = ""
+
+
 DECORACION_MES = {
     1: _tema([_sol, _ola], _sol),                                # enero: verano
     2: _tema([_corazon, _sol], _corazon),                        # febrero: San Valentín y vacaciones
@@ -472,6 +508,13 @@ def pagina(cuerpo: str) -> str:
     t = TEMAS_MES.get(MES_TEMA, _BASE)
     variables = ":root{" + ";".join(f"--{k}:{v}" for k, v in t.items()) + "}"
     deco = DECORACION_MES.get(MES_TEMA)
+    ilus = ILUSTRACION_RUBRO.get(RUBRO_ACTUAL)
+    if ilus:
+        import re as _re
+        tipo_i = "cierre" if 'class="slide cover end"' in cuerpo else "portada" if 'class="slide cover"' in cuerpo else "tabla"
+        el = ilus(tipo_i)
+        if el:
+            cuerpo = _re.sub(r'(<div class="slide[^"]*">)', lambda m: m.group(1) + f'<svg class="deco" viewBox="0 0 {W} {H}">{el}</svg>', cuerpo, count=1)
     if deco:
         import re as _re
         tipo = "cierre" if 'class="slide cover end"' in cuerpo else "portada" if 'class="slide cover"' in cuerpo else "tabla"
@@ -518,7 +561,7 @@ def html_tabla(cols, sel_tipos, titulo, sub, n, total):
                 f'{"".join(partes)}</div>')
     columnas = "".join(f'<div class="col">{"".join(bloque(*b) for b in col)}</div>' for col in cols)
     return pagina(f"""<div class="slide">
-  <div class="top"><h2><small>{e(sub)}</small>{e(titulo)}</h2><span class="pg">{n}/{total}</span></div>
+  <div class="top"><h2{' class="largo"' if len(titulo) > 40 else ''}><small>{e(sub)}</small>{e(titulo)}</h2><span class="pg">{n}/{total}</span></div>
   <div class="cols">{columnas}</div>
   <div class="foot"><b>{CUENTA}</b><span>Revisa topes y condiciones en el sitio de cada banco</span></div>
 </div>""")
@@ -833,7 +876,7 @@ def html_tabla_regiones(cols, titulo, sub, n, total):
                 f'{filas_html}</div>')
     columnas = "".join(f'<div class="col">{"".join(bloque(*b) for b in col)}</div>' for col in cols)
     return pagina(f"""<style>{CSS_REG}</style><div class="slide">
-  <div class="top"><h2><small>{e(sub)}</small>{e(titulo)}</h2><span class="pg">{n}/{total}</span></div>
+  <div class="top"><h2{' class="largo"' if len(titulo) > 40 else ''}><small>{e(sub)}</small>{e(titulo)}</h2><span class="pg">{n}/{total}</span></div>
   <div class="cols">{columnas}</div>
   <div class="foot"><b>{CUENTA}</b><span>Revisa en el sitio de tu banco qué locales aplican</span></div>
 </div>""")
@@ -907,8 +950,9 @@ def main():
 
     data = json.loads(DATA.read_text("utf-8"))
     gen = datetime.fromisoformat(data["generado"])
-    global MES_TEMA
+    global MES_TEMA, RUBRO_ACTUAL
     MES_TEMA = a.mes_color or gen.month
+    RUBRO_ACTUAL = a.rubro
     # Bancos que no se actualizaron este mes (p. ej. Santander o BancoEstado si no corrió el
     # computador local) se dejan fuera: no se publican descuentos de un mes anterior
     mes = data["generado"][:7]
