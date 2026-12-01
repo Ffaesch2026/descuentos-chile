@@ -88,3 +88,5 @@ Eso instala lo necesario, programa una tarea de Windows (todos los días a las 9
 3. Probar con `python -m scraper.run <id>`.
 
 Este proyecto no está afiliado a ningún banco. Los datos provienen de los sitios públicos de cada institución; revisa siempre las condiciones oficiales.
+
+> Reglas y decisiones del proyecto (para Claude y para mantenerlo): ver [CLAUDE.md](CLAUDE.md).
