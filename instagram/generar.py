@@ -103,7 +103,9 @@ def grupo_tarjetas(d: dict) -> tuple[int, str]:
 def nombre_comercio(d: dict) -> str:
     """Nombre limpio para mostrar ("Shell Dcto Combustible" -> "Shell")."""
     import re as _re
-    return _re.sub(r"\s*(dcto\.?|descuento)\s+(en\s+)?combustible\s*$", "", d["comercio"], flags=_re.I).strip() or d["comercio"]
+    import html as _html
+    c = _html.unescape(_html.unescape(d["comercio"]))  # algunos bancos envían "Ciro&#39;s"
+    return _re.sub(r"\s*(dcto\.?|descuento)\s+(en\s+)?combustible\s*$", "", c, flags=_re.I).strip() or c
 
 
 def valor(d: dict) -> tuple[str, float] | None:

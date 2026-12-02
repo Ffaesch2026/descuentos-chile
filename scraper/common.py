@@ -53,7 +53,8 @@ def sin_tildes(s: str) -> str:
 
 
 def limpiar(s: str | None) -> str:
-    return re.sub(r"\s+", " ", s or "").strip()
+    import html as _html
+    return re.sub(r"\s+", " ", _html.unescape(s or "")).strip()
 
 
 def _kw_regex(kw: str) -> re.Pattern:
