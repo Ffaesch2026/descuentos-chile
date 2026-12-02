@@ -127,6 +127,35 @@ def valor(d: dict) -> tuple[str, float] | None:
     return None
 
 
+def _cadena(comercio: str) -> str:
+    """Nombre sin la sucursal: "La Cabrera - Las Condes" -> "la cabrera"."""
+    import re as _re
+    return _re.split(r"\s+[-–]\s+", comercio.strip().lower())[0]
+
+
+def _top_variado(items: list, n: int) -> list:
+    """Los n de mayor %; entre empates se alterna el día de la semana (si no, cuando hay muchos
+    50% del mismo banco salían solo lunes y martes)."""
+    import itertools
+    elegidos = []
+    for _, grupo in itertools.groupby(sorted(items, key=lambda d: -d["_orden"]), key=lambda d: d["_orden"]):
+        grupo = list(grupo)
+        por_dia = {}
+        for d in sorted(grupo, key=lambda d: d["comercio"].lower()):
+            por_dia.setdefault(min(d["dias"]) if d["dias"] else 9, []).append(d)
+        colas = [por_dia[k] for k in sorted(por_dia)]
+        while colas and len(elegidos) < n:
+            for c in list(colas):
+                if len(elegidos) >= n:
+                    break
+                elegidos.append(c.pop(0))
+                if not c:
+                    colas.remove(c)
+        if len(elegidos) >= n:
+            break
+    return elegidos
+
+
 def seleccionar(descuentos, rubro, region, por_banco, incluir_nacionales, por_tarjeta=False):
     seleccionar.recortado = False
     out = {}
@@ -139,10 +168,10 @@ def seleccionar(descuentos, rubro, region, por_banco, incluir_nacionales, por_ta
         for d in items:
             d["_valor"], d["_orden"] = valor(d)
         for d in sorted(items, key=lambda d: -d["_orden"]):
-            mejor.setdefault(d["comercio"].strip().lower(), d)
+            mejor.setdefault(_cadena(d["comercio"]), d)   # una cadena una vez ("La Cabrera - Vitacura")
         if len(mejor) > por_banco:
             seleccionar.recortado = True
-        top = sorted(mejor.values(), key=lambda d: -d["_orden"])[:por_banco]
+        top = _top_variado(list(mejor.values()), por_banco)
         for d in top:
             d["_grupo"] = grupo_tarjetas(d) if por_tarjeta else (0, "")
         top.sort(key=lambda d: (d["_grupo"], min(d["dias"]) if d["dias"] else 9, -d["_orden"], d["comercio"].lower()))

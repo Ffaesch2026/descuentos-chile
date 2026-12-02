@@ -61,6 +61,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   clases, abr café otoño, may fucsia Día de la Madre, jun gris lluvias, jul verde pino invierno, ago verde
   azulado Mes del Niño, sep azul patrio Fiestas Patrias, oct negro/naranjo Halloween, nov morado jacarandá
   primavera, **dic rojo Navidad**. Cafeterías tiene además ilustración de taza y helado.
+- Selección por banco: los de mayor %; **entre empates se alternan los días** (lun→dom) y cada cadena
+  aparece una vez (sin repetir sucursales). Antes, con muchos 50%, solo salían lunes y martes.
 - Diseño agrupado **por banco y tipo de tarjeta** (`--por-tarjeta`): franjas "Crédito y débito",
   "Solo crédito", "Solo Black · Infinite…". Bancos sin cortar entre columnas.
 - **Máximo 10 imágenes** por publicación automática (límite de la API). Si se necesitan más, dividir en partes.
