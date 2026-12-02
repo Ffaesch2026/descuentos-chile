@@ -20,7 +20,7 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 | 11 bancos + restaurantes BICE (`scraper.run --excluir santander,bancoestado`) | GitHub Actions `actualizar.yml` | lunes y jueves 10:17 UTC y día 1 |
 | Santander, BancoEstado y BICE fuera de restaurantes (`scraper.bice_sitio`) | Computador Windows del dueño (`scripts/actualizar-local.ps1`, tarea diaria 9:00; actualiza el día 1 y cada 3 días) | bloquean a los servidores en la nube; necesitan navegador visible (`NAVEGADOR_VISIBLE=1`) |
 | Web | Vercel, se publica sola con cada commit en `main` | — |
-| Instagram | GitHub Actions `instagram.yml` → webhook de **Make.com** → Instagram | todos los días; publica a las 7:00 de Chile lo que diga el calendario |
+| Instagram | GitHub Actions `instagram.yml` → webhook de **Make.com** → Instagram | todos los días desde las 7:00 de Chile; varias ejecuciones horarias (GitHub atrasa las programadas hasta 2-3 h) y publica la primera que corra entre 6:55 y 14:59; las demás no repiten |
 
 - Make: escenario Webhook → Iterator → Array aggregator → Instagram for Business "Create a carousel post"
   (página de Facebook "Descuentos al mes"). Si Instagram rechaza, Make **desactiva el escenario**: revisar
