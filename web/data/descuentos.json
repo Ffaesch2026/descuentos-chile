@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-01T12:19:24+00:00",
+ "generado": "2026-12-02T20:14:20+00:00",
  "bancos": {
   "bancochile": {
    "id": "bancochile",
@@ -42,8 +42,8 @@
    "nombre": "Tarjeta Cencosud Scotiabank",
    "sitio": "https://www.tarjetacencosud.cl/publico/beneficios/landing/inicio",
    "estado": "ok",
-   "cantidad": 11,
-   "actualizado": "2026-12-01T12:14:27+00:00",
+   "cantidad": 40,
+   "actualizado": "2026-12-02T20:14:20+00:00",
    "error": null
   },
   "tenpo": {
@@ -73919,287 +73919,6 @@
    "comunas": []
   },
   {
-   "id": "cencosud-6538b7bb5170",
-   "banco": "cencosud",
-   "comercio": "Despegar",
-   "titulo": "50% dcto. en traslados por Despegar",
-   "descripcion": "En dos traslados al año desde y hacia los principales aeropuertos de Chile: Santiago, Calama, Iquique, San Pedro de Atacama, La Serena, Concepción, Puerto Varas y Puerto Montt.",
-   "pct": 50,
-   "rubro": "viajes",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard Black",
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.despegar.cl/traslados/",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/6973555335142851-despegar-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-2bd37372fd58",
-   "banco": "cencosud",
-   "comercio": "Momento Black",
-   "titulo": "Momento Black",
-   "descripcion": "Disfruta todos estos beneficios con tu Tarjeta Cencosud Scotiabank Black Justo: Promoción válida todos los miércoles de noviembre 2026 con un tope de $15.000 por transacción, comprando a través de Justo App y/o en la página web de 300 canjes. La promoción consiste en un descuento del 50% sobre el precio de venta en toda la carta. El descuento se realizará pagando con tarjeta Cencosud Scotiabank Black e ingresando los primeros 6 dígitos de la tarjeta como cupón de descuento. No acumulable con otras ofertas y/o promociones. No aplica sobre costo de despacho ni propina. Aplican 3 canjes por usuar",
-   "pct": 50,
-   "rubro": "delivery",
-   "dias": [
-    0,
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "tope de $15.000",
-   "modalidad": "Online / App",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/momento-black",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9522741072787475-momento-black-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-997581c60ce3",
-   "banco": "cencosud",
-   "comercio": "McParking",
-   "titulo": "20% de dcto. en McParking",
-   "descripcion": "¡Estaciónate en el aeropuerto con un dcto. de otro nivel! Promoción válida hasta el 31 de diciembre del 2026 pagando con Tarjetas Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. El descuento se hace válido únicamente en la página web www.mcparking.cl ingresando los primeros 6 dígitos de la tarjeta como cupón de descuento, al momento de la reserva en sección \"Código de descuento\". La oferta es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El descuento tiene un tope de $10.000 para suscripciones. El pago con Tarjetas d",
-   "pct": 20,
-   "rubro": "viajes",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "tope de $10.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/mc-parking",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9791478019850839-mc-parking-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-08393c590ea6",
-   "banco": "cencosud",
-   "comercio": "Estacionamiento Aeropuerto",
-   "titulo": "20% de dcto. en Estacionamiento Aeropuerto",
-   "descripcion": "¡Viaja estacionándote de la forma más segura y conveniente! Promoción válida hasta el 31 de diciembre del 2026 pagando con tarjetas Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. El descuento se hace válido únicamente en la página web www.estacionamientoaeropuerto.cl ingresando los primeros 6 dígitos de la tarjeta como cupón de descuento, al momento de la reserva en sección \"Código de descuento\". La oferta es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El descuento tiene un tope de $10.000 para suscripciones. El p",
-   "pct": 20,
-   "rubro": "viajes",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "tope de $10.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/estacionamiento-aeropuerto",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5038396958271449-estacionamiento-aeropuerto-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-cda465dc4bd4",
-   "banco": "cencosud",
-   "comercio": "Avis Rent a Car",
-   "titulo": "30% de dcto. en Avis Rent a Car",
-   "descripcion": "Arrienda tu auto con este descuento y disfruta tu próxima aventura Promoción válida para arriendos nacionales hasta el 31 de diciembre de 2026. Exclusivo para personas naturales que paguen con Tarjetas Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A y que soliciten el descuento al momento de reservar. Descuento no aplica para pagos con facturas. No acumulable con otras promociones. Sujeto a disponibilidad de vehículos en cada sucursal. Válido para clientes particulares. Descuento se realizará al momento de prepagar vía web ingresando los 6 primeros dígitos de la tarjeta. De",
-   "pct": 30,
-   "rubro": "viajes",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/avis",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/30010991376993434-avis-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-f358701f9a61",
-   "banco": "cencosud",
-   "comercio": "Redsalud",
-   "titulo": "60% dcto. en Clinicas dentales de Redsalud",
-   "descripcion": "Cuida tu sonrisa con este beneficio Promociones válidas hasta el 31 de diciembre del 2026 pagando con Tarjeta Cencosud Scotiabank Mastercard o Visa emitidas por CAT Administradora de Tarjetas S.A. en clínicas dentales RedSalud. Campaña sujeta a evaluación clínica y disponibilidad de horario en sucursal. Válido para mayores de 6 años (inclusive). Incluye Consulta de Diagnóstico Profesional, Set Radiográfico, Presupuesto Dental y Plan de Tratamiento. Beneficio no acumulable con otras promociones, convenios ni campañas. Set radiográfico para uso exclusivo en Centros Médicos y Clínicas Dentales Re",
-   "pct": 60,
-   "rubro": "farmacias",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard",
-    "Tarjeta Cencosud Scotiabank Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/redsalud",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/1772451185023498-redsalud-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-d029ba3e6e44",
-   "banco": "cencosud",
-   "comercio": "Justo",
-   "titulo": "50% de descuento en Restaurantes",
-   "descripcion": "Aprovecha este rico descuento pagando en la App de Justo todos los miércoles",
-   "pct": 50,
-   "rubro": "delivery",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "App",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/momento-black",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/020616378439390015-justo-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-459d7ac44445",
-   "banco": "cencosud",
-   "comercio": "Momento Black Cumpleanos",
-   "titulo": "20% dcto. el mes de tu cumpleaños",
-   "descripcion": "En tiendas Paris categorías vestuario y calzado (Excluye Marcas Hugo Boss, Patagonia, Rapps, Roxy, Bicentenario, Hoppop, Monjitas a la Moda, Rapsodia, Sitrana, Bestias, Danna, Formal Hombres-Terceros Formal).",
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/momento-black",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/1859198420679855-beneficio-momento-black-logo-paris.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-b30de19acb4c",
-   "banco": "cencosud",
-   "comercio": "Ok Parking",
-   "titulo": "¿Modo viaje activado?",
-   "descripcion": "25% de dcto. todos los días en tus reservas de estacionamiento con Ok Parking ¡Deja tu auto en Ok Parking y vuela tranquilo ahorrando con tu Tarjeta! Promoción válida hasta el 31 de diciembre del 2026 pagando con Tarjetas Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. a través de https://app.okparking.cl/sede#/sucursales , seleccionando cualquiera de las opciones de parking disponibles. El descuento se hace válido ingresando los primeros 6 dígitos de la tarjeta en la sección \"Cupón de descuento” durante el proceso de reserva. La oferta es de exclusiva responsab",
-   "pct": 25,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Online / App",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/ok-parking",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9312159546707144-logo-card-ohparking.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-6dfd08c08c4a",
-   "banco": "cencosud",
-   "comercio": "La Cava Jumbo",
-   "titulo": "Entradas La Cava Jumbo con hasta 30% de descuento",
-   "descripcion": "Asegura tu entrada para La Cava Jumbo. Disfruta vinos, destilados y gastronomía con descuentos exclusivos. ¡Compra online ahora!",
-   "pct": 30,
-   "rubro": "supermercados",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/la-cava-jumbo",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/8515491370544628-logo-la-cava-jumbo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "cencosud-fa01bdbf2a0f",
-   "banco": "cencosud",
-   "comercio": "Jumbo y Santa Isabel",
-   "titulo": "Ahorra un 5% dcto. en Jumbo y Santa Isabel todos los miércoles",
-   "descripcion": "Obtén tu descuento pagando con tu Tarjeta Cencosud Scotiabank. Oferta válida todos los miércoles de 2026 para compras en Jumbo y Santa Isabel, presencial y online, pagando el total de la boleta con Tarjeta Cencosud Scotiabank. Cliente debe dictar su rut en caja y estar inscrito en Puntos Cencosud para acceder al descuento. Excluye retornables, Marketplace, Farmacia, Electrónica, Restaurant, Electrohogar, Muebles, Electrodomésticos y Nuevas Tecnologías. Descuento no acumulable con otras promociones. Excluye compras con factura.",
-   "pct": 5,
-   "rubro": "supermercados",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta Cencosud Scotiabank Mastercard"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial / Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cupon-jumbo-santa-isabel",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/042023368969867914-beneficio-todos-los-miercoles-logo.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "security-359f7dd30d87",
    "banco": "security",
    "comercio": "Mercado Libre",
@@ -87340,6 +87059,1057 @@
    "vigencia_hasta": null,
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-mastercardblack",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1769019480128.jpg?alt=media&token=8de7c8ec-9263-4f45-a1ed-7e672dc14ba1",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-4dc1f144cba2",
+   "banco": "cencosud",
+   "comercio": "Papa Johns",
+   "titulo": "Todos domingos 25% de descuento en Papa Johns",
+   "descripcion": "Compra tu pizza con tu Tarjeta Cencosud Scotiabank a través de la web y app Papa Johns Promoción del 25% válida los días domingo del mes de diciembre del 2026. Descuento exclusivo por compras a través de la página web de Papa Johns https://www.papajohns.cl o app pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se deben ingresar los primeros seis dígitos de la tarjeta como cupón de descuento antes de pagar. Tope $15.000 de descuento por cliente. Descuentos no acumulables con otras promociones, ofertas ni convenios y no aplica par",
+   "pct": 25,
+   "rubro": "restaurantes",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope $15.000",
+   "modalidad": "Online / App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/papa-johns",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5195866453099944-bene-logo-papajohns.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-6538b7bb5170",
+   "banco": "cencosud",
+   "comercio": "Despegar",
+   "titulo": "50% dcto. en traslados por Despegar",
+   "descripcion": "En dos traslados al año desde y hacia los principales aeropuertos de Chile: Santiago, Calama, Iquique, San Pedro de Atacama, La Serena, Concepción, Puerto Varas y Puerto Montt.",
+   "pct": 50,
+   "rubro": "viajes",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard Black",
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.despegar.cl/traslados/",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/6973555335142851-despegar-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-2bd37372fd58",
+   "banco": "cencosud",
+   "comercio": "Momento Black",
+   "titulo": "Momento Black",
+   "descripcion": "Disfruta todos estos beneficios con tu Tarjeta Cencosud Scotiabank Black Justo: Promoción válida todos los miércoles de diciembre 2026 con un tope de $15.000 por transacción, comprando a través de Justo App y/o en la página web de 300 canjes. La promoción consiste en un descuento del 50% sobre el precio de venta en toda la carta. El descuento se realizará pagando con tarjeta Cencosud Scotiabank Black e ingresando los primeros 6 dígitos de la tarjeta como cupón de descuento. No acumulable con otras ofertas y/o promociones. No aplica sobre costo de despacho ni propina. Aplican 3 canjes por usuar",
+   "pct": 50,
+   "rubro": "delivery",
+   "dias": [
+    0,
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de $15.000",
+   "modalidad": "Online / App",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/momento-black",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9522741072787475-momento-black-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-c7b96374c148",
+   "banco": "cencosud",
+   "comercio": "Figurella",
+   "titulo": "40% de dcto. en Figurella",
+   "descripcion": "3, 6 y 12 cuotas sin interés pagando con Tarjeta Cencosud Scotiabank Promoción válida hasta el 31 de diciembre del 2026 para todos los pagos efectuados con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Descuento consiste en 40% en planes de 30, 60 y 80 sesiones en cualquiera de las sucursales. Descuento no acumulable con otra promociones o convenios vigentes. El descuento es realizado al momento de la compra y es de exclusiva responsabilidad del comercio.",
+   "pct": 40,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/figurella",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/1127767406691278-logo-figurella.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-4ad9fd4cb7be",
+   "banco": "cencosud",
+   "comercio": "Viña Santa Rita",
+   "titulo": "Tour en Viña Santa Rita: Vive una Experiencia Entre Vinos y Viñedos",
+   "descripcion": "Recorre una de las viñas más reconocidas de Chile con degustaciones, panoramas y beneficios exclusivos con tu Tarjeta Cencosud Scotiabank Promoción válida hasta el 31 de diciembre del 2026 para todos los pagos efectuados con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Descuento consiste en 15% en los siguientes Tour: Selección, Premium y Carménère comprandolo a traves de la web santarita.com/visitanos, ingresando los primeos 6 digitos de tu Tarjeta como código de descuento. Descuento no acumulable con otra promociones o convenios vigentes. El descuen",
+   "pct": 15,
+   "rubro": "entretencion",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/santa-rita",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/695651230315359-santa-rita-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-a932b5ed6a10",
+   "banco": "cencosud",
+   "comercio": "La Ruta Del Sabor",
+   "titulo": "Hasta 50% de descuento en restaurantes",
+   "descripcion": "Sigue la Ruta del Sabor, donde encontrarás los mejores restaurantes de tu zona. Margó, Gueros, Caoba bar, Rishtedar, Don Vito, Vicenzo, Sabor y Aroma, Galpón Italia, la Yunta y Margo. Los días lunes, martes, miércoles, jueves, viernes, sábado y domingo. Sigue la Ruta del Sabor, donde encontrarás los mejores restaurantes de tu zona. Promoción válida durante el mes de diciembre de 2026 pagando con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A, filial de Scotiabank Chile. Términos, condiciones y exclusiones revisar en https:// www. tarjetacencosud .cl/ pub",
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/la-ruta-del-sabor",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/12465627537489565-bene-logo-larutadelsabor.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-46474b18a396",
+   "banco": "cencosud",
+   "comercio": "PedidosYa",
+   "titulo": "Cupón 30% de descuento en PedidosYa todos lo viernes",
+   "descripcion": "Pide comida y restaurantes con delivery usando tu beneficio exclusivo de Tarjeta Cencosud Scotiabank Promoción del 30% válida todos los días viernes del mes de diciembre del 2026. Descuento exclusivo para compras a través de la app de Pedidos Ya en la categoría Restaurantes, pagando con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se debe ingresar el código correspondiente al viernes seleccionado, como cupón de descuento antes de pagar. Tope $10.000 de descuento por cliente. Descuento no acumulable con otras promociones, ofer",
+   "pct": 30,
+   "rubro": "delivery",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope $10.000",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/pedidos-ya",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5205108990216476-logo-card-4-.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-45099730b1de",
+   "banco": "cencosud",
+   "comercio": "Burger King",
+   "titulo": "Burger King hamburguesas con 40% de descuento",
+   "descripcion": "Todos los lunes en locales Burger King y Auto King. Pagando con tu Tarjeta Cencosud Scotiabank Promoción del 40% válida los días lunes del mes de diciembre del 2026. Descuento exclusivo de forma presencial (mesón y AutoKing) en locales Burger King pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A, filial de Scotiabank Chile. Descuentos no acumulables con otras promociones, ofertas ni convenios. Monto mínimo de compra $3.000 con tope de descuento de $15.000 por transacción. El descuento se hará efectivo solicitando este y anunciando método de pago con Tarje",
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de descuento de $15.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/burger-king",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/3337289444216194-logo-burger.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-5ef285ae1524",
+   "banco": "cencosud",
+   "comercio": "Hello Wine",
+   "titulo": "20% dcto. en Hello Wine",
+   "descripcion": "¿Un vinito? Aprovecha y usa tu 20% de descuento en el primer mes de suscripción de Hello Wine Promoción válida para el primer mes de suscripción en www.hellowine.cl desde el 01 al 31 de diciembre del 2026, para los pagos efectuados con Tarjeta Cencosud Scotiabank MasterCard emitidas por CAT Administradora de Tarjetas S.A. Promoción consiste en un 20% de descuento sobre precio publicado en la página por el primer mes de suscripción en www.hellowine.cl. Para acceder al descuento se deben ingresar los primeros seis dígitos de la Tarjeta como cupón de descuento antes de pagar. Descuento no acumula",
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/hello-wine",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/6929925446615499-hello-wine-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-794a82322196",
+   "banco": "cencosud",
+   "comercio": "Copec",
+   "titulo": "$100 de descuento por litro de combustible en Copec",
+   "descripcion": "Todos los lunes del mes. Pagando con tu tarjeta en la App Copec Promoción válida por compras en combustible los días lunes de diciembre de 2026 en estaciones de servicio Copec a través de la aplicación Copec que se realicen con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Descuento aplica al momento mismo de la compra y es de exclusiva responsabilidad de Copec S.A. Descuento de $100 por litro para todos los clientes con Tarjeta Cencosud Scotiabank con tope de descuento por cliente de $10.000 dentro del mes. Conoce las estaciones adheridas en ww2.copec",
+   "pct": null,
+   "rubro": "combustible",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard Black",
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de descuento por cliente de $10.000",
+   "modalidad": "Online / App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/copec",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/17753013492788283-logo-card.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-997581c60ce3",
+   "banco": "cencosud",
+   "comercio": "McParking",
+   "titulo": "20% de dcto. en McParking",
+   "descripcion": "¡Estaciónate en el aeropuerto con un dcto. de otro nivel! Promoción válida hasta el 31 de diciembre del 2026 pagando con Tarjetas Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. El descuento se hace válido únicamente en la página web www.mcparking.cl ingresando los primeros 6 dígitos de la tarjeta como cupón de descuento, al momento de la reserva en sección \"Código de descuento\". La oferta es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El descuento tiene un tope de $10.000 para suscripciones. El pago con Tarjetas d",
+   "pct": 20,
+   "rubro": "viajes",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de $10.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/mc-parking",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9791478019850839-mc-parking-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-08393c590ea6",
+   "banco": "cencosud",
+   "comercio": "Estacionamiento Aeropuerto",
+   "titulo": "20% de dcto. en Estacionamiento Aeropuerto",
+   "descripcion": "¡Viaja estacionándote de la forma más segura y conveniente! Promoción válida hasta el 31 de diciembre del 2026 pagando con tarjetas Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. El descuento se hace válido únicamente en la página web www.estacionamientoaeropuerto.cl ingresando los primeros 6 dígitos de la tarjeta como cupón de descuento, al momento de la reserva en sección \"Código de descuento\". La oferta es de exclusiva responsabilidad del comercio. No acumulable con otras ofertas y/o promociones. El descuento tiene un tope de $10.000 para suscripciones. El p",
+   "pct": 20,
+   "rubro": "viajes",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de $10.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/estacionamiento-aeropuerto",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5038396958271449-estacionamiento-aeropuerto-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-cda465dc4bd4",
+   "banco": "cencosud",
+   "comercio": "Avis Rent a Car",
+   "titulo": "30% de dcto. en Avis Rent a Car",
+   "descripcion": "Arrienda tu auto con este descuento y disfruta tu próxima aventura Promoción válida para arriendos nacionales hasta el 31 de diciembre de 2026. Exclusivo para personas naturales que paguen con Tarjetas Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A y que soliciten el descuento al momento de reservar. Descuento no aplica para pagos con facturas. No acumulable con otras promociones. Sujeto a disponibilidad de vehículos en cada sucursal. Válido para clientes particulares. Descuento se realizará al momento de prepagar vía web ingresando los 6 primeros dígitos de la tarjeta. De",
+   "pct": 30,
+   "rubro": "viajes",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/avis",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/30010991376993434-avis-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-8225c8cea8f6",
+   "banco": "cencosud",
+   "comercio": "Habana Gym",
+   "titulo": "15% de dcto. en Habana Gym",
+   "descripcion": "En todos los planes de Habana Boxing Gym Promoción válida hasta el 31 de diciembre del 2026 para todos los pagos efectuados con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Descuento consiste en 15% en plan trimestral, semestral y anual contratandolo en cualquiera de las sucursales o en la web de Habana Box. Descuento no acumulable con otra promociones o convenios vigentes. El descuento es realizado al momento de la compra y es de exclusiva responsabilidad del comercio.",
+   "pct": 15,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/habana-gym",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/004132783157973385-habana-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-54b4b9362fb0",
+   "banco": "cencosud",
+   "comercio": "Gasco",
+   "titulo": "20% de dcto. en Gasco",
+   "descripcion": "en 11/15 kilos a través de APP Gasconnect Promoción válida hasta el 31 de diciembre del 2026. Descuento consiste en un 20% de descuento en la compra de cargas de 11 y 15 kilos vendidas en la app Gasconnect, pagando con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se debe enrolar la Tarjeta Cencosud Scotiabank en One Click y luego pagar. Descuento no acumulable con otras promociones y/o descuentos. La responsabilidad del descuento es exclusivamente de Gasco, sin ninguna injerencia o responsabilidad de Tarjeta Cencosud Scotiaba",
+   "pct": 20,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "App",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/gasco",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/15177470173930652-gasco-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-8be14f2a9e4e",
+   "banco": "cencosud",
+   "comercio": "Natura",
+   "titulo": "20% de dcto. en Natura",
+   "descripcion": "Pagando con tu Tarjeta Cencosud Scotiabank Promoción válida hasta el 31 de diciembre del 2026. Descuento consiste en un 10% de descuento adicional al publicado sin tope, valido en sitio web y App de Natura, pagando con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se debe ingresar como código de descuento los 6 primeros digitos de tu Tarjeta antes de pagar. No aplica a consultora de belleza. Excluye categoría Bothanica, Alta Perfumería, kits Outlet y estuches. Beneficio no incluye costo de despacho. La responsabilidad del desc",
+   "pct": 20,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "sin tope",
+   "modalidad": "Online / App",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/natura",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5942950955692929-natura-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-27b642406e6d",
+   "banco": "cencosud",
+   "comercio": "Clínica MEDS",
+   "titulo": "Hasta 30% de dcto. en Clínica MEDS",
+   "descripcion": "En medicina deportiva, rehabilitación y más. Un descuento que le hace bien a tu salud Promoción válida desde el 01 al 31 de diciembre de 2026 en Clínica MEDS pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A, filial de Scotiabank Chile. El descuento se realizará al momento de pagar y es de exclusiva responsabilidad de Clínica MEDS. Descuentos no acumulables con otras promociones, ofertas ni convenios. Válido para las siguientes prestaciones: imagenología, laboratorio clínico, cardiología, programa Check Up Deportivo, Evaluación Física y Asesoría Deportiva,",
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/meds",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/20408609644721576-meds-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-bdd9ace67495",
+   "banco": "cencosud",
+   "comercio": "Clínica Pasteur",
+   "titulo": "20% de dcto. en Clínica Pasteur",
+   "descripcion": "¡Mira todos los descuentos que tenemos para ti! Usa tu Tarjeta y cuida tu vista Promociones válidas hasta el 31 de diciembre del 2026 pagando con Tarjeta Cencosud Scotiabank Mastercard o Visa emitidas por CAT Administradora de Tarjetas S.A. en Clínica Oftalmológica Pasteur. Campaña sujeta a evaluación clínica y disponibilidad de horario en sucursal. No acumulable con otras promociones ni descuentos. Descuentos consisten: $0 en copago de consultas oftalmológicas para pacientes nuevos durante octubre; 20% de descuento en óptica Atelier a pacientes de Clínica Pasteur; 10% de descuento en el copag",
+   "pct": 20,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard",
+    "Tarjeta Cencosud Scotiabank Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/clinica-pasteur",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/41409859064608345-clinica-pasteur-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-2f4435a58cfe",
+   "banco": "cencosud",
+   "comercio": "Farmacias Cruz Verde",
+   "titulo": "25% de dcto. en Farmacias Cruz Verde",
+   "descripcion": "Todos los jueves, en medicamentos y vitaminas (exclusivo para socios del club) Promoción válida solo para Chile, exclusiva para socios del Club Cruz Verde pagando el total de su boleta con Tarjetas Cencosud Scotiabank Mastercard, emitidas por CAT Administradora de Tarjetas S.A.: 25% dcto. en medicamentos y vitaminas, válida todos los jueves de diciembre de 2026. Aplica en locales Cruz Verde, salvo Isla de Pascua, Mulchén y Cerro Sombrero y para las compras online, por personas naturales consumidores finales, que registren su compra a través del Club. Máximo 4 unidades diarias y/o por boleta de",
+   "pct": 25,
+   "rubro": "farmacias",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cruz-verde",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/32746482621615414-cruz-verde-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-5a3bc7cba1af",
+   "banco": "cencosud",
+   "comercio": "Plant Me",
+   "titulo": "15% de dcto. en Plant Me",
+   "descripcion": "El mejor descuento para que llenes de plantitas tu vida. Disfrútalo en locales y compras online Promoción valida hasta el 31 de diciembre del 2026. Beneficio del 15% de descuento aplica en todos los productos y servicios de PlantMe con pagos efectuados con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A, tanto para compras online como presencial. Para compras online en visita www.plantme.cl/ y utiliza como código de descuento los primeros 6 digitos de la tarjeta y para compras presenciales solicita descuento de Cencosud Scotiabank antes de realizar la com",
+   "pct": 15,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/plant-me",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/15850348608769305-plant-me-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-f358701f9a61",
+   "banco": "cencosud",
+   "comercio": "Redsalud",
+   "titulo": "60% dcto. en Clinicas dentales de Redsalud",
+   "descripcion": "Cuida tu sonrisa con este beneficio Promociones válidas hasta el 31 de diciembre del 2026 pagando con Tarjeta Cencosud Scotiabank Mastercard o Visa emitidas por CAT Administradora de Tarjetas S.A. en clínicas dentales RedSalud. Campaña sujeta a evaluación clínica y disponibilidad de horario en sucursal. Válido para mayores de 6 años (inclusive). Incluye Consulta de Diagnóstico Profesional, Set Radiográfico, Presupuesto Dental y Plan de Tratamiento. Beneficio no acumulable con otras promociones, convenios ni campañas. Set radiográfico para uso exclusivo en Centros Médicos y Clínicas Dentales Re",
+   "pct": 60,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard",
+    "Tarjeta Cencosud Scotiabank Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/redsalud",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/1772451185023498-redsalud-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-d029ba3e6e44",
+   "banco": "cencosud",
+   "comercio": "Justo",
+   "titulo": "50% de descuento en Restaurantes",
+   "descripcion": "Aprovecha este rico descuento pagando en la App de Justo todos los miércoles",
+   "pct": 50,
+   "rubro": "delivery",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "App",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/momento-black",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/020616378439390015-justo-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-777d3223d631",
+   "banco": "cencosud",
+   "comercio": "Universidad Catolica",
+   "titulo": "Pontificia Universidad Católica de Chile",
+   "descripcion": "20% de descuento en diplomados, cursos y seminarios. Sigue perfeccionándote Promoción válida desde el 01 al 31 de diciembre del 2026 para todos los pagos efectuados con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A en Escuela de Ingeniería de la Universidad Católica de Chile. Los descuentos serán aplicables exclusivamente respecto a Diplomados, Cursos y Seminarios dictados por la Escuela de Ingeniería. Se excluye los programas de Magister, cursos de Pregrado, programas de Clase Ejecutiva y programas dictados por otras Facultades o Escuelas de la Univers",
+   "pct": 20,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/universidad-catolica",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/7794295943520773-universidad-catolica-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-747c8a6c87ec",
+   "banco": "cencosud",
+   "comercio": "Coderhouse",
+   "titulo": "Coderhouse en cursos y carreras online",
+   "descripcion": "en cursos y carreras + 20% descuento adicional con código: TCENCOSUD Promoción válida desde el 1 al 31 de diciembre de 2026, para los pagos efectuados con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A en la adquisición de cursos y carreras de Coderhouse. Excluye Servicios de Desarrollo Profesional, Membresías y Workshops. La promoción consiste en una bonificación del 20% sobre el precio resultante de aplicar la CoderBeca. El descuento es realizado al momento de la compra y es de exclusiva responsabilidad del comercio. El código de descuento puede usarse ilimitadam",
+   "pct": 20,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/coderhouse",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5006794791071154-logo-coderhouse.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-759b32af5718",
+   "banco": "cencosud",
+   "comercio": "Melt Pizzas",
+   "titulo": "Descuento del 35% en Melt Pizzas todos los miércoles",
+   "descripcion": "Disfruta tu comida favorita con ahorro exclusivo con tu Tarjeta Cencosud Scotiabank. Promoción del 35% válida los días miércoles del mes de diciembre del 2026. Descuento aplica para compras a través de Meltt App, Meltpizzas.com y tiendas Melt Pizzas pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento en la app y web de Melt Pizzas se deben ingresar los primeros seis dígitos de la tarjeta como cupón de descuento antes de pagar, en cambio para acceder al descuento en los locales de Melt Pizzas, se hará efectivo solicitando este en ca",
+   "pct": 35,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope $40.000",
+   "modalidad": "Online / App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/melt-pizzas",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/043488294534234084-melt-pizzas-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-50854f42890c",
+   "banco": "cencosud",
+   "comercio": "Clínica Cela",
+   "titulo": "10% de dcto. en Clínica Cela",
+   "descripcion": "En tratamientos de depilación laser Alexandrita y ND Yang. Pagando con tu Tarjeta Cencosud Scotiabank Promociones válidas hasta el 31 de diciembre del 2026 pagando con Tarjeta Cencosud Scotiabank Mastercard o Visa emitidas por CAT Administradora de Tarjetas S.A. en Clínica Cela. Campañas sujeta a evaluación clínica y disponibilidad de horario en sucursal. No acumulables con otras promociones ni descuentos. Descuento consiste en un 10% de descuento en todos los tratamientos de depilación laser Alexandrita & ND Yag. Además como beneficio de bienvenida 4 sesiones gratis de deplicación en zonas es",
+   "pct": 10,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard",
+    "Tarjeta Cencosud Scotiabank Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/clinica-cela",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/6850768885581011-logo-cela.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-e1c23ba6c621",
+   "banco": "cencosud",
+   "comercio": "Clínica Dental Cumbre",
+   "titulo": "55% dcto. en Clínica Dental Cumbre",
+   "descripcion": "¡Un beneficio que te hará sonreír! Usando tu Tarjeta Cencosud Scotiabank. Promociones válidas hasta el 31 de diciembre del 2026 pagando con Tarjeta Cencosud Scotiabank Mastercard o Visa emitidas por CAT Administradora de Tarjetas S.A. en Clínica Dental Cumbre. Campañas sujetas a evaluación clínica y disponibilidad de horario en sucursal. No acumulables con otras promociones ni descuentos. Descuentos consisten: 55% de descuento en arancel de distintas especialidades dentales, sin bonificación en costos de laboratorio; 5% de bonificación adicional en todos los tratamientos dentales desde febrero",
+   "pct": 55,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard",
+    "Tarjeta Cencosud Scotiabank Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/clinica-cumbre",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/5953753809794267-logoclinica-cumbre.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-71eb59a17822",
+   "banco": "cencosud",
+   "comercio": "Fork",
+   "titulo": "¡Platos preparados todos los días!",
+   "descripcion": "Disfruta y date un gusto con este beneficio. Los días lunes, martes, miércoles, jueves, viernes, sábado y domingo. Disfruta y date un gusto con este beneficio Promoción del 35% válida los días martes del mes de diciembre del 2026. Descuento valido en tiendas Fork y a través de www.forkchile.cl, pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento en la web de Fork se deben ingresar los primeros seis dígitos de la tarjeta en el boton \"Código Promo\" al momento de pagar, en cambio para acceder al descuento en tiendas Fork, se hará efec",
+   "pct": 35,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento: $40.000",
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/fork",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9249709502593682-beneficio-fork-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-459d7ac44445",
+   "banco": "cencosud",
+   "comercio": "Momento Black Cumpleanos",
+   "titulo": "20% dcto. el mes de tu cumpleaños",
+   "descripcion": "En tiendas Paris categorías vestuario y calzado (Excluye Marcas Hugo Boss, Patagonia, Rapps, Roxy, Bicentenario, Hoppop, Monjitas a la Moda, Rapsodia, Sitrana, Bestias, Danna, Formal Hombres-Terceros Formal).",
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/momento-black",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/1859198420679855-beneficio-momento-black-logo-paris.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-313973527627",
+   "banco": "cencosud",
+   "comercio": "Cineplanet",
+   "titulo": "Spoiler alert: ¡Tu nuevo beneficio en Cineplanet está imperdible!",
+   "descripcion": "50% de dcto en tus entradas con Tarjeta Cencosud No te quedes con ganas de ir y úsala. Promociones válidas del 01 al 31 de diciembre de 2026. Ofertas exclusivas pagando con Tarjeta Cencosud Scotiabank Mastercard. Para acceder al descuento presencial el cliente debe indicar que pagara con Tarjeta Cencosud Scotiabank en las cajas de Cineplanet y para las compras online en www.cineplanet.cl el cliente debe seleccionar la opción \"Beneficio Cencosud Scotiabank\" y efectuar el pago con Tarjeta Cencosud Scotiabank. El descuento del 50% de dcto. de lunes a domingos aplica únicamente para funciones en s",
+   "pct": 50,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cineplanet",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/12912721027179286-logo-cineplanet.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-c93862f70fbe",
+   "banco": "cencosud",
+   "comercio": "Integramedica",
+   "titulo": "IntegraMédica un beneficio que cuida de ti",
+   "descripcion": "Aprovéchalo usando tu Tarjeta Cencosud Scotiabank​ Promoción válida todos los días de diciembre del 2026, pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A. Oferta en prestaciones dentales aplica sobre arancel IntegraMédica. Descuento se realizará al momento de pagar y de exclusiva responsabilidad de IntegraMédica. No aplica para clientes GES o Fonasa. No acumulable con otras ofertas y/o promociones. EXAMENES LABORATORIO E IMAGENES: Descuento del 15% son aplicados al copago posterior a las coberturas de Isapre/Fonasa y Seguro complementario. La aplicación ",
+   "pct": 47,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/integramedica",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/16495516797548126-beneficio-integramedica-logo-2.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-f10835ad8d4c",
+   "banco": "cencosud",
+   "comercio": "Ortodoncia Metálica",
+   "titulo": "75% de dcto. sobre arancel en Ortodoncia Metálica",
+   "descripcion": "Disfruta tu nueva Sonrisa! Pagando con tu Tarjeta Cencosud Scotiabank Promoción válida todos los días de diciembre del 2026, pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A en Portal Ortodoncia. Oferta del 75% de descuento sobre el arancel en Ortodoncia Metálica, incluye: Instalación Brackets metálicos, Control brackets estéticos, Control Brackets metálicos, Estudio inicial ortodoncia quirúrgica, Control de contención y micro tornillos. Además, pagando con Tarjeta Cencosud Scotiabank se realizará un descuento del 63% sobre el arancel en las siguientes es",
+   "pct": 75,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/portal-ortodoncia",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/15448610583028488-logo-landing-poc.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-b30de19acb4c",
+   "banco": "cencosud",
+   "comercio": "Ok Parking",
+   "titulo": "¿Modo viaje activado?",
+   "descripcion": "25% de dcto. todos los días en tus reservas de estacionamiento con Ok Parking ¡Deja tu auto en Ok Parking y vuela tranquilo ahorrando con tu Tarjeta! Promoción válida hasta el 31 de diciembre del 2026 pagando con Tarjetas Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. a través de https://app.okparking.cl/sede#/sucursales , seleccionando cualquiera de las opciones de parking disponibles. El descuento se hace válido ingresando los primeros 6 dígitos de la tarjeta en la sección \"Cupón de descuento” durante el proceso de reserva. La oferta es de exclusiva responsab",
+   "pct": 25,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online / App",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/ok-parking",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/9312159546707144-logo-card-ohparking.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-b53d82e837cd",
+   "banco": "cencosud",
+   "comercio": "Peluquerías y Servicios de Belleza",
+   "titulo": "Todos los miércoles 40% de Descuento en Peluquerías y Servicios de Belleza",
+   "descripcion": "Reserva en salones adheridos y disfruta beneficios exclusivos con Tarjeta Cencosud Scotiabank Promoción del 40% válida los días miércoles del mes de diciembre del 2026. Descuento exclusivo para agendamientos y pagos a través de la app AgendaPro, pagando con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se deben ingresar los primeros seis dígitos de la tarjeta como cupón antes de pagar. Tope $40.000 de descuento por transacción. Descuento no acumulables con otras promociones. La responsabilidad del descuento es exclusivamente de AgendaPro",
+   "pct": 40,
+   "rubro": "farmacias",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope $40.000",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/ruta-de-la-belleza",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/34828407857655463-ruta-de-la-belleza-beneficio-ruta_belleza-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-f005400b8303",
+   "banco": "cencosud",
+   "comercio": "Instituto Chileno Norteamericano",
+   "titulo": "30% de descuento en Instituto Chileno Norteamericano",
+   "descripcion": "Aprovecha tus clases de inglés con tu Tarjeta Cencosud Scotiabank Promoción válida desde 01 al 31 de diciembre de 2026, para los pagos efectuados con Tarjeta Cencosud Scotiabank emitidas por CAT Administradora de Tarjetas S.A en la contratación de programas de inglés en Instituto Chileno Norteamericano de Cultura de Valparaíso. La promoción consiste en un 30% de descuento tanto presencial y online. Para acceder al descuento de manera online se debe ingresar como código de descuento TCENCOSUD antes de pagar y para acceder al descuento de manera presencial, debes solicitarlo en la caja al moment",
+   "pct": 30,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/instituto-chileno-norteamericano",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/8431390750221195-beneficio-instituto_chileno_norteamericano-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-6dfd08c08c4a",
+   "banco": "cencosud",
+   "comercio": "La Cava Jumbo",
+   "titulo": "Entradas La Cava Jumbo con hasta 30% de descuento",
+   "descripcion": "Asegura tu entrada para La Cava Jumbo. Disfruta vinos, destilados y gastronomía con descuentos exclusivos. ¡Compra online ahora!",
+   "pct": 30,
+   "rubro": "supermercados",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/la-cava-jumbo",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/8515491370544628-logo-la-cava-jumbo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-fa01bdbf2a0f",
+   "banco": "cencosud",
+   "comercio": "Jumbo y Santa Isabel",
+   "titulo": "Ahorra un 5% dcto. en Jumbo y Santa Isabel todos los miércoles",
+   "descripcion": "Obtén tu descuento pagando con tu Tarjeta Cencosud Scotiabank. Oferta válida todos los miércoles de 2026 para compras en Jumbo y Santa Isabel, presencial y online, pagando el total de la boleta con Tarjeta Cencosud Scotiabank. Cliente debe dictar su rut en caja y estar inscrito en Puntos Cencosud para acceder al descuento. Excluye retornables, Marketplace, Farmacia, Electrónica, Restaurant, Electrohogar, Muebles, Electrodomésticos y Nuevas Tecnologías. Descuento no acumulable con otras promociones. Excluye compras con factura.",
+   "pct": 5,
+   "rubro": "supermercados",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial / Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cupon-jumbo-santa-isabel",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/042023368969867914-beneficio-todos-los-miercoles-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-12c63daee875",
+   "banco": "cencosud",
+   "comercio": "Uber",
+   "titulo": "30% de descuento en Uber",
+   "descripcion": "Obtén hasta 3 viajes al mes con descuento en Uber y ahorra en tus trayectos usando tu Tarjeta Cencosud Scotiabank. Promoción del 30% válida todos los días de diciembre del 2026 para 3 viajes durante el mes. Descuento exclusivo en la app de Uber, pagando con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se debe ingresar los datos de la Tarjeta Cencosud Scotiabank en la billetera de la app e ingresar en la sección \"Promociones\" el promocode UBERXCENCOSCOTIA. Descuento consiste en 3 viajes al mes por usuario con un tope de descue",
+   "pct": 30,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de descuento de $1.500",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/uber",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/8556053843278963-beneficio-uber-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-f489711cf6c6",
+   "banco": "cencosud",
+   "comercio": "Mcdonalds",
+   "titulo": "Miércoles de McDonald's con 40% dcto. SIN TOPE",
+   "descripcion": "Pidiendo desde la APP con tu Tarjeta Cencosud Scotiabank Promoción del 40% válida todos los días miercoles del mes de diciembre del 2026. Descuento exclusivo para compras a través de la app de Mcdonald's, pagando con Tarjeta Cencosud Scotiabank Mastercard emitidas por CAT Administradora de Tarjetas S.A. Para acceder al descuento se debe ingresar los datos de la Tarjeta Cencosud Scotiabank en la app y al momento de pagar, seleccionarla como medio de pago. Un uso por usuario por día y sin tope descuento. Descuento no acumulable con otras promociones, ofertas ni convenios. No aplica sobre costo d",
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "SIN TOPE",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/mcdonalds",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/7721316543735786-beneficio-macdonalds-logo.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "cencosud-5d1e975a361a",
+   "banco": "cencosud",
+   "comercio": "Paris.cl",
+   "titulo": "Descuentos en Paris.cl con Tarjeta Cencosud Scotiabank",
+   "descripcion": "20% adicional, una categoría distinta cada día de lunes a viernes",
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta Cencosud Scotiabank Mastercard"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/paris-marketplace",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/029267707109847496-logo-paris-2.webp",
    "regiones": [],
    "comunas": []
   },

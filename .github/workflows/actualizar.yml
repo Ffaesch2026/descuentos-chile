@@ -8,6 +8,9 @@ on:
     # Lunes y jueves 10:17 UTC (≈ 7:17 hora de Chile) y el día 1 de cada mes
     - cron: "17 10 * * 1,4"
     - cron: "17 10 1 * *"
+    # Segunda pasada el día 1 en la tarde: algunos bancos (ej. Cencosud) publican el mes nuevo
+    # después de la primera lectura y quedaban con 0 descuentos vigentes
+    - cron: "37 19 1 * *"
   workflow_dispatch:
 
 permissions:
