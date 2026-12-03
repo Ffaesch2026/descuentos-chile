@@ -22,6 +22,10 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 | Web | Vercel, se publica sola con cada commit en `main` | — |
 | Instagram | GitHub Actions `instagram.yml` → webhook de **Make.com** → Instagram | todos los días desde las 7:00 de Chile; varias ejecuciones horarias (GitHub atrasa las programadas hasta 2-3 h) y publica la primera que corra entre 6:55 y 14:59; las demás no repiten |
 
+- **Hora exacta**: escenario de Make "Publicar Instagram 7:00" (Every day 07:00, America/Santiago) con un
+  módulo HTTP que llama a la API de GitHub `workflow_dispatch` de `instagram.yml` con `{"publicar":"true"}`
+  (token fino de GitHub solo para descuentos-chile, Actions: Read and write, guardado en Make). Las
+  ejecuciones manuales parten al tiempo; las horarias de GitHub quedan de respaldo y no repiten.
 - Make: escenario Webhook → Iterator → Array aggregator → Instagram for Business "Create a carousel post"
   (página de Facebook "Descuentos al mes"). Si Instagram rechaza, Make **desactiva el escenario**: revisar
   Make → History.
