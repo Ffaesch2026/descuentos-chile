@@ -149,6 +149,17 @@ def cierre(d) -> str:
 </div>""")
 
 
+def _hashtags(d) -> str:
+    """Máx. 5 (límite de Instagram): marca, Black Friday Chile y del año, y las dos tiendas con más ofertas."""
+    from collections import Counter
+    from instagram.generar import HASHTAG_MARCA, MAX_HASHTAGS, a_hashtag
+    anio = d.get("fecha_revision", "")[:4]
+    tags = [HASHTAG_MARCA, "#blackfridaychile"] + ([f"#blackfriday{anio}"] if anio else [])
+    tiendas = Counter(a_hashtag(x["tienda"]) for g in d["grupos"] for x in g["productos"])
+    tags += [f"#{t}" for t, _ in tiendas.most_common() if 3 <= len(t) <= 18 and f"#{t}" not in tags]
+    return " ".join(tags[:MAX_HASHTAGS])
+
+
 def descripcion(d, max_por_grupo: int = 2) -> str:
     lineas = [f"🖤 Black Friday Chile · {d['fechas']}" + (f" · {d['parte']}" if d.get("parte") else ""), "",
               f"Lo mejor de cada rubro 👇 (todas las ofertas, en las imágenes)", "",
@@ -168,7 +179,7 @@ def descripcion(d, max_por_grupo: int = 2) -> str:
                "un descuento real de 15% o más. Precios revisados el "
                f"{d['fecha_revision'][8:10]}-{d['fecha_revision'][5:7]}: pueden cambiar o agotarse. Fuente del historial: SoloTodo. "
                "Cuenta no afiliada a ninguna tienda.", "",
-               "#blackfriday #blackfridaychile #blackfriday2026 #ofertas #descuentos #descuentoschile #chile #ahorro"]
+               _hashtags(d)]
     texto = "\n".join(lineas)
     if len(texto) > 2200 and max_por_grupo > 1:
         return descripcion(d, max_por_grupo - 1)

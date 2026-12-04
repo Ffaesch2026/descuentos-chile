@@ -352,6 +352,20 @@ def html_cierre(fecha: str) -> str:
 </div></div>""")
 
 
+def _hashtags(cats: list[dict]) -> str:
+    """Máx. 5 (límite de Instagram): marca, #regalosdecumpleaños, #cumpleaños y dos marcas del post."""
+    from instagram.generar import HASHTAG_CADENA, HASHTAG_MARCA, MAX_HASHTAGS, a_hashtag
+    tags = [HASHTAG_MARCA, "#regalosdecumpleaños", "#cumpleaños"]
+    for c in cats:
+        for b in c["beneficios"]:
+            h = a_hashtag(b["marca"])
+            t = "#" + HASHTAG_CADENA.get(h, h)
+            if len(tags) < MAX_HASHTAGS and 3 <= len(h) <= 18 and t not in tags:
+                tags.append(t)
+                break  # una marca por categoría, así no son todas de comida
+    return " ".join(tags[:MAX_HASHTAGS])
+
+
 def descripcion(cats: list[dict], total: int) -> str:
     lineas = ["🎂 Beneficios de cumpleaños en Chile",
               "",
@@ -370,8 +384,8 @@ def descripcion(cats: list[dict], total: int) -> str:
     lineas += ["📌 Casi todos piden la cédula o estar inscrito en el club o la app de la marca. Los beneficios y "
                "requisitos cambian seguido: confírmalos antes de ir. Cuenta no afiliada a ninguna marca.",
                "",
-               "#cumpleaños #feliZcumpleaños #regalosdecumpleaños #gratis #descuentos #descuentoschile #chile #panoramas"]
-    t = "\n".join(lineas).replace("#feliZcumpleaños", "#felizcumpleaños")
+               _hashtags(cats)]
+    t = "\n".join(lineas)
     return t[:2200]
 
 

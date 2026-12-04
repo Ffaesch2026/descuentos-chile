@@ -75,6 +75,11 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 - **Máximo 10 imágenes** por publicación automática (límite de la API). Si se necesitan más, dividir en partes.
 - **Descripción** ≤ 2.200 caracteres: resumen, mejor descuento de cada banco, links de beneficios de cada
   banco, aviso y hashtags. **Nunca** incluir el link de la web.
+- **Hashtags** (`hashtags()` en `generar.py`): **máximo 5** (límite de Instagram desde dic-2025). Los genéricos
+  (#descuentos, #chile, #ofertas) están saturados y no traen alcance; el alcance viene de guardados, compartidos y
+  reels. Orden: marca `#descuentosalmes`, rubro (con ciudad si aplica, ej. #restaurantessantiago), la cadena
+  conocida del post (#cinepolis, #starbuckschile; `CADENAS_CONOCIDAS`) y los bancos con más descuentos
+  (#bancoestado, #santanderchile; `HASHTAG_BANCO`). Cumpleaños y Black Friday siguen la misma regla.
 - **Delivery** lleva una imagen extra con los **códigos de descuento** por app (PedidosYa, Rappi, Justo…).
 - **Regiones** (`--region REG`): restaurantes por comuna fuera de la RM, de norte a sur, solo locales
   (≤ 4 comunas), los mejores de cada comuna.

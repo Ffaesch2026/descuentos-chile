@@ -636,6 +636,61 @@ def _valor_texto(v: str) -> str:
     return v
 
 
+# ---- Hashtags ----
+# Instagram acepta máximo 5 hashtags por publicación (desde dic-2025; si hay más puede fallar).
+# Los genéricos (#descuentos, #chile, #ofertas) están saturados y no traen alcance: se usa el de
+# marca + uno del rubro + cadenas y bancos concretos que la gente sigue o busca.
+MAX_HASHTAGS = 5
+HASHTAG_MARCA = "#descuentosalmes"
+HASHTAG_BANCO = {"bancochile": "bancodechile", "santander": "santanderchile", "bci": "bcichile",
+                 "bancoestado": "bancoestado", "scotiabank": "scotiabankchile", "itau": "itauchile",
+                 "falabella": "bancofalabella", "ripley": "bancoripley", "cencosud": "tarjetacencosud",
+                 "security": "bancosecurity", "tenpo": "tenpo", "mach": "somosmach", "bice": "bancobice"}
+HASHTAG_RUBRO = {"restaurantes": "restaurantes{ciudad}", "cafeterias": "cafeterias{ciudad}", "combustible": "bencina",
+                 "farmacias": "farmacias", "viajes": "viajes", "entretencion": "panoramas{ciudad}",
+                 "vestuario": "vestuario", "delivery": "delivery", "supermercados": "supermercados", "otros": "beneficios"}
+# Cadenas cuyo hashtag habitual lleva "chile" (el nombre solo es de la marca mundial)
+HASHTAG_CADENA = {"starbucks": "starbuckschile", "mcdonalds": "mcdonaldschile", "burgerking": "burgerkingchile",
+                  "kfc": "kfcchile", "dominos": "dominoschile", "pizzahut": "pizzahutchile", "juanvaldez": "juanvaldezchile",
+                  "dunkin": "dunkinchile", "papajohns": "papajohnschile"}
+# Cadenas conocidas (nombre ya pasado por a_hashtag): si aparecen en el post, se prefieren a locales chicos
+CADENAS_CONOCIDAS = {"cinepolis", "cinemark", "cineplanet", "kidzania", "fantasilandia", "starbucks", "juanvaldez",
+                     "dunkin", "papajohns", "dominos", "pizzahut", "mcdonalds", "burgerking", "kfc", "copec", "shell",
+                     "aramco", "petrobras", "pedidosya", "rappi", "justo", "ubereats", "cruzverde", "salcobrand",
+                     "ahumada", "drsimi", "flixbus", "latam", "sky", "jetsmart", "hertz", "turbus", "pullmanbus"}
+
+
+def a_hashtag(nombre: str) -> str:
+    """"Juan Valdez Café" -> "juanvaldezcafe": minúsculas, sin tildes ni signos."""
+    import re as _re
+    import unicodedata
+    t = unicodedata.normalize("NFKD", html.unescape(nombre)).encode("ascii", "ignore").decode().lower()
+    return _re.sub(r"[^a-z0-9]", "", t)
+
+
+def hashtags(rubro: str, ciudad: str, bancos_conteo: dict[str, int], comercios: list[str], fijos: list[str] = ()) -> str:
+    """Marca + rubro + (fijos) + la cadena con más bancos + los bancos con más descuentos, hasta 5.
+    `comercios`: un nombre por (banco, comercio), así cuenta en cuántos bancos aparece cada cadena."""
+    from collections import Counter
+    tags = [HASHTAG_MARCA, "#" + HASHTAG_RUBRO.get(rubro, a_hashtag(rubro)).format(ciudad=ciudad)]
+    tags += [t if t.startswith("#") else "#" + t for t in fijos]
+    cadenas = Counter()
+    for c in comercios:
+        h = a_hashtag(c)
+        if 3 <= len(h) <= 18 and len(c.split()) <= 3:  # nombres cortos de cadenas, no "Restaurante X de Y"
+            cadenas[HASHTAG_CADENA.get(h, h)] += 1
+    # La cadena conocida con más bancos; si no hay, la que ofrecen más bancos (mín. 2)
+    orden = sorted(cadenas, key=lambda h: (h.removesuffix("chile") not in CADENAS_CONOCIDAS, -cadenas[h]))
+    cadena = [f"#{h}" for h in orden[:1] if cadenas[h] >= 2 or h.removesuffix("chile") in CADENAS_CONOCIDAS]
+    bancos = [f"#{HASHTAG_BANCO[b]}" for b, _ in sorted(bancos_conteo.items(), key=lambda x: -x[1]) if b in HASHTAG_BANCO]
+    for t in cadena + bancos:
+        if len(tags) >= MAX_HASHTAGS:
+            break
+        if t not in tags:
+            tags.append(t)
+    return " ".join(tags[:MAX_HASHTAGS])
+
+
 def _link(url: str | None) -> str:
     return (url or "").replace("https://", "").replace("http://", "").rstrip("/")
 
@@ -661,9 +716,8 @@ def descripcion(sel, data, a, rubro_txt, region_txt, mes_txt, gen) -> str:
              if data["bancos"].get(b, {}).get("sitio")]
     aviso = (f"⚠️ Información de los sitios oficiales de cada banco al {gen:%d-%m-%Y}. Descuentos, topes, días "
              f"y vigencias pueden cambiar: confírmalos antes de usarlos. Cuenta no afiliada a ningún banco.")
-    extra = {"combustible": " #bencina #copec #shell #aramco"}.get(a.rubro, "")
-    tags = (f"#descuentos #descuentoschile #{a.rubro} #{HASHTAG_REGION.get(a.region, 'chile')} "
-            f"{'' if a.region == 'CL' else '#chile '}#tarjetadecredito #tarjetadedebito #ahorro #ofertas #beneficios{extra}")
+    tags = hashtags(a.rubro, HASHTAG_REGION.get(a.region, "chile"), {b: len(f) for b, f in sel.items()},
+                    [nombre_comercio(d) for f in sel.values() for d in {nombre_comercio(x): x for x in f}.values()])
 
     def armar(n_dest: int, con_links: bool) -> str:
         partes = [cab]
@@ -953,8 +1007,12 @@ def armar_regiones(data, a, rubro_txt, mes_txt, gen):
            f"ordenados por comuna y día. 👉 Desliza, busca tu comuna y guarda el post.")
     aviso = (f"⚠️ Información de los sitios oficiales de cada banco al {gen:%d-%m-%Y}. Revisa qué locales aplican, "
              f"topes y condiciones antes de ir. Cuenta no afiliada a ningún banco.")
-    tags = ("#descuentos #descuentoschile #regiones #restaurantes #vinadelmar #concepcion #temuco #antofagasta "
-            "#laserena #puertomontt #tarjetadecredito #ahorro")
+    # Marca + rubro de todo Chile + #regiones; luego la cadena más repetida y los bancos con más descuentos
+    from collections import Counter
+    por_banco = Counter(d["banco"] for d in filas)
+    tags = hashtags(a.rubro, "chile", por_banco,
+                    [_sin_comuna(nombre_comercio(d)) for d in {(d["banco"], _sin_comuna(nombre_comercio(d))): d for d in filas}.values()],
+                    fijos=["regiones"])
     for n_dest in range(len(destacados), -1, -1):
         partes = [cab]
         if n_dest:
