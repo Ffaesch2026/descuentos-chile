@@ -47,6 +47,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   gelato, Starbucks, Juan Valdez, Dunkin'…; los que se presentan como restaurant/bistró/bar/cocina siguen en Restaurantes.
 - **Combustible**: descuento "por litro" en bencinera es Combustible aunque el banco lo ponga en otro rubro;
   mantenciones y arriendo de autos no lo son. En Instagram se muestra `$100/L`.
+- **Días**: los que el banco escribe en el título de la oferta mandan sobre sus etiquetas o campos internos
+  (Santander y Banco de Chile a veces los tienen desactualizados: "La Pescá" decía jueves y la etiqueta lunes).
 - **Ubicación**: región y comuna se deducen de direcciones (`scraper/geo.py`); sin ubicación = todo Chile u online.
 - **BICE**: su sitio bloquea la nube. Restaurantes vía tarjetiando.cl (se guarda el link oficial de BICE);
   el resto, desde el computador local (`data/bice_sitio.json`) o a mano en `data/manuales.json` (con fuente

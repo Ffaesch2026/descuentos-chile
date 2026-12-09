@@ -1586,6 +1586,7 @@
    "pct": 20,
    "rubro": "restaurantes",
    "dias": [
+    0,
     1,
     2
    ],
@@ -4597,7 +4598,11 @@
    "pct": 20,
    "rubro": "restaurantes",
    "dias": [
-    1
+    1,
+    2,
+    3,
+    4,
+    5
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -7531,6 +7536,7 @@
    "rubro": "restaurantes",
    "dias": [
     2,
+    3,
     4
    ],
    "tarjetas": [
@@ -7932,6 +7938,8 @@
    "dias": [
     1,
     2,
+    3,
+    4,
     5,
     6
    ],
@@ -8386,11 +8394,8 @@
    "pct": 20,
    "rubro": "restaurantes",
    "dias": [
+    0,
     1,
-    2,
-    3,
-    4,
-    5,
     6
    ],
    "tarjetas": [
@@ -11399,8 +11404,8 @@
    "rubro": "cafeterias",
    "dias": [
     0,
-    1,
-    5
+    5,
+    6
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -11763,13 +11768,8 @@
    "pct": 20,
    "rubro": "restaurantes",
    "dias": [
-    0,
     1,
-    2,
-    3,
-    4,
-    5,
-    6
+    4
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -11899,7 +11899,7 @@
    "pct": 40,
    "rubro": "vestuario",
    "dias": [
-    3
+    0
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -12274,7 +12274,9 @@
    "pct": 20,
    "rubro": "restaurantes",
    "dias": [
-    0
+    0,
+    1,
+    2
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -12449,7 +12451,8 @@
     0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -12663,12 +12666,7 @@
    "rubro": "vestuario",
    "dias": [
     0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    2
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -16301,8 +16299,8 @@
    "pct": 20,
    "rubro": "restaurantes",
    "dias": [
-    0,
-    1
+    1,
+    2
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -17347,6 +17345,7 @@
    "rubro": "restaurantes",
    "dias": [
     1,
+    2,
     3
    ],
    "tarjetas": [
@@ -17555,7 +17554,8 @@
     0,
     1,
     2,
-    3
+    3,
+    4
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -19224,7 +19224,8 @@
    "rubro": "restaurantes",
    "dias": [
     0,
-    4
+    4,
+    5
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -21252,8 +21253,7 @@
    "rubro": "farmacias",
    "dias": [
     0,
-    1,
-    2
+    1
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -26158,6 +26158,7 @@
    "rubro": "restaurantes",
    "dias": [
     0,
+    5,
     6
    ],
    "tarjetas": [
@@ -26911,7 +26912,9 @@
    "rubro": "restaurantes",
    "dias": [
     1,
+    2,
     3,
+    4,
     5,
     6
    ],
@@ -28802,7 +28805,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    1
+    3
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -29301,6 +29304,7 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
+    2,
     3,
     4
    ],
@@ -29425,7 +29429,9 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
-    3
+    2,
+    3,
+    4
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -29612,7 +29618,9 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
-    3
+    2,
+    3,
+    4
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -30207,6 +30215,7 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
+    2,
     3,
     4
    ],
@@ -34741,8 +34750,8 @@
    "pct": 15,
    "rubro": "entretencion",
    "dias": [
-    2,
-    3
+    1,
+    2
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -36340,13 +36349,8 @@
    "pct": 10,
    "rubro": "farmacias",
    "dias": [
-    0,
     1,
-    2,
-    3,
-    4,
-    5,
-    6
+    3
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -37798,7 +37802,8 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
-    2
+    2,
+    6
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -84201,8 +84206,7 @@
    "dias": [
     0,
     1,
-    2,
-    3
+    2
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -84675,13 +84679,7 @@
    "pct": 40,
    "rubro": "vestuario",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    2
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -85069,13 +85067,7 @@
    "pct": 15,
    "rubro": "otros",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -85857,7 +85849,7 @@
    "pct": 30,
    "rubro": "restaurantes",
    "dias": [
-    2
+    4
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -86101,13 +86093,8 @@
    "pct": 25,
    "rubro": "otros",
    "dias": [
-    0,
     1,
-    2,
-    3,
-    4,
-    5,
-    6
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -86289,13 +86276,7 @@
    "pct": 40,
    "rubro": "delivery",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    1
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -86405,13 +86386,7 @@
    "pct": 25,
    "rubro": "vestuario",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    0
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -86439,13 +86414,7 @@
    "pct": 15,
    "rubro": "otros",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -86473,7 +86442,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    0
+    5
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -86626,7 +86595,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    2
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -86656,7 +86625,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    1
+    6
    ],
    "tarjetas": [
     "WorldMember Limited Santander crédito"
@@ -86747,7 +86716,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    5
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -86833,7 +86802,7 @@
    "pct": 50,
    "rubro": "restaurantes",
    "dias": [
-    5
+    4
    ],
    "tarjetas": [
     "American Express Santander crédito"
@@ -86863,7 +86832,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    4
+    6
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -86893,13 +86862,7 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -86927,13 +86890,7 @@
    "pct": 25,
    "rubro": "otros",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    1
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -86991,7 +86948,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    1
+    0
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -87324,7 +87281,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    0
+    4
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -87674,7 +87631,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    5
+    3
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -87924,7 +87881,7 @@
    "pct": 20,
    "rubro": "vestuario",
    "dias": [
-    2
+    0
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -87984,7 +87941,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    0
+    1
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -88499,7 +88456,7 @@
    "pct": 50,
    "rubro": "restaurantes",
    "dias": [
-    4
+    2
    ],
    "tarjetas": [
     "American Express Santander crédito"
@@ -88725,11 +88682,8 @@
    "pct": 25,
    "rubro": "otros",
    "dias": [
-    0,
-    1,
     2,
-    5,
-    6
+    5
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -89060,7 +89014,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    4
+    2
    ],
    "tarjetas": [
     "WorldMember Limited Santander crédito"
@@ -89090,7 +89044,7 @@
    "pct": 50,
    "rubro": "restaurantes",
    "dias": [
-    0
+    3
    ],
    "tarjetas": [
     "American Express Santander crédito"
@@ -89214,7 +89168,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    2
+    4
    ],
    "tarjetas": [
     "WorldMember Limited Santander crédito"
@@ -89240,13 +89194,7 @@
    "pct": 25,
    "rubro": "viajes",
    "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    4
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -89498,7 +89446,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    4
+    5
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -89603,7 +89551,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    2
+    4
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -89701,7 +89649,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    1
+    0
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -90058,12 +90006,7 @@
    "rubro": "farmacias",
    "dias": [
     0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
+    2
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander",
@@ -90097,7 +90040,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    1
+    2
    ],
    "tarjetas": [
     "WorldMember Limited Santander crédito"
@@ -90211,7 +90154,7 @@
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    0
+    4
    ],
    "tarjetas": [
     "WorldMember Limited Santander crédito"
@@ -90341,7 +90284,7 @@
    "pct": 30,
    "rubro": "restaurantes",
    "dias": [
-    1
+    0
    ],
    "tarjetas": [
     "Tarjetas de Crédito Santander"
@@ -92550,7 +92493,9 @@
    "pct": null,
    "rubro": "restaurantes",
    "dias": [
-    3
+    0,
+    1,
+    2
    ],
    "tarjetas": [
     "Tarjetas de Crédito BancoEstado",

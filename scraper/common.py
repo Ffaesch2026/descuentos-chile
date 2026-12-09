@@ -218,7 +218,13 @@ def nuevo_descuento(
     tarjetas = [limpiar(t) for t in (tarjetas or []) if limpiar(t)]
     if pct is None:
         pct = extraer_pct(titulo, descripcion)
-    if dias is None:
+    # Los días que el banco escribe en el título (lo que ve el cliente) mandan sobre sus etiquetas
+    # o campos internos, que a veces quedan desactualizados (Santander "La Pescá": título "jueves",
+    # etiqueta "lunes"; Banco de Chile "lunes a miércoles" con días [1, 2]).
+    dias_titulo = extraer_dias(titulo)
+    if dias_titulo and dias_titulo != list(range(7)):
+        dias = dias_titulo
+    elif dias is None:
         dias = extraer_dias(titulo, descripcion)
     uid = hashlib.sha1(f"{banco}|{comercio}|{titulo}|{url}".encode()).hexdigest()[:12]
     return {
