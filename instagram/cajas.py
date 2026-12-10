@@ -6,7 +6,7 @@ Uso:
 
 Mismo estilo y color del mes que los carruseles de descuentos, pero el encabezado dice
 "Descuentos para afiliados" (no son descuentos con tarjeta). Una imagen por categoría, con
-Caja Los Andes a la izquierda y Caja 18 de Septiembre a la derecha para comparar.
+un recuadro por caja para comparar.
 """
 from __future__ import annotations
 
@@ -21,14 +21,21 @@ from instagram import generar as g
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "cajas.json"
 e = g.e
-CAJAS = [("losandes", "Caja Los Andes", "#0063a6"), ("caja18", "Caja 18 de Septiembre", "#1d3c78")]
+CAJAS = [("losandes", "Caja Los Andes", "#0063a6"), ("caja18", "Caja 18 de Septiembre", "#1d3c78"),
+         ("losheroes", "Caja Los Héroes", "#0f766e")]
 # Categorías del post (Deporte se junta con Turismo: Caja 18 no tiene)
 GRUPOS = [("Salud y farmacias", ["Salud"]), ("Dental", ["Dental"]), ("Educación", ["Educación"]),
           ("Turismo, panoramas y deporte", ["Turismo y panoramas", "Deporte"]), ("Hogar y servicios", ["Hogar y servicios"])]
-POR_COLUMNA = 10
+POR_COLUMNA = 10 if len(CAJAS) <= 2 else 5   # con 3 o 4 cajas: cuadrícula de 2x2
 
 CSS = """
 .blk{flex:1}
+.cuad{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:22px}
+.cuad .blk{display:flex;flex-direction:column}
+.cuad .brow{height:86px}
+.tip{background:var(--c-fondo);color:#fff;border-radius:14px;padding:34px 30px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.tip b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:40px;line-height:1.05;color:var(--c-acento)}
+.tip span{font-size:25px;line-height:1.35;font-weight:600;color:#ffffffe0}
 .brow{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;height:92px;padding:0 16px;border-top:1px solid #e6ebe9}
 .brow:nth-child(even of .brow){background:color-mix(in srgb,var(--c) 6%,#fff)}
 .brow .t{min-width:0;display:flex;flex-direction:column;gap:4px}
@@ -108,10 +115,17 @@ def html_categoria(nombre: str, por_caja: dict, n: int, total: int) -> str:
             f'<span class="x">{e(_detalle(b))}</span></div>'
             f'{_valor_html(b)}</div>' for b in filas
         ) or '<div class="vacio">Sin beneficios en esta categoría.</div>'
-        cols.append(f'<div class="col"><div class="blk" style="--c:{color}"><div class="bh"><b>{e(cnombre)}</b></div>{cuerpo}</div></div>')
+        cols.append(f'<div class="blk" style="--c:{color}"><div class="bh"><b>{e(cnombre)}</b></div>{cuerpo}</div>')
+    if len(CAJAS) > 2:
+        if len(CAJAS) == 3:
+            cols.append('<div class="tip"><b>¿En qué caja estás?</b><span>Aparece en tu liquidación de sueldo. '
+                        'La elige tu empleador y todos sus trabajadores quedan en la misma.</span></div>')
+        grilla = f'<div class="cuad">{"".join(cols)}</div>'
+    else:
+        grilla = '<div class="cols">' + "".join(f'<div class="col">{c}</div>' for c in cols) + '</div>'
     return g.pagina(f"""<style>{CSS}</style><div class="slide">
   <div class="top"><h2><small>Cajas de compensación</small>{e(nombre)}</h2><span class="pg">{n}/{total}</span></div>
-  <div class="cols">{"".join(cols)}</div>
+  {grilla}
   <div class="foot"><b>{g.CUENTA}</b><span>Solo afiliados · revisa condiciones en el sitio de cada caja</span></div>
 </div>""")
 
@@ -128,7 +142,7 @@ def html_cierre(fecha: str) -> str:
 
 def descripcion(sel: dict, data: dict, mes_txt: str) -> str:
     lineas = [f"🏢 Beneficios de las cajas de compensación · {mes_txt}", "",
-              "Descuentos solo por ser afiliado a Caja Los Andes o Caja 18 de Septiembre: salud, dental, educación, "
+              "Descuentos solo por ser afiliado a Caja Los Andes, Caja 18 de Septiembre o Caja Los Héroes: salud, dental, educación, "
               "panoramas y más. 👉 Desliza y guárdalo.", ""]
     for cid, cnombre, _ in CAJAS:
         mejores = sorted((b for cats in sel.values() for b in cats.get(cid, []) if b["pct"]), key=lambda b: -b["pct"])[:4]
@@ -137,7 +151,7 @@ def descripcion(sel: dict, data: dict, mes_txt: str) -> str:
     lineas += ["", "💡 ¿No sabes en qué caja estás? Aparece en tu liquidación de sueldo.",
                "📌 Beneficios para trabajadores afiliados. Pueden cambiar o aplicar solo en algunas sucursales: "
                "confírmalos en el sitio de tu caja. Cuenta no afiliada a ninguna caja.", "",
-               "#descuentosalmes #cajadecompensacion #cajalosandes #caja18 #beneficios"]
+               "#descuentosalmes #cajadecompensacion #cajalosandes #caja18 #losheroes"]
     return "\n".join(lineas)[:g.LIMITE_TEXTO]
 
 

@@ -1,11 +1,11 @@
-"""Beneficios para afiliados de cajas de compensación (Los Andes y 18 de Septiembre).
+"""Beneficios para afiliados de cajas de compensación (Los Andes, 18 de Septiembre y Los Héroes).
 
 Uso:
     python -m scraper.cajas                # escribe data/cajas.json
 
 No son descuentos con tarjeta: son convenios por ser afiliado (normalmente anuales). Solo se usan
 para publicaciones de Instagram a pedido (instagram/cajas.py); no van a la web.
-La Araucana bloquea a los navegadores automáticos y Los Héroes casi no informa porcentajes: no se incluyen.
+La Araucana bloquea a los navegadores automáticos: no se incluye.
 """
 from __future__ import annotations
 
@@ -130,7 +130,7 @@ def _c18_ficha(url: str) -> dict | None:
     if pcts:
         valor = f"Hasta {max(pcts)}%" if len(set(pcts)) > 1 else f"{pcts[0]}%"
         # lo que viene después del % más alto, como detalle corto
-        m = re.search(rf"{max(pcts)}\s?%\s*(?:de\s*)?(?:dcto\.?|descuento|dto\.?)?\s*(?:en\s+)?([^.<]{{3,70}})", texto, re.I)
+        m = re.search(rf"{max(pcts)}\s?%\s*(?:de\s+)?(?:dcto\.?|descuento|dto\.?)?\s*(?:en\s+)?((?:[^.<]|(?<=\d)\.(?=\d)){{3,70}})", texto, re.I)
         detalle = ("En " + m[1].strip()) if m and len(m[1].strip()) > 3 else ""
     else:
         m = re.search(r"\$\s?[\d.]+", texto)
@@ -144,16 +144,65 @@ def _c18_ficha(url: str) -> dict | None:
             "regiones": "Todo Chile" if n_reg >= 14 else regiones or None, "url": url}
 
 
+# ---------- Caja Los Héroes ----------
+HEROES = "https://www.losheroes.cl"
+HEROES_API = f"{HEROES}/api-beneficios/bff/bff/beneficios/afiliado"
+HEROES_CAT = {"Salud": "Salud", "Dental": "Dental", "Educación": "Educación", "Entretención": "Turismo y panoramas",
+              "Deportes": "Deporte", "Comercio": "Hogar y servicios", "Servicios": "Hogar y servicios"}
+
+
+def _heroes_ids() -> list[int]:
+    ids, pag = [], 1
+    while pag < 30:
+        r = requests.post(f"{HEROES_API}/extend", params={"pagina": pag, "nPorPagina": 40}, headers=UA, timeout=90,
+                          json={"keywords": [], "idSubCat": "", "idRegion": "", "rutAfiliado": "", "idSegmento": "3",
+                                "pagina": pag, "nPorPagina": 40})
+        r.raise_for_status()
+        lote = r.json().get("beneficios") or []
+        ids += [b["idBenef"] for b in lote]
+        if len(lote) < 40:
+            break
+        pag += 1
+    return ids
+
+
+def _heroes_ficha(idb: int) -> dict | None:
+    r = requests.post(f"{HEROES_API}/{idb}", json={}, headers=UA, timeout=60)
+    if r.status_code != 200:
+        return None
+    d = r.json()
+    texto = _txt(re.sub(r"<[^>]+>", " ", d.get("descripcionBeneficio") or ""))
+    texto = re.sub(r"^Beneficio exclusivo para afiliad\S+ Los Héroes( y sus cargas acreditadas)?:?\s*", "", texto, flags=re.I)
+    pcts = _pcts(texto)
+    if pcts:
+        valor = f"Hasta {max(pcts)}%" if len(set(pcts)) > 1 or re.search(r"hasta\s+\d", texto, re.I) else f"{pcts[0]}%"
+        m = re.search(rf"{max(pcts)}\s?%\s*(?:de\s+)?(?:dcto\.?|dscto\.?|descuento|dto\.?)?\s*(?:en\s+)?((?:[^.<]|(?<=\d)\.(?=\d)){{3,70}})", texto, re.I)
+        detalle = ("En " + m[1].strip()) if m and len(m[1].strip()) > 3 else ""
+    else:
+        valor, detalle = "Precio especial", texto[:70]
+    cat = next((HEROES_CAT.get(c["catSubcat"]) for c in d.get("categorias", []) if c.get("flagCategoria")), None) or "Hogar y servicios"
+    regs = [x["regionComuna"] for x in d.get("regiones", []) if x.get("flagRegion")]
+    uso = [n for f, n in ((d.get("flagUsoPresencial"), "Presencial"), (d.get("flagUsoOnline"), "Online")) if f]
+    return {"caja": "losheroes", "comercio": _txt(d.get("nombreBeneficio")).title() if d.get("nombreBeneficio", "").isupper()
+            else _txt(d.get("nombreBeneficio")), "categoria": cat, "valor": valor, "detalle": detalle, "texto": texto[:600],
+            "pct": max(pcts) if pcts else None, "modalidad": " y ".join(uso),
+            "vigencia_hasta": _fecha(d.get("fechaTerminoBenef", "")),
+            "regiones": "Todo Chile" if len(regs) >= 14 or any("nivel nacional" in r.lower() for r in regs) else (", ".join(regs) or None),
+            "url": f"{HEROES}/trabajadores/beneficios/{idb}"}
+
+
 def main() -> None:
     with ThreadPoolExecutor(8) as ex:
         andes = [x for x in ex.map(_andes_ficha, _andes_links().values()) if x]
         c18 = [x for x in ex.map(_c18_ficha, _c18_links()) if x]
+        heroes = [x for x in ex.map(_heroes_ficha, _heroes_ids()) if x]
     data = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "cajas": {"losandes": {"nombre": "Caja Los Andes", "sitio": ANDES, "cantidad": len(andes)},
-                      "caja18": {"nombre": "Caja 18 de Septiembre", "sitio": f"{C18}/trabajadores/", "cantidad": len(c18)}},
-            "beneficios": andes + c18}
+                      "caja18": {"nombre": "Caja 18 de Septiembre", "sitio": f"{C18}/trabajadores/", "cantidad": len(c18)},
+                      "losheroes": {"nombre": "Caja Los Héroes", "sitio": f"{HEROES}/trabajadores/beneficios", "cantidad": len(heroes)}},
+            "beneficios": andes + c18 + heroes}
     SALIDA.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
-    print(f"Los Andes: {len(andes)} · Caja 18: {len(c18)} → {SALIDA}")
+    print(f"Los Andes: {len(andes)} · Caja 18: {len(c18)} · Los Héroes: {len(heroes)} → {SALIDA}")
 
 
 if __name__ == "__main__":
