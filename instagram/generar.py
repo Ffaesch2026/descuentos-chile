@@ -485,6 +485,97 @@ def _tema(iconos, grande, extra_portada="", franja=None):
     return deco
 
 
+# ---- Enero: vacaciones, playa y olas ----
+def _gaviota(x, y, r, op=.6):
+    return _g(f'<path d="M{x - r} {y} q{r * .5:.0f} {-r * .55:.0f} {r} 0 q{r * .5:.0f} {-r * .55:.0f} {r} 0"/>', op, 3)
+
+
+def _quitasol(x, y, r, op=.75):
+    """Quitasol de playa inclinado, con gajos y el palo clavado en la arena (x, y = punta del palo)."""
+    import math
+    top_y = y - r * 2.1
+    cuerpo = (f'<path d="M{x - r} {top_y + r * .55:.0f} Q{x} {top_y - r * .55:.0f} {x + r} {top_y + r * .55:.0f}"/>'
+              + "".join(f'<path d="M{x - r + k * r * .5:.0f} {top_y + r * .55:.0f} q{r * .25:.0f} {-r * .2:.0f} {r * .5:.0f} 0"/>' for k in range(4))
+              + f'<path d="M{x - r * .5:.0f} {top_y + r * .55:.0f} Q{x - r * .15:.0f} {top_y - r * .1:.0f} {x} {top_y - r * .02:.0f}'
+              f' M{x + r * .5:.0f} {top_y + r * .55:.0f} Q{x + r * .15:.0f} {top_y - r * .1:.0f} {x} {top_y - r * .02:.0f}"/>'
+              + f'<path d="M{x} {top_y - r * .02:.0f} V{y}"/>')
+    return _g(f'<g transform="rotate(-14 {x} {y})">{cuerpo}</g>', op, 4)
+
+
+def _palmera(x, y, alto, op=.7, dir_=1):
+    """Palmera: tronco curvo con anillos y hojas arqueadas con foliolos (x, y = base del tronco)."""
+    import math
+    tx, ty = x + dir_ * alto * .22, y - alto
+    cx0, cy0 = x - dir_ * alto * .04, y - alto * .5
+    el = f'<path d="M{x} {y} Q{cx0:.0f} {cy0:.0f} {tx:.0f} {ty:.0f}"/>'
+    for k in range(1, 8):
+        t = k / 8
+        px = (1 - t) ** 2 * x + 2 * (1 - t) * t * cx0 + t ** 2 * tx
+        py = (1 - t) ** 2 * y + 2 * (1 - t) * t * cy0 + t ** 2 * ty
+        el += f'<path d="M{px - alto * .035:.0f} {py + 3:.0f} l{alto * .07:.0f} -6"/>'
+    L = alto * .5
+    for lado, sube, caida in ((-1, .30, .55), (-1, .42, .2), (1, .42, .2), (1, .30, .55), (-1, .15, .85), (1, .15, .85)):
+        ex, ey = tx + lado * L, ty + L * caida
+        qx, qy = tx + lado * L * .45, ty - L * sube
+        el += f'<path d="M{tx:.0f} {ty:.0f} Q{qx:.0f} {qy:.0f} {ex:.0f} {ey:.0f}"/>'
+        for k in range(2, 9):  # foliolos colgando a lo largo de la hoja
+            t = k / 9
+            px = (1 - t) ** 2 * tx + 2 * (1 - t) * t * qx + t ** 2 * ex
+            py = (1 - t) ** 2 * ty + 2 * (1 - t) * t * qy + t ** 2 * ey
+            l = L * .16 * (1 - t * .5)
+            el += f'<path d="M{px:.0f} {py:.0f} l{lado * l * .35:.0f} {l:.0f}"/>'
+    el += f'<circle cx="{tx - 8:.0f}" cy="{ty + 12:.0f}" r="6"/><circle cx="{tx + 7:.0f}" cy="{ty + 15:.0f}" r="6"/>'
+    return _g(el, op, 3)
+
+
+def _mar(op=.35):
+    """Degradado suave hacia turquesa en la mitad inferior (portada y cierre)."""
+    return ('<defs><linearGradient id="mar" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#06b6d4" stop-opacity="0"/>'
+            f'<stop offset="1" stop-color="#22d3ee" stop-opacity="{op}"/></linearGradient></defs>'
+            f'<rect x="0" y="{H * .45:.0f}" width="{W}" height="{H * .55:.0f}" fill="url(#mar)"/>')
+
+
+def _arena(y, op=.14):
+    """Franja de arena (relleno suave) en el borde inferior."""
+    return (f'<path d="M0 {y} Q270 {y - 18} 540 {y} T1080 {y} V{H} H0Z" fill="#fde68a" opacity="{op}"/>')
+
+
+def _olas_fondo(y, op=.45, filas=2, amp=12, paso=90, desde=0):
+    """Olas desde x=desde hasta el borde derecho (por defecto a lo ancho)."""
+    el = ""
+    for f in range(filas):
+        yy = y + f * amp * 1.6
+        x0 = desde - (paso / 2 if f % 2 else 0)
+        n = int((W - x0) / paso) + 2
+        d = f"M{x0:.0f} {yy:.0f}" + "".join(f" q{paso / 4:.0f} {-amp} {paso / 2:.0f} 0 t{paso / 2:.0f} 0" for _ in range(n))
+        el += f'<path d="{d}"/>'
+    return _g(el, op, 3)
+
+
+def _franja_enero(op=.55):
+    iconos = [_sol, _gaviota, _ola]
+    return "".join(iconos[k % 3](x, 26, 14, op) for k, x in enumerate(range(90, 1060, 110)))
+
+
+def _deco_enero(tipo: str) -> str:
+    if tipo == "portada":
+        # Mar en degradado, escena de playa sobre "Desliza", olas y arena al pie
+        el = (_mar(.3) + _franja_enero(.5) + _arena(1318, .2)
+              + _palmera(1045, 1196, 190, .7, -1) + _quitasol(890, 1196, 44, .7)
+              + _sol(1015, 520, 38, .45) + _gaviota(950, 640, 18, .45) + _gaviota(1010, 680, 13, .4)
+              + _olas_fondo(1300, .45, 1))
+    elif tipo == "cierre":
+        # Atardecer sobre el mar a la derecha (sin cruzar los textos de la izquierda)
+        el = (_mar(.3) + _franja_enero(.5) + _arena(1318, .2)
+              + _sol(900, 560, 70, .55) + _olas_fondo(660, .5, 3, 12, 100, desde=740)
+              + _palmera(1030, 1130, 280, .65, -1) + _quitasol(800, 1130, 58, .65)
+              + _gaviota(780, 420, 20, .5) + _gaviota(840, 385, 14, .45) + _gaviota(1010, 440, 16, .45)
+              + _olas_fondo(1300, .4, 1))
+    else:  # imágenes con tablas: margen superior y olas al pie, sin tapar información
+        el = _franja_enero(.5) + _olas_fondo(1324, .35, 1, 9, 80)
+    return f'<svg class="deco" viewBox="0 0 {W} {H}">{el}</svg>'
+
+
 # ---- Ilustración propia de algunos rubros (línea blanca, en la portada y el cierre) ----
 def _taza(x, y, r, op=.85):
     """Taza de café con plato y vapor."""
@@ -521,7 +612,7 @@ RUBRO_ACTUAL = ""
 
 
 DECORACION_MES = {
-    1: _tema([_sol, _ola], _sol),                                # enero: verano
+    1: _deco_enero,                                              # enero: vacaciones, playa y olas
     2: _tema([_corazon, _sol], _corazon),                        # febrero: San Valentín y vacaciones
     3: _tema([_lapiz, _estrella], _lapiz),                       # marzo: vuelta a clases
     4: _tema([_hoja, lambda x, y, r, op=.6: _hoja(x, y, r, op, 40)], _hoja),  # abril: otoño
