@@ -10,6 +10,7 @@ import hashlib
 import os
 import re
 import unicodedata
+from datetime import date
 from contextlib import contextmanager
 
 import requests
@@ -26,6 +27,8 @@ RUBROS = {
     "supermercados": "Supermercados",
     "combustible": "Combustible",
     "farmacias": "Salud y farmacias",
+    "belleza": "Belleza y bienestar",
+    "deporte": "Deporte",
     "viajes": "Viajes y transporte",
     "entretencion": "Entretención",
     "vestuario": "Vestuario y hogar",
@@ -38,7 +41,9 @@ _RUBRO_KW = [
     ("delivery", ["delivery", "rappi", "pedidosya", "uber eats", "cornershop", "justo", "despacho de comida"]),
     ("combustible", ["combustible", "bencina", "copec", "shell", "aramco", "petrobras", "enex", "estacion de servicio", "estaciones de servicio", "gasolina", "diesel"]),
     ("supermercados", ["supermercado", "super 10", "super10", "jumbo", "lider express", "express de lider", "supermercado lider", "supermercados lider", "lider.cl", "santa isabel", "unimarc", "tottus", "acuenta", "mayorista", "alvi", "ok market", "botilleria", "almacen", "feria"]),
-    ("farmacias", ["farmacia", "salcobrand", "cruz verde", "ahumada", "dr. simi", "optica", "clinica", "dental", "salud", "bienestar", "gimnasio", "smartfit", "sportlife", "belleza", "peluqueria", "spa"]),
+    ("farmacias", ["farmacia", "salcobrand", "cruz verde", "ahumada", "dr. simi", "optica", "clinica", "dental", "salud"]),
+    ("belleza", ["belleza", "peluqueria", "barberia", "spa", "masaje", "estetica", "manicure", "cosmetica", "perfumeria", "bienestar"]),
+    ("deporte", ["gimnasio", "gym", "smartfit", "sportlife", "pilates", "yoga", "padel", "crossfit"]),
     ("viajes", ["viaje", "hotel", "aerolinea", "latam", "sky airline", "jetsmart", "turismo", "turbus", "pullman", "uber", "cabify", "didi", "arriendo de auto", "rent a car", "transporte", "metro", "estacionamiento", "peaje", "vuelo", "hostal", "lodge"]),
     ("restaurantes", ["restaurant*", "restoran*", "gastronom*", "pizzeria", "coffee", "dulceria", "chocolat*", "bakery", "panader*", "pasteler*", "empanada", "cocina", "food", "cafe", "cafeteria", "sushi", "pizza", "burger", "hamburgues*", "comida", "bar ", "heladeria", "helado", "pasteleria", "panaderia", "starbucks", "juan maestro", "dominos", "mcdonald", "kfc", "bistro", "parrilla", "cerveceria", "brunch"]),
     ("entretencion", ["cine", "cinemark", "cineplanet", "teatro", "concierto", "entretencion", "streaming", "spotify", "netflix", "videojuego", "juego", "parque", "museo", "evento", "ticket", "puntoticket", "musica", "libreria", "libro", "vina", "tour", "kidzania", "ticketmaster", "cinepolis", "cineplanet", "entradas"]),
@@ -134,6 +139,65 @@ def es_cafeteria(comercio: str) -> bool:
     return bool(_CAFE_RX.search(n)) and not _NO_CAFE_RX.search(n)
 
 
+# El dueño pidió aplicar esta reclasificación desde enero 2027 (no cambiar los datos de diciembre)
+RUBROS_NUEVOS_DESDE = "2027-01-01"
+# "Salud y farmacias" es solo salud: farmacias, clínicas, dentistas, ópticas, kinesiología, exámenes.
+# Los bancos juntan ahí "Bienestar", "Salud y belleza" o "Deportes y wellness": gimnasios, pádel,
+# peluquerías, spas, cosmética, mascotas, zapatillas, gas... (pedido del dueño, ene-2027).
+_SALUD_FUERTE = re.compile(r"farmac|farmex|botika|salcobrand|cruz ?verde|ahumada|dr\.? simi|(?<![a-z])meki(?![a-z])|knop")
+_BELLEZA_RX = re.compile(r"(?<![a-z])(peluquer\w*|barber\w*|salon|spa(?! *$)|wellness|masaje\w*|estetica|aesthetic\w*|"
+                         r"belleza|beauty|bellezza|nails?|manicure|lash\w*|pestana\w*|cejas|skin\w*|piel|cosmetic\w*|"
+                         r"perfum\w*|maquillaje|natura|body shop|sally|maicao|preunic|depilacion|hair|glow|botox|antiage|"
+                         r"lipo\w*|candle|k18|palumbo|pichara|skincare|haircare)(?![a-z])|bellapiel|dermaglow")
+_DEPORTE_RX = re.compile(r"(?<![a-z])(gimnasio\w*|gym|fitness|smartfit|sportlife|pilates|reformer|yoga|padel|tenis|"
+                         r"boxing|box|crossfit|club deportivo|deportiv\w*|arena|cancha|easycancha|surf|bike\w*|"
+                         r"bicicleta\w*|e-?bikes?|pedal\w*|trek|strider|globber|asics|skechers|running|nutrition|sport|"
+                         r"entrenamiento|premier league|semillero|recrear)(?![a-z])")
+_HOGAR_RX = re.compile(r"(?<![a-z])(veterinari\w*|pets?|puppies|kittens|mascota\w*|lipigas|abastible|gasco|"
+                       r"plant me|plantas?|joyas?|joyeria)(?![a-z])|orangepet|drpet")
+_AUTO_RX = re.compile(r"(?<![a-z])(repuestos?|automotriz|neumatico\w*)(?![a-z])")
+_SALUD_RX = re.compile(r"(?<![a-z])(clinica\w*|centro medico|medic\w*|salud|odonto\w*|ortodon\w*|optica\w*|"
+                       r"oftalm\w*|vision|kine\w*|laborator\w*|examen\w*|examedi|psico\w*|terap\w*|fonoaudiolog\w*|"
+                       r"nutricion\w*|estimulacion|hospital|telemedicina|invisalign|smile|lentes|audifono\w*|"
+                       r"diagno\w*|integramedica|redsalud|meds|senior)(?![a-z])|dent")
+
+
+_ESTETICA_RX = re.compile(r"estetic|aesthetic|lipo|antiage")
+_SALUD_CLARO = re.compile(r"dent|odonto|ortodon|optic|oftalm|(?<![a-z])kine|laborator|examen|salud|"
+                          r"(?<![a-z])(centro medico|medicos?|clinica dental|psicolog\w*|hospital)(?![a-z])")
+_ENTRETENCION_RX = re.compile(r"(?<![a-z])(cumpleanos|celebraciones|tours?|vinos?|vina|entretencion)(?![a-z])")
+
+
+def _rubro_salud(comercio: str, titulo: str, descripcion: str) -> str:
+    """Rubro real de un descuento que el banco puso en salud: farmacias, belleza, deporte,
+    vestuario (mascotas, gas, plantas, joyas), entretención u otros (repuestos). Ante la duda, sigue en salud."""
+    nombre = re.sub(r"\s+spa$", "", sin_tildes(comercio or "").lower().strip())  # "SpA" = tipo de sociedad
+    if _SALUD_FUERTE.search(nombre):
+        return "farmacias"
+    if _ESTETICA_RX.search(nombre):
+        return "belleza"
+    if _SALUD_CLARO.search(nombre):
+        return "farmacias"
+    generico = re.compile(r"salud y belleza|salud y bienestar|bienestar y belleza")  # categoría del banco, no dice nada
+    for texto in (nombre, generico.sub(" ", sin_tildes(f"{nombre} {titulo}").lower()),
+                  generico.sub(" ", sin_tildes(descripcion or "").lower()[:400])):
+        if _SALUD_FUERTE.search(texto):
+            return "farmacias"
+        if _BELLEZA_RX.search(texto):
+            return "belleza"
+        if _DEPORTE_RX.search(texto):
+            return "deporte"
+        if _HOGAR_RX.search(texto):
+            return "vestuario"
+        if _ENTRETENCION_RX.search(texto):
+            return "entretencion"
+        if _AUTO_RX.search(texto):
+            return "otros"
+        if _SALUD_RX.search(texto):
+            return "farmacias"
+    return "farmacias"
+
+
 def _rubro_final(rubro: str | None, comercio: str, titulo: str, descripcion: str) -> str:
     """Rubro del banco si lo informa, si no el deducido; con dos correcciones para Combustible:
     un descuento "por litro" de una bencinera es Combustible aunque el banco lo ponga en otro
@@ -145,8 +209,13 @@ def _rubro_final(rubro: str | None, comercio: str, titulo: str, descripcion: str
     ct = sin_tildes(f"{comercio} {titulo}").lower()
     # Los bancos usan "Vestuario/Hogar" u "Otros" como categoría amplia: si el nombre del comercio
     # indica claramente otro rubro (un cine, una boletería, una farmacia...), gana el nombre
-    if r == "vestuario" and re.search(r"(?<![a-z])(lipigas|abastible|gasco|prosegur)(?![a-z])", sin_tildes(comercio).lower()):
-        return "otros"  # gas licuado y seguridad: no son vestuario ni hogar
+    nuevos = date.today().isoformat() >= RUBROS_NUEVOS_DESDE
+    if re.search(r"(?<![a-z])(lipigas|abastible|gasco)(?![a-z])", sin_tildes(comercio).lower()):
+        return "vestuario" if nuevos else "otros"  # gas licuado: gasto del hogar (pedido del dueño, ene-2027)
+    if r == "vestuario" and re.search(r"(?<![a-z])prosegur(?![a-z])", sin_tildes(comercio).lower()):
+        return "otros"  # seguridad: no es vestuario ni hogar
+    if r == "farmacias" and nuevos:
+        r = _rubro_salud(comercio, titulo, descripcion)
     if r in ("vestuario", "otros"):
         por_nombre = _rubro_texto(comercio, _RUBRO_RX_DESC)
         if por_nombre not in ("otros", "vestuario", r):

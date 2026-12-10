@@ -66,12 +66,13 @@ def esperar_urls(urls: list[str]) -> None:
             raise RuntimeError(f"La imagen no está disponible en {u}")
 
 
-_RUBROS = {"restaurantes", "cafeterias", "supermercados", "combustible", "farmacias", "viajes", "entretencion",
+_RUBROS = {"restaurantes", "cafeterias", "supermercados", "combustible", "farmacias", "belleza", "deporte", "viajes", "entretencion",
            "vestuario", "delivery", "otros", "cumpleanos", "blackfriday", "cajas"}
 _SINONIMOS = {"restaurant": "restaurantes", "restaurante": "restaurantes", "comida": "restaurantes",
               "supermercado": "supermercados", "super": "supermercados", "bencina": "combustible",
               "combustibles": "combustible", "salud": "farmacias", "farmacia": "farmacias",
-              "salud y farmacias": "farmacias", "entretenimiento": "entretencion", "viaje": "viajes",
+              "salud y farmacias": "farmacias", "belleza y bienestar": "belleza", "bienestar": "belleza",
+              "peluqueria": "belleza", "spa": "belleza", "deportes": "deporte", "gimnasio": "deporte", "gimnasios": "deporte", "entretenimiento": "entretencion", "viaje": "viajes",
               "transporte": "viajes", "viajes y transporte": "viajes", "ropa": "vestuario", "hogar": "vestuario", "vestuario y hogar": "vestuario",
               "cumpleanos": "cumpleanos", "black friday": "blackfriday", "cafeteria": "cafeterias", "cafe": "cafeterias", "cafes": "cafeterias",
               "heladerias": "cafeterias", "cafeterias y heladerias": "cafeterias", "cumple": "cumpleanos", "beneficios de cumpleanos": "cumpleanos",

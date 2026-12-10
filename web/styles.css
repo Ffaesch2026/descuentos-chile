@@ -2,7 +2,7 @@
 :root{
   --bg:#f3f5f4; --surface:#ffffff; --ink:#15201d; --muted:#5d6a66; --line:#dbe2df;
   --accent:#0b7a5c; --accent-ink:#ffffff; --accent-soft:#dff1ea; --warn:#9a5b00; --warn-soft:#fff1d6;
-  --r-food:#d9480f; --r-super:#2b8a3e; --r-fuel:#5c5f66; --r-pharma:#1971c2; --r-travel:#6741d9; --r-fun:#c2255c; --r-retail:#a26100; --r-deli:#0c8599; --r-cafe:#8a5a3b; --r-other:#868e96;
+  --r-food:#d9480f; --r-super:#2b8a3e; --r-fuel:#5c5f66; --r-pharma:#1971c2; --r-beauty:#d6336c; --r-sport:#e8590c; --r-travel:#6741d9; --r-fun:#c2255c; --r-retail:#a26100; --r-deli:#0c8599; --r-cafe:#8a5a3b; --r-other:#868e96;
   --display:"Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
   --body:"Instrument Sans", "Segoe UI", system-ui, sans-serif;
   --z:3;
@@ -10,12 +10,12 @@
 @media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
   --bg:#0f1513; --surface:#18201d; --ink:#e6ece9; --muted:#97a49f; --line:#2b3632;
   --accent:#3ccf9f; --accent-ink:#0b1411; --accent-soft:#16342a; --warn:#f2b45c; --warn-soft:#3a2c14;
-  --r-food:#ff7a45; --r-super:#51cf66; --r-fuel:#a3a8b0; --r-pharma:#4dabf7; --r-travel:#9775fa; --r-fun:#f06595; --r-retail:#e0a030; --r-deli:#3bc9db; --r-cafe:#d4a373; --r-other:#adb5bd;
+  --r-food:#ff7a45; --r-super:#51cf66; --r-fuel:#a3a8b0; --r-pharma:#4dabf7; --r-beauty:#f783ac; --r-sport:#ff922b; --r-travel:#9775fa; --r-fun:#f06595; --r-retail:#e0a030; --r-deli:#3bc9db; --r-cafe:#d4a373; --r-other:#adb5bd;
   color-scheme:dark}}
 :root[data-theme="dark"]{
   --bg:#0f1513; --surface:#18201d; --ink:#e6ece9; --muted:#97a49f; --line:#2b3632;
   --accent:#3ccf9f; --accent-ink:#0b1411; --accent-soft:#16342a; --warn:#f2b45c; --warn-soft:#3a2c14;
-  --r-food:#ff7a45; --r-super:#51cf66; --r-fuel:#a3a8b0; --r-pharma:#4dabf7; --r-travel:#9775fa; --r-fun:#f06595; --r-retail:#e0a030; --r-deli:#3bc9db; --r-cafe:#d4a373; --r-other:#adb5bd;
+  --r-food:#ff7a45; --r-super:#51cf66; --r-fuel:#a3a8b0; --r-pharma:#4dabf7; --r-beauty:#f783ac; --r-sport:#ff922b; --r-travel:#9775fa; --r-fun:#f06595; --r-retail:#e0a030; --r-deli:#3bc9db; --r-cafe:#d4a373; --r-other:#adb5bd;
   color-scheme:dark}
 *{box-sizing:border-box}
 html{color-scheme:light}

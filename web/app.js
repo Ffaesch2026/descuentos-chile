@@ -7,6 +7,8 @@ const CATS = {
   supermercados: ["Supermercados", "--r-super"],
   combustible: ["Combustible", "--r-fuel"],
   farmacias: ["Salud y farmacias", "--r-pharma"],
+  belleza: ["Belleza y bienestar", "--r-beauty"],
+  deporte: ["Deporte", "--r-sport"],
   viajes: ["Viajes y transporte", "--r-travel"],
   entretencion: ["Entretención", "--r-fun"],
   vestuario: ["Vestuario y hogar", "--r-retail"],

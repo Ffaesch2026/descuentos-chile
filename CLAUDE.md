@@ -43,6 +43,11 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 - **Rubro**: el del banco si lo informa; si no, se deduce por palabras completas, primero del nombre del
   comercio y el título (la descripción solo como respaldo y sin palabras genéricas). El nombre del comercio
   gana sobre categorías amplias del banco (Vestuario/Otros). Ver `_rubro_final` en `common.py`.
+- **Salud y farmacias es solo salud** (desde ene-2027, `RUBROS_NUEVOS_DESDE` y `_rubro_salud` en `common.py`):
+  farmacias, clínicas, dentistas, ópticas, kinesiología y exámenes. Los bancos meten ahí "bienestar/belleza/deportes":
+  esos van a los rubros **Belleza y bienestar** (peluquería, barbería, spa, estética, cosmética, perfumes) y **Deporte**
+  (gimnasios, pádel, yoga, clubes, bicicletas); mascotas, plantas y joyas a Vestuario y hogar; el **gas** (Gasco,
+  Lipigas, Abastible) también a Vestuario y hogar. Ante la duda, queda en Salud.
 - **Cafeterías y heladerías** es un rubro aparte de Restaurantes (`es_cafeteria`): café, coffee, heladería,
   gelato, Starbucks, Juan Valdez, Dunkin'…; los que se presentan como restaurant/bistró/bar/cocina siguen en Restaurantes.
 - **Combustible**: descuento "por litro" en bencinera es Combustible aunque el banco lo ponga en otro rubro;

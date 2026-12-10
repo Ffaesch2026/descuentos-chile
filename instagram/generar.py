@@ -28,7 +28,7 @@ MAX_IMAGENES = 10           # límite de un carrusel de Instagram
 MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto",
          "septiembre", "octubre", "noviembre", "diciembre"]
 RUBROS = {"restaurantes": "Restaurantes", "cafeterias": "Cafeterías y heladerías", "supermercados": "Supermercados", "combustible": "Combustible",
-          "farmacias": "Salud y farmacias", "viajes": "Viajes y transporte", "entretencion": "Entretención",
+          "farmacias": "Salud y farmacias", "belleza": "Belleza y bienestar", "deporte": "Deporte", "viajes": "Viajes y transporte", "entretencion": "Entretención",
           "vestuario": "Vestuario y hogar", "delivery": "Delivery", "otros": "Otros"}
 # Mismo orden, nombre y color que la web
 BANCOS = [
@@ -45,7 +45,7 @@ HASHTAG_REGION = {"AP": "arica", "TA": "iquique", "AN": "antofagasta", "AT": "co
                   "VS": "valparaiso", "RM": "santiago", "LI": "rancagua", "ML": "talca", "NB": "chillan",
                   "BI": "concepcion", "AR": "temuco", "LR": "valdivia", "LL": "puertomontt", "AI": "coyhaique",
                   "MA": "puntaarenas"}
-EMOJI = {"restaurantes": "🍽️", "cafeterias": "☕", "supermercados": "🛒", "combustible": "⛽", "farmacias": "💊", "viajes": "✈️",
+EMOJI = {"restaurantes": "🍽️", "cafeterias": "☕", "supermercados": "🛒", "combustible": "⛽", "farmacias": "💊", "belleza": "💅", "deporte": "🏃", "viajes": "✈️",
          "entretencion": "🎬", "vestuario": "🛍️", "delivery": "🛵", "otros": "💳"}
 DSHORT = ["LUN", "MAR", "MIÉ", "JUE", "VIE", "SÁB", "DOM"]
 TIPOS = {"credito": "Crédito", "debito": "Débito", "prepago": "Prepago"}
@@ -649,7 +649,7 @@ HASHTAG_BANCO = {"bancochile": "bancodechile", "santander": "santanderchile", "b
                  "security": "bancosecurity", "tenpo": "tenpo", "mach": "somosmach", "bice": "bancobice",
                  "spin": "tarjetaspin"}
 HASHTAG_RUBRO = {"restaurantes": "restaurantes{ciudad}", "cafeterias": "cafeterias{ciudad}", "combustible": "bencina",
-                 "farmacias": "farmacias", "viajes": "viajes", "entretencion": "panoramas{ciudad}",
+                 "farmacias": "farmacias", "belleza": "belleza{ciudad}", "deporte": "deporte{ciudad}", "viajes": "viajes", "entretencion": "panoramas{ciudad}",
                  "vestuario": "vestuario", "delivery": "delivery", "supermercados": "supermercados", "otros": "beneficios"}
 # Cadenas cuyo hashtag habitual lleva "chile" (el nombre solo es de la marca mundial)
 HASHTAG_CADENA = {"starbucks": "starbuckschile", "mcdonalds": "mcdonaldschile", "burgerking": "burgerkingchile",
