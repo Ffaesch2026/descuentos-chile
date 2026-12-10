@@ -99,6 +99,12 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   errores de precio. Vuelos: % informado por la aerolínea, indicado como no verificado. Estilo negro/amarillo.
   Publicado en 2 partes (rubro `Black Friday`, región `1` o `2`). Repetir la verificación en cada evento.
 
+- **Cajas de compensación** (`scraper/cajas.py` → `data/cajas.json`; `instagram/cajas.py`): beneficios para afiliados
+  (no son con tarjeta; no van a la web). Encabezado "Descuentos para afiliados - MES AÑO", una imagen por categoría con
+  un recuadro por caja (5 mejores). Los Andes, 18 de Septiembre y Los Héroes se leen desde la nube; **La Araucana**
+  bloquea la nube y se lee desde el computador local (`scraper/araucana.py` → `data/araucana.json`, en
+  `actualizar-local.ps1`). De Caja 18 y Los Héroes solo se muestran los de todo Chile o la RM; sin beneficios de pensionados.
+
 ## Forma de trabajar
 
 - Mostrar una muestra de las imágenes antes de publicar algo nuevo; publicar solo cuando el dueño lo pida.

@@ -22,7 +22,8 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "cajas.json"
 e = g.e
 CAJAS = [("losandes", "Caja Los Andes", "#0063a6"), ("caja18", "Caja 18 de Septiembre", "#1d3c78"),
-         ("losheroes", "Caja Los Héroes", "#0f766e")]
+         ("losheroes", "Caja Los Héroes", "#0f766e"), ("araucana", "Caja La Araucana", "#c2580a")]
+ARAUCANA = ROOT / "data" / "araucana.json"   # se lee desde el computador local (scraper/araucana.py)
 # Categorías del post (Deporte se junta con Turismo: Caja 18 no tiene)
 GRUPOS = [("Salud y farmacias", ["Salud"]), ("Dental", ["Dental"]), ("Educación", ["Educación"]),
           ("Turismo, panoramas y deporte", ["Turismo y panoramas", "Deporte"]), ("Hogar y servicios", ["Hogar y servicios"])]
@@ -142,7 +143,7 @@ def html_cierre(fecha: str) -> str:
 
 def descripcion(sel: dict, data: dict, mes_txt: str) -> str:
     lineas = [f"🏢 Beneficios de las cajas de compensación · {mes_txt}", "",
-              "Descuentos solo por ser afiliado a Caja Los Andes, Caja 18 de Septiembre o Caja Los Héroes: salud, dental, educación, "
+              "Descuentos solo por ser afiliado a " + ", ".join(n for _, n, _ in CAJAS[:-1]) + " o " + CAJAS[-1][1] + ": salud, dental, educación, "
               "panoramas y más. 👉 Desliza y guárdalo.", ""]
     for cid, cnombre, _ in CAJAS:
         mejores = sorted((b for cats in sel.values() for b in cats.get(cid, []) if b["pct"]), key=lambda b: -b["pct"])[:4]
@@ -159,7 +160,14 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--salida", default=None)
     a = ap.parse_args()
+    global CAJAS, POR_COLUMNA
     data = json.loads(DATA.read_text("utf-8"))
+    if ARAUCANA.exists():
+        ar = json.loads(ARAUCANA.read_text("utf-8"))
+        data["beneficios"] += ar["beneficios"]
+        data["cajas"]["araucana"] = {"nombre": "Caja La Araucana", "sitio": ar["sitio"], "cantidad": len(ar["beneficios"])}
+    CAJAS = [c for c in CAJAS if c[0] in data["cajas"] and data["cajas"][c[0]]["cantidad"]]
+    POR_COLUMNA = 10 if len(CAJAS) <= 2 else 5
     gen = datetime.fromisoformat(data["generado"])
     g.MES_TEMA = gen.month
     g.RUBRO_ACTUAL = "cajas"
