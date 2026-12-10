@@ -23,7 +23,6 @@ DATA = ROOT / "data" / "cajas.json"
 e = g.e
 CAJAS = [("losandes", "Caja Los Andes", "#0063a6"), ("caja18", "Caja 18 de Septiembre", "#1d3c78"),
          ("losheroes", "Caja Los Héroes", "#0f766e"), ("araucana", "Caja La Araucana", "#c2580a")]
-ARAUCANA = ROOT / "data" / "araucana.json"   # se lee desde el computador local (scraper/araucana.py)
 # Categorías del post (Deporte se junta con Turismo: Caja 18 no tiene)
 GRUPOS = [("Salud y farmacias", ["Salud"]), ("Dental", ["Dental"]), ("Educación", ["Educación"]),
           ("Turismo, panoramas y deporte", ["Turismo y panoramas", "Deporte"]), ("Hogar y servicios", ["Hogar y servicios"])]
@@ -66,10 +65,16 @@ def _valor_html(b: dict) -> str:
 
 def _detalle(b: dict) -> str:
     d = (b.get("detalle") or "").strip().rstrip(".")
-    if not d or ")" in d[:25] or len(d) < 6 or re.match(r"En (\w|y) ", d):
+    if not d or ")" in d[:25] or len(d) < 6 or re.match(r"En (\w|y|;) |En (descuento|dcto\.?)$", d, re.I):
         return ""
     d = re.sub(r"^En (por|para|sobre|de) ", lambda m: m[1].capitalize() + " ", d)
     return d[:1].upper() + d[1:]
+
+
+def _nombre(b: dict) -> str:
+    """Sin el descuento pegado al nombre: "Fashion's Park - 50% Dcto." → "Fashion's Park"."""
+    n = re.sub(r"\s*-?\s*(\d+\s*%?\s*)?(dcto|dscto|descuento)\b.*$", "", b["comercio"], flags=re.I).strip(" -")
+    return n or b["comercio"]
 
 
 def seleccionar(benef: list[dict]) -> dict:
@@ -84,7 +89,7 @@ def seleccionar(benef: list[dict]) -> dict:
                     and "pensionado" not in f'{b["detalle"]} {b["comercio"]}'.lower()]
             cand.sort(key=lambda b: (-(b["pct"] or 0), b["valor"] == "Precio especial", b["comercio"]))
             for b in cand:
-                k = re.sub(r"[^a-z]", "", b["comercio"].lower())[:14]
+                k = re.sub(r"[^a-z]", "", _nombre(b).lower())[:14]
                 if k in vistos:
                     continue
                 vistos.add(k)
@@ -112,7 +117,7 @@ def html_categoria(nombre: str, por_caja: dict, n: int, total: int) -> str:
     for cid, cnombre, color in CAJAS:
         filas = por_caja.get(cid) or []
         cuerpo = "".join(
-            f'<div class="brow"><div class="t"><span class="m">{e(b["comercio"])}</span>'
+            f'<div class="brow"><div class="t"><span class="m">{e(_nombre(b))}</span>'
             f'<span class="x">{e(_detalle(b))}</span></div>'
             f'{_valor_html(b)}</div>' for b in filas
         ) or '<div class="vacio">Sin beneficios en esta categoría.</div>'
@@ -147,7 +152,7 @@ def descripcion(sel: dict, data: dict, mes_txt: str) -> str:
               "panoramas y más. 👉 Desliza y guárdalo.", ""]
     for cid, cnombre, _ in CAJAS:
         mejores = sorted((b for cats in sel.values() for b in cats.get(cid, []) if b["pct"]), key=lambda b: -b["pct"])[:4]
-        lineas.append(f"⭐ {cnombre}: " + "; ".join(f"{b['comercio']} {_valor(b)}" for b in mejores))
+        lineas.append(f"⭐ {cnombre}: " + "; ".join(f"{_nombre(b)} {_valor(b)}" for b in mejores))
         lineas.append(f"🔗 {data['cajas'][cid]['sitio']}")
     lineas += ["", "💡 ¿No sabes en qué caja estás? Aparece en tu liquidación de sueldo.",
                "📌 Beneficios para trabajadores afiliados. Pueden cambiar o aplicar solo en algunas sucursales: "
@@ -162,10 +167,6 @@ def main() -> None:
     a = ap.parse_args()
     global CAJAS, POR_COLUMNA
     data = json.loads(DATA.read_text("utf-8"))
-    if ARAUCANA.exists():
-        ar = json.loads(ARAUCANA.read_text("utf-8"))
-        data["beneficios"] += ar["beneficios"]
-        data["cajas"]["araucana"] = {"nombre": "Caja La Araucana", "sitio": ar["sitio"], "cantidad": len(ar["beneficios"])}
     CAJAS = [c for c in CAJAS if c[0] in data["cajas"] and data["cajas"][c[0]]["cantidad"]]
     POR_COLUMNA = 10 if len(CAJAS) <= 2 else 5
     gen = datetime.fromisoformat(data["generado"])

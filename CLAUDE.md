@@ -101,9 +101,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 
 - **Cajas de compensación** (`scraper/cajas.py` → `data/cajas.json`; `instagram/cajas.py`): beneficios para afiliados
   (no son con tarjeta; no van a la web). Encabezado "Descuentos para afiliados - MES AÑO", una imagen por categoría con
-  un recuadro por caja (5 mejores). Los Andes, 18 de Septiembre y Los Héroes se leen desde la nube; **La Araucana**
-  bloquea la nube y se lee desde el computador local (`scraper/araucana.py` → `data/araucana.json`, en
-  `actualizar-local.ps1`). De Caja 18 y Los Héroes solo se muestran los de todo Chile o la RM; sin beneficios de pensionados.
+  un recuadro por caja (5 mejores). Las 4 cajas se leen desde la nube; La Araucana desde
+  beneficios.laaraucana.cl (su API `/pbn/bff/content/ecosystem`), porque www.laaraucana.cl bloquea la nube. De Caja 18 y Los Héroes solo se muestran los de todo Chile o la RM; sin beneficios de pensionados.
 
 ## Forma de trabajar
 

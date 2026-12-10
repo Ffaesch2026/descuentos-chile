@@ -1,11 +1,11 @@
-"""Beneficios para afiliados de cajas de compensación (Los Andes, 18 de Septiembre y Los Héroes).
+"""Beneficios para afiliados de cajas de compensación (Los Andes, 18 de Septiembre, Los Héroes y La Araucana).
 
 Uso:
     python -m scraper.cajas                # escribe data/cajas.json
 
 No son descuentos con tarjeta: son convenios por ser afiliado (normalmente anuales). Solo se usan
 para publicaciones de Instagram a pedido (instagram/cajas.py); no van a la web.
-La Araucana bloquea a los navegadores automáticos: no se incluye.
+La Araucana: www.laaraucana.cl bloquea la nube, pero sus beneficios están en beneficios.laaraucana.cl, que sí responde.
 """
 from __future__ import annotations
 
@@ -38,10 +38,38 @@ def _txt(s: str) -> str:
     return re.sub(r"\s+", " ", html.unescape(s or "")).strip()
 
 
+def _req(metodo: str, url: str, **kw) -> requests.Response:
+    """Pedido con reintentos (cortes de conexión pasajeros)."""
+    import time
+    kw.setdefault("headers", UA)
+    kw.setdefault("timeout", 60)
+    for intento in range(4):
+        try:
+            r = requests.request(metodo, url, **kw)
+            if r.status_code < 500:
+                return r
+        except requests.RequestException:
+            if intento == 3:
+                raise
+        time.sleep(3 * (intento + 1))
+    return r
+
+
 def _get(url: str) -> str:
-    r = requests.get(url, headers=UA, timeout=40)
+    r = _req("GET", url)
     r.raise_for_status()
     return r.text
+
+
+def _seguro(f):
+    """Una ficha que falla se omite (con aviso) en vez de detener toda la lectura."""
+    def g(x):
+        try:
+            return f(x)
+        except Exception as ex:
+            print(f"  [aviso] {x}: {ex.__class__.__name__}")
+            return None
+    return g
 
 
 def _pcts(t: str) -> list[int]:
@@ -100,8 +128,7 @@ C18 = "https://beneficios.caja18.cl"
 def _c18_links() -> list[str]:
     links = []
     for pag in range(1, 20):
-        r = requests.get(f"{C18}/wp-json/wp/v2/posts", params={"per_page": 100, "page": pag, "_fields": "link"},
-                         headers=UA, timeout=60)
+        r = _req("GET", f"{C18}/wp-json/wp/v2/posts", params={"per_page": 100, "page": pag, "_fields": "link"})
         if r.status_code != 200:
             break
         lote = [p["link"] for p in r.json()]
@@ -154,7 +181,7 @@ HEROES_CAT = {"Salud": "Salud", "Dental": "Dental", "Educación": "Educación", 
 def _heroes_ids() -> list[int]:
     ids, pag = [], 1
     while pag < 30:
-        r = requests.post(f"{HEROES_API}/extend", params={"pagina": pag, "nPorPagina": 40}, headers=UA, timeout=90,
+        r = _req("POST", f"{HEROES_API}/extend", params={"pagina": pag, "nPorPagina": 40}, timeout=90,
                           json={"keywords": [], "idSubCat": "", "idRegion": "", "rutAfiliado": "", "idSegmento": "3",
                                 "pagina": pag, "nPorPagina": 40})
         r.raise_for_status()
@@ -167,7 +194,7 @@ def _heroes_ids() -> list[int]:
 
 
 def _heroes_ficha(idb: int) -> dict | None:
-    r = requests.post(f"{HEROES_API}/{idb}", json={}, headers=UA, timeout=60)
+    r = _req("POST", f"{HEROES_API}/{idb}", json={})
     if r.status_code != 200:
         return None
     d = r.json()
@@ -191,18 +218,57 @@ def _heroes_ficha(idb: int) -> dict | None:
             "url": f"{HEROES}/trabajadores/beneficios/{idb}"}
 
 
+# ---------- Caja La Araucana (beneficios.laaraucana.cl; www.laaraucana.cl bloquea la nube) ----------
+ARAUCANA = "https://beneficios.laaraucana.cl"
+ARAUCANA_ECO = {"salud": "Salud", "educacion_y_proempleo": "Educación", "turismo_y_viajes": "Turismo y panoramas",
+                "recreacion_y_bienestar": "Turismo y panoramas", "ahorro_para_el_hogar": "Hogar y servicios",
+                "descuentos_para_la_familia": "Hogar y servicios"}
+
+
+def _araucana() -> list[dict]:
+    vistos: dict[str, dict] = {}
+    for eco, cat_eco in ARAUCANA_ECO.items():
+        r = _req("GET", f"{ARAUCANA}/pbn/bff/content/ecosystem", params={"slug": eco})
+        r.raise_for_status()
+        for c in r.json()["ecosystem"].get("body", []):
+            grupos = list(c.get("categorias") or []) + ([c["categoria"]] if c.get("categoria") else [])
+            pares = [(g.get("name") or "", b) for g in grupos for b in g.get("beneficios") or []]
+            pares += [(c.get("title") or "", b) for b in c.get("beneficios") or []]
+            for sub, b in pares:
+                if b["slug"] in vistos:
+                    continue
+                nombre, texto = _txt(b.get("name")), _txt(b.get("detail"))
+                pcts = _pcts(texto)
+                if pcts:
+                    valor = f"Hasta {max(pcts)}%" if len(set(pcts)) > 1 or re.search(r"hasta\s+\d", texto, re.I) else f"{pcts[0]}%"
+                    m = re.search(rf"{max(pcts)}\s?%\s*(?:de\s+)?(?:dcto\.?|dscto\.?|descuento|dto\.?)?\s*(?:en\s+)?((?:[^.<]|(?<=\d)\.(?=\d)){{3,70}})",
+                                  texto, re.I)
+                    detalle = ("En " + m[1].strip()) if m and len(m[1].strip()) > 3 else ""
+                else:
+                    valor, detalle = "Precio especial", texto
+                cat = "Dental" if re.search(r"dental|odontol", f"{sub} {nombre}", re.I) else (
+                    "Deporte" if re.search(r"deporte", sub, re.I) else cat_eco)
+                vistos[b["slug"]] = {"caja": "araucana", "comercio": nombre, "categoria": cat, "valor": valor,
+                                     "detalle": detalle, "texto": texto[:600], "pct": max(pcts) if pcts else None,
+                                     "modalidad": "", "vigencia_hasta": None, "regiones": None,
+                                     "url": f"{ARAUCANA}/{eco}"}
+    return list(vistos.values())
+
+
 def main() -> None:
-    with ThreadPoolExecutor(8) as ex:
-        andes = [x for x in ex.map(_andes_ficha, _andes_links().values()) if x]
-        c18 = [x for x in ex.map(_c18_ficha, _c18_links()) if x]
-        heroes = [x for x in ex.map(_heroes_ficha, _heroes_ids()) if x]
+    with ThreadPoolExecutor(4) as ex:
+        andes = [x for x in ex.map(_seguro(_andes_ficha), _andes_links().values()) if x]
+        c18 = [x for x in ex.map(_seguro(_c18_ficha), _c18_links()) if x]
+        heroes = [x for x in ex.map(_seguro(_heroes_ficha), _heroes_ids()) if x]
+    araucana = _araucana()
     data = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
             "cajas": {"losandes": {"nombre": "Caja Los Andes", "sitio": ANDES, "cantidad": len(andes)},
                       "caja18": {"nombre": "Caja 18 de Septiembre", "sitio": f"{C18}/trabajadores/", "cantidad": len(c18)},
-                      "losheroes": {"nombre": "Caja Los Héroes", "sitio": f"{HEROES}/trabajadores/beneficios", "cantidad": len(heroes)}},
-            "beneficios": andes + c18 + heroes}
+                      "losheroes": {"nombre": "Caja Los Héroes", "sitio": f"{HEROES}/trabajadores/beneficios", "cantidad": len(heroes)},
+                      "araucana": {"nombre": "Caja La Araucana", "sitio": ARAUCANA, "cantidad": len(araucana)}},
+            "beneficios": andes + c18 + heroes + araucana}
     SALIDA.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
-    print(f"Los Andes: {len(andes)} · Caja 18: {len(c18)} · Los Héroes: {len(heroes)} → {SALIDA}")
+    print(f"Los Andes: {len(andes)} · Caja 18: {len(c18)} · Los Héroes: {len(heroes)} · La Araucana: {len(araucana)} → {SALIDA}")
 
 
 if __name__ == "__main__":

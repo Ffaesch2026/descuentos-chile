@@ -1,5 +1,5 @@
 ﻿# Actualiza desde este computador los bancos que bloquean a los servidores de GitHub
-# (Santander, BancoEstado, los beneficios de BICE fuera de restaurantes y La Araucana) y sube los datos
+# (Santander, BancoEstado y los beneficios de BICE fuera de restaurantes) y sube los datos
 # al repositorio. Vercel publica solo.
 #
 # Uso manual:  powershell -ExecutionPolicy Bypass -File scripts\actualizar-local.ps1
@@ -29,8 +29,6 @@ function Leer-Bancos {
     # BICE (sitio oficial, navegador visible): beneficios fuera de restaurantes. Si falla, se sigue igual.
     $ErrorActionPreference = "Continue"
     & $Python -m scraper.bice_sitio 2>&1 | ForEach-Object { Escribir $_ }
-    # La Araucana (beneficios para afiliados, solo para Instagram). Si falla, se sigue igual.
-    & $Python -m scraper.araucana 2>&1 | ForEach-Object { Escribir $_ }
     # Python escribe avisos en stderr; no deben detener el script
     $ErrorActionPreference = "Continue"
     try {
