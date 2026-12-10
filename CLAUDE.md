@@ -103,6 +103,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   (no son con tarjeta; no van a la web). Encabezado "Descuentos para afiliados - MES AÑO", una imagen por categoría con
   un recuadro por caja (5 mejores). Las 4 cajas se leen desde la nube; La Araucana desde
   beneficios.laaraucana.cl (su API `/pbn/bff/content/ecosystem`), porque www.laaraucana.cl bloquea la nube. De Caja 18 y Los Héroes solo se muestran los de todo Chile o la RM; sin beneficios de pensionados.
+  Color propio: degradado con los colores de las 4 cajas (azul, azul marino, verde azulado, naranjo), con los dibujos
+  del mes encima; portada con los logos oficiales (`instagram/logos/`). Publicar con rubro `Cajas`.
 
 ## Forma de trabajar
 

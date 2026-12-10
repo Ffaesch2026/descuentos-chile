@@ -67,14 +67,15 @@ def esperar_urls(urls: list[str]) -> None:
 
 
 _RUBROS = {"restaurantes", "cafeterias", "supermercados", "combustible", "farmacias", "viajes", "entretencion",
-           "vestuario", "delivery", "otros", "cumpleanos", "blackfriday"}
+           "vestuario", "delivery", "otros", "cumpleanos", "blackfriday", "cajas"}
 _SINONIMOS = {"restaurant": "restaurantes", "restaurante": "restaurantes", "comida": "restaurantes",
               "supermercado": "supermercados", "super": "supermercados", "bencina": "combustible",
               "combustibles": "combustible", "salud": "farmacias", "farmacia": "farmacias",
               "salud y farmacias": "farmacias", "entretenimiento": "entretencion", "viaje": "viajes",
               "transporte": "viajes", "viajes y transporte": "viajes", "ropa": "vestuario", "hogar": "vestuario", "vestuario y hogar": "vestuario",
               "cumpleanos": "cumpleanos", "black friday": "blackfriday", "cafeteria": "cafeterias", "cafe": "cafeterias", "cafes": "cafeterias",
-              "heladerias": "cafeterias", "cafeterias y heladerias": "cafeterias", "cumple": "cumpleanos", "beneficios de cumpleanos": "cumpleanos"}
+              "heladerias": "cafeterias", "cafeterias y heladerias": "cafeterias", "cumple": "cumpleanos", "beneficios de cumpleanos": "cumpleanos",
+              "caja": "cajas", "cajas de compensacion": "cajas", "caja de compensacion": "cajas"}
 
 
 def normalizar_rubro(texto: str) -> str:
@@ -108,6 +109,9 @@ def generar(rubro: str, region: str, salida: Path, por_tarjeta: bool = True) -> 
         return sorted(salida.glob("*.png"))
     if rubro == "cumpleanos":  # carrusel especial, solo a pedido (no va en el calendario)
         subprocess.run([sys.executable, "-m", "instagram.cumpleanos", "--salida", str(salida)], check=True, cwd=ROOT)
+        return sorted(salida.glob("*.png"))
+    if rubro == "cajas":  # beneficios de cajas de compensación (data/cajas.json), solo a pedido
+        subprocess.run([sys.executable, "-m", "instagram.cajas", "--salida", str(salida)], check=True, cwd=ROOT)
         return sorted(salida.glob("*.png"))
     args = [sys.executable, "-m", "instagram.generar", "--rubro", rubro, "--region", region, "--salida", str(salida)]
     if por_tarjeta:
@@ -163,7 +167,7 @@ def main() -> int:
             print("Indica el rubro (--rubro).")
             return 2
         rubro = normalizar_rubro(a.rubro)
-        region = (a.region or "").strip().upper() or ("CL" if rubro in ("combustible", "cumpleanos") else "RM")
+        region = (a.region or "").strip().upper() or ("CL" if rubro in ("combustible", "cumpleanos", "cajas") else "RM")
         tareas = [{"rubro": rubro, "region": region}]
     else:
         calj = json.loads(CALENDARIO.read_text("utf-8"))

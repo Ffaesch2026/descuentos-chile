@@ -19,7 +19,7 @@ on:
   workflow_dispatch:
     inputs:
       rubro:
-        description: "Rubro (vacío = lo que diga el calendario para hoy; 'Cumpleaños' = beneficios de cumpleaños)"
+        description: "Rubro (vacío = lo que diga el calendario para hoy; 'Cumpleaños' = beneficios de cumpleaños; 'Cajas' = cajas de compensación)"
         required: false
         default: ""
       region:

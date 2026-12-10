@@ -11,6 +11,7 @@ un recuadro por caja para comparar.
 from __future__ import annotations
 
 import argparse
+import base64
 import json
 import re
 from datetime import datetime
@@ -27,13 +28,24 @@ CAJAS = [("losandes", "Caja Los Andes", "#0063a6"), ("caja18", "Caja 18 de Septi
 GRUPOS = [("Salud y farmacias", ["Salud"]), ("Dental", ["Dental"]), ("Educación", ["Educación"]),
           ("Turismo, panoramas y deporte", ["Turismo y panoramas", "Deporte"]), ("Hogar y servicios", ["Hogar y servicios"])]
 POR_COLUMNA = 10 if len(CAJAS) <= 2 else 5   # con 3 o 4 cajas: cuadrícula de 2x2
+LOGOS = ROOT / "instagram" / "logos"   # logos oficiales de cada caja (portada)
+# Color propio: degradado con los colores de las 4 cajas (azul, azul marino, verde azulado y naranjo).
+# Se mantienen los dibujos del mes (diciembre: Navidad) encima del degradado.
+DEGRADADO = "linear-gradient(160deg,#1d3c78 0%,#0063a6 34%,#0f766e 67%,#c2580a 100%)"
+TEMA = {"fondo": "#0f4c81", "tinta": "#ffffff", "etiqueta": "#ffd166", "suave": "#ffffffd9",
+        "c-fondo": "#13305f", "c-tinta": "#ffffff", "c-acento": "#ffd166", "c-suave": "#ffffffd9",
+        "c-borde": "#ffffff55", "c-boton": "#13305f", "c-nota": "#ffffffb3"}
 
 CSS = """
+body,.cover{background:__DEGRADADO__}
+.logos{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+.logos div{background:#fff;border-radius:18px;height:116px;display:flex;align-items:center;justify-content:center;padding:16px 14px;box-shadow:0 6px 18px #0003}
+.logos img{max-width:100%;max-height:74px;object-fit:contain}
 .blk{flex:1}
 .cuad{flex:1;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:22px}
 .cuad .blk{display:flex;flex-direction:column}
 .cuad .brow{height:86px}
-.tip{background:var(--c-fondo);color:#fff;border-radius:14px;padding:34px 30px;display:flex;flex-direction:column;justify-content:center;gap:18px}
+.tip{background:#0b1f3fcc;color:#fff;border-radius:14px;padding:34px 30px;display:flex;flex-direction:column;justify-content:center;gap:18px}
 .tip b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:40px;line-height:1.05;color:var(--c-acento)}
 .tip span{font-size:25px;line-height:1.35;font-weight:600;color:#ffffffe0}
 .brow{display:grid;grid-template-columns:1fr auto;align-items:center;gap:12px;height:92px;padding:0 16px;border-top:1px solid #e6ebe9}
@@ -45,7 +57,7 @@ CSS = """
 .brow .p.l{font-size:20px;line-height:1.1}
 .brow .p small{display:block;font-family:'Instrument Sans';font-size:15px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#5d6a66;margin-bottom:2px}
 .vacio{padding:28px 18px;font-size:22px;color:#5d6a66;font-weight:600}
-"""
+""".replace("__DEGRADADO__", DEGRADADO)
 
 
 def _valor(b: dict) -> str:
@@ -100,14 +112,24 @@ def seleccionar(benef: list[dict]) -> dict:
     return sel
 
 
+def _logo(cid: str) -> str:
+    """Logo como data URI (la imagen se dibuja sin acceso a internet)."""
+    tipos = {".svg": "image/svg+xml", ".png": "image/png", ".webp": "image/webp"}
+    for f in sorted(LOGOS.glob(cid + ".*")):
+        if f.suffix in tipos:
+            return f"data:{tipos[f.suffix]};base64,{base64.b64encode(f.read_bytes()).decode()}"
+    return ""
+
+
 def html_portada(mes_txt: str, total: int) -> str:
-    chips = "".join(f"<span>{e(n)}</span>" for _, n, _ in CAJAS)
-    return g.pagina(f"""<div class="slide cover">
+    logos = "".join(f'<div><img src="{_logo(cid)}" alt="{e(n)}"></div>' if _logo(cid) else f"<div><b>{e(n)}</b></div>"
+                    for cid, n, _ in CAJAS)
+    return g.pagina(f"""<style>{CSS}</style><div class="slide cover">
   <div><div class="k">{e("Descuentos para afiliados - " + mes_txt)}</div>
   <h1>Cajas de compensación</h1><div class="reg">Salud, dental, educación, panoramas y más</div>
   <div class="big"><div><b>{total}</b><span>beneficios</span></div><div><b>{len(CAJAS)}</b><span>cajas</span></div></div>
   <p class="lead">Lo mejor de cada caja para trabajadores afiliados. No necesitas tarjeta: basta tu RUT o la app de la caja.</p></div>
-  <div class="chips">{chips}</div>
+  <div class="logos">{logos}</div>
   <div class="bottom"><span>{g.CUENTA}</span><span class="swipe">Desliza →</span></div>
 </div>""")
 
@@ -137,7 +159,7 @@ def html_categoria(nombre: str, por_caja: dict, n: int, total: int) -> str:
 
 
 def html_cierre(fecha: str) -> str:
-    return g.pagina(f"""<div class="slide cover end">
+    return g.pagina(f"""<style>{CSS}</style><div class="slide cover end">
   <div><div class="k">Descuentos para afiliados</div>
   <h1>Guarda este post</h1>
   <p>Si trabajas con contrato, tu empleador te afilió a una caja de compensación. Revisa cuál es en tu liquidación de sueldo.</p></div>
@@ -170,7 +192,8 @@ def main() -> None:
     CAJAS = [c for c in CAJAS if c[0] in data["cajas"] and data["cajas"][c[0]]["cantidad"]]
     POR_COLUMNA = 10 if len(CAJAS) <= 2 else 5
     gen = datetime.fromisoformat(data["generado"])
-    g.MES_TEMA = gen.month
+    g.MES_TEMA = gen.month                 # dibujos del mes (diciembre: Navidad)
+    g.TEMAS_MES = {**g.TEMAS_MES, gen.month: TEMA}   # pero con el color propio de las cajas
     g.RUBRO_ACTUAL = "cajas"
     mes_txt = f"{g.MESES[gen.month - 1].capitalize()} {gen.year}"
     sel = seleccionar(data["beneficios"])
