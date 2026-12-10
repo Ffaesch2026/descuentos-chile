@@ -486,34 +486,49 @@ def _tema(iconos, grande, extra_portada="", franja=None):
 
 
 # ---- Enero: vacaciones, playa y olas ----
+# Gaviota de lado en vuelo, estilo ilustración (dibujo propio). Coordenadas en una caja de 600x310,
+# mirando a la izquierda; _gaviota() la escala, la ubica y la voltea.
+_GAVIOTA_SVG = (
+    # ala de atrás (izquierda, detrás del cuerpo)
+    '<path d="M262 170 C215 118 130 98 24 150 C40 156 52 154 64 152 C56 160 64 162 78 158 C72 166 82 168 96 164'
+    ' C92 172 104 173 118 168 C150 172 200 180 250 192Z" fill="#cbd5e1"/>'
+    '<path d="M24 150 C46 132 72 124 98 120 C84 136 78 150 78 158 C64 162 56 160 64 152 C52 154 40 156 24 150Z" fill="#374151"/>'
+    '<path d="M98 120 C130 114 170 116 205 128 C170 132 140 144 118 168 C104 173 92 172 96 164 C82 168 72 166 78 158 C80 148 86 134 98 120Z" fill="#94a3b8"/>'
+    '<path d="M262 170 C215 118 130 98 24 150 C40 156 52 154 64 152 C56 160 64 162 78 158 C72 166 82 168 96 164'
+    ' C92 172 104 173 118 168 C150 172 200 180 250 192Z" fill="none"/>'
+    # cola en abanico
+    '<path d="M410 236 L468 230 L482 244 L472 250 L484 260 L462 266 L420 258Z" fill="#f1f5f9"/>'
+    '<path d="M440 240 L470 238 M444 250 L476 254" fill="none"/>'
+    # patas
+    '<path d="M352 258 L362 290 M372 258 L388 286" fill="none" stroke="#f59e0b" stroke-width="7"/>'
+    '<path d="M362 290 L350 302 L366 298 L372 306 L374 292Z M388 286 L380 300 L394 296 L402 302 L398 286Z" fill="#f59e0b"/>'
+    # cuerpo y cabeza
+    '<path d="M176 214 C186 190 226 182 262 190 C320 200 382 218 446 238 C404 262 330 270 268 260 C228 254 192 242 176 214Z" fill="#ffffff"/>'
+    '<path d="M250 236 C290 252 340 254 390 248" fill="none" stroke="#cbd5e1" stroke-width="3"/>'
+    # pico con la mancha roja y ojo
+    '<path d="M180 210 L136 228 C140 234 160 234 182 226Z" fill="#facc15"/>'
+    '<circle cx="146" cy="229" r="4" fill="#dc2626" stroke="none"/>'
+    '<circle cx="214" cy="200" r="6" fill="#111827" stroke="none"/><circle cx="216" cy="198" r="2" fill="#ffffff" stroke="none"/>'
+    # ala de adelante (derecha, grande): base gris, panel claro, plumas primarias negras
+    '<path d="M286 196 C318 124 420 74 590 54 C584 66 578 70 570 74 C578 80 576 84 562 88 C570 94 566 98 550 102'
+    ' C556 110 550 112 534 114 C538 122 530 124 514 124 C514 134 500 134 488 132 C470 160 420 196 360 218Z" fill="#cbd5e1"/>'
+    '<path d="M590 54 C540 62 500 72 470 86 C484 100 492 116 488 132 C500 134 514 134 514 124 C530 124 538 122 534 114'
+    ' C550 112 556 110 550 102 C566 98 570 94 562 88 C576 84 578 80 570 74 C578 70 584 66 590 54Z" fill="#374151"/>'
+    '<path d="M300 196 C330 140 400 104 470 86 C470 120 440 168 360 210Z" fill="#e2e8f0"/>'
+    '<path d="M330 170 C360 150 400 130 440 116 M350 188 C380 170 420 150 456 136 M372 202 C400 186 436 166 470 150" fill="none" stroke="#94a3b8" stroke-width="3"/>'
+    '<path d="M286 196 C318 124 420 74 590 54 C584 66 578 70 570 74 C578 80 576 84 562 88 C570 94 566 98 550 102'
+    ' C556 110 550 112 534 114 C538 122 530 124 514 124 C514 134 500 134 488 132 C470 160 420 196 360 218Z" fill="none"/>'
+)
+
+
 def _gaviota(x, y, r, op=.95, dir_=1):
-    """Gaviota en vuelo, a color: alas largas y curvas (gris perla con puntas negras y una mancha blanca),
-    cuerpo y cabeza blancos, pico amarillo con la mancha roja típica y ojo oscuro. r = media envergadura."""
-    def P(px, py, s_=1):
-        return f"{x + s_ * px * r:.1f} {y + py * r:.1f}"
-    lw = max(r * .025, 1)
-    alas = ""
-    for s_ in (-1, 1):
-        ala = (f"M{P(.06, -.02, s_)} C{P(.18, -.28, s_)} {P(.38, -.36, s_)} {P(.5, -.26, s_)}"
-               f" C{P(.66, -.16, s_)} {P(.84, -.02, s_)} {P(1, .14, s_)}"
-               f" C{P(.82, .08, s_)} {P(.64, .04, s_)} {P(.52, -.04, s_)}"
-               f" C{P(.4, .04, s_)} {P(.22, .1, s_)} {P(.04, .1, s_)}Z")
-        punta = (f"M{P(.78, .02, s_)} C{P(.86, .05, s_)} {P(.94, .1, s_)} {P(1, .14, s_)}"
-                 f" C{P(.92, .11, s_)} {P(.84, .1, s_)} {P(.76, .07, s_)}Z")
-        alas += (f'<path d="{ala}" fill="url(#alaGaviota)" stroke="#64748b" stroke-width="{lw:.1f}" stroke-linejoin="round"/>'
-                 f'<path d="{punta}" fill="#1f2937"/>'
-                 f'<circle cx="{x + s_ * .9 * r:.1f}" cy="{y + .095 * r:.1f}" r="{max(r * .018, .8):.1f}" fill="#ffffff"/>')
-    hx, hy = x + dir_ * r * .16, y - r * .04
-    cuerpo = (f'<path d="M{x - dir_ * r * .3:.1f} {y + r * .07:.1f} C{x - dir_ * r * .1:.1f} {y - r * .04:.1f} {x + dir_ * r * .1:.1f} {y - r * .04:.1f}'
-              f' {hx:.1f} {hy:.1f} C{x + dir_ * r * .12:.1f} {y + r * .1:.1f} {x - dir_ * r * .1:.1f} {y + r * .14:.1f} {x - dir_ * r * .3:.1f} {y + r * .07:.1f}Z"'
-              f' fill="#ffffff" stroke="#64748b" stroke-width="{lw:.1f}"/>'
-              f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{r * .085:.1f}" fill="#ffffff" stroke="#64748b" stroke-width="{lw:.1f}"/>'
-              f'<path d="M{hx + dir_ * r * .07:.1f} {hy - r * .015:.1f} L{hx + dir_ * r * .2:.1f} {hy + r * .02:.1f} L{hx + dir_ * r * .07:.1f} {hy + r * .04:.1f}Z" fill="#facc15"/>'
-              f'<circle cx="{hx + dir_ * r * .165:.1f}" cy="{hy + r * .022:.1f}" r="{max(r * .012, .7):.1f}" fill="#dc2626"/>'
-              f'<circle cx="{hx + dir_ * r * .02:.1f}" cy="{hy - r * .02:.1f}" r="{max(r * .016, .8):.1f}" fill="#111827"/>')
-    grad = ('<defs><linearGradient id="alaGaviota" x1="0" y1="0" x2="0" y2="1">'
-            '<stop offset="0" stop-color="#f8fafc"/><stop offset=".55" stop-color="#cbd5e1"/><stop offset="1" stop-color="#94a3b8"/></linearGradient></defs>')
-    return f'<g opacity="{op}">{grad}{alas}{cuerpo}</g>'
+    """Gaviota de lado en vuelo (alas abiertas, plumas grises con puntas negras, pico amarillo, patas naranjas).
+    r = media envergadura en píxeles; dir_=1 mira a la derecha, -1 a la izquierda."""
+    k = r / 300
+    sx = -k if dir_ == 1 else k
+    grosor = max(4, 1.6 / k)
+    return (f'<g opacity="{op}" transform="translate({x:.1f} {y:.1f}) scale({sx:.4f} {k:.4f}) translate(-300 -170)"'
+            f' stroke="#1f2937" stroke-width="{grosor:.1f}" stroke-linejoin="round" stroke-linecap="round">{_GAVIOTA_SVG}</g>')
 
 
 def _sol_color(x, y, r, op=.95):
@@ -613,14 +628,14 @@ def _deco_enero(tipo: str) -> str:
         # Mar en degradado, escena de playa a color sobre "Desliza", olas y arena al pie
         el = (_mar(.3) + _franja_enero() + _olas_fondo(1296, .95, 1, 10, 90) + _arena(1322)
               + _palmera(1045, 1196, 190, .95, -1) + _quitasol(890, 1196, 44)
-              + _sol_color(1015, 520, 40) + _gaviota(950, 650, 48, .95, -1) + _gaviota(1025, 715, 32, .9, -1))
+              + _sol_color(1015, 520, 40) + _gaviota(930, 650, 72, .95, -1) + _gaviota(1010, 725, 48, .9, -1))
     elif tipo == "cierre":
         # Atardecer sobre el mar a la derecha (sin cruzar los textos de la izquierda)
         el = (_mar(.3) + _franja_enero()
               + _sol_color(900, 560, 70) + _olas_fondo(640, .95, 3, 12, 100, desde=740)
               + _olas_fondo(1296, .95, 1, 10, 90) + _arena(1322)
               + _palmera(1030, 1130, 280, .95, -1) + _quitasol(800, 1130, 58)
-              + _gaviota(800, 420, 52, .95) + _gaviota(905, 365, 36, .9) + _gaviota(1010, 455, 42, .95, -1))
+              + _gaviota(790, 430, 80, .95) + _gaviota(930, 375, 52, .9) + _gaviota(985, 470, 62, .95, -1))
     else:  # imágenes con tablas: margen superior y olas al pie, sin tapar información
         el = _franja_enero() + _olas_fondo(1326, .8, 1, 8, 80)
     return f'<svg class="deco" viewBox="0 0 {W} {H}">{el}</svg>'
