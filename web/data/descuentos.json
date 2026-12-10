@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-10T16:08:43+00:00",
+ "generado": "2026-12-10T18:31:19+00:00",
  "bancos": {
   "bancochile": {
    "id": "bancochile",
@@ -116,6 +116,15 @@
    "estado": "ok",
    "cantidad": 167,
    "actualizado": "2026-12-10T11:58:52+00:00",
+   "error": null
+  },
+  "spin": {
+   "id": "spin",
+   "nombre": "Tarjeta Spin",
+   "sitio": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "estado": "ok",
+   "cantidad": 15,
+   "actualizado": "2026-12-10T18:31:19+00:00",
    "error": null
   }
  },
@@ -94314,6 +94323,457 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/todosuma---bancoestado-personas/todos-beneficios/fashions-park---beneficios-bancoestado.html",
    "imagen": "https://www.bancoestado.cl/content/dam/bancoestado-public/todo-suma/campanas/fashions-park/logo_fashions_park.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-1f3edf488b30",
+   "banco": "spin",
+   "comercio": "Cruz Verde",
+   "titulo": "7% de descuento adicional",
+   "descripcion": "En todos los productos, todos los días en compras presenciales en Farmacias Cruz Verde. Desde el 18 de junio de 2024 *Válido desde el 18 de junio de 2024 en compras presenciales",
+   "pct": 7,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa",
+    "Tarjeta Spin (Cruz Verde y Maicao)"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-18614b58af27",
+   "banco": "spin",
+   "comercio": "Maicao",
+   "titulo": "7% DCTO. Adicional en Maicao",
+   "descripcion": "En todos los productos, todos los días en compras presenciales en Maicao. Válido desde el 18 de junio de 2024 .",
+   "pct": 7,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa",
+    "Tarjeta Spin (Cruz Verde y Maicao)"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-d25c0f4a9eda",
+   "banco": "spin",
+   "comercio": "Cruz Verde Club",
+   "titulo": "Productos Más + 7% adicional con Spin",
+   "descripcion": "A tus descuentos de Productos Más, sumale un 7% adicional en el total de tu compra. 35% dcto. en la primera unidad, 50% dcto. en la segunda y tercera y unidad. Se renueva cada 3 unidades. Regístrate en el Club Cruz Verde de manera online o en nuestras farmacias y comienza a inscribir tus productos. Válido para compras presenciales y online Se establecen las siguientes restricciones: 1. Máximo 6 unidades del mismo producto por compra. 2. Máximo 6 unidades del mismo producto por mes. El descuento progresivo se renueva si pasan 12 meses móviles desde la inscripción del producto o si acumula 12 un",
+   "pct": 7,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-a5322268a6b1",
+   "banco": "spin",
+   "comercio": "Cruz Verde remedios",
+   "titulo": "20% dcto en Medicamentos y Vitaminas + 7% adicional con Spin",
+   "descripcion": "A tus descuentos del 20% en medicamentos y vitaminas, súmales un 7% dcto adicional en el total de tu compra, todos los lunes y jueves Válido para tus compras presenciales y online Exclusivo con tarjeta Spin y Spin Visa",
+   "pct": 20,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-7d6cec39fddc",
+   "banco": "spin",
+   "comercio": "Cruz Verde dermo",
+   "titulo": "7% adicional en dermocosmética",
+   "descripcion": "40% de descuento en la segunda unidad de dermocosmética todos los Lunes, Jueves y Sábados + un 7% de dcto. adicional. sólo válido para compras presenciales Compras presenciales en tu Farmacia Cruz Verde",
+   "pct": 7,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    3,
+    5
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa",
+    "Tarjeta Spin (Cruz Verde y Maicao)"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-2a80aefa590b",
+   "banco": "spin",
+   "comercio": "Petrobras y Aramco",
+   "titulo": "$150 de descuento por litro de combustible",
+   "descripcion": "Válido todos los domingos al pagar con Tarjeta Spin Visa Válido entre el 01/01/2026 hasta el 31/12/2026 Válido todos los domingos al pagar con tarjeta de crédito SPIN Visa en todas las Estaciones de Servicio Petrobras y Aramco adheridas. Tope de devolución mensual por cliente de $10.000. Descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Revisa condiciones en: https://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales.",
+   "pct": null,
+   "rubro": "combustible",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por cliente de $10.000.",
+   "modalidad": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-cd5ed4e4dd63",
+   "banco": "spin",
+   "comercio": "Cruz Verde web/app",
+   "titulo": "7% de Descuento Adicional en Cruzverde.com y App",
+   "descripcion": "Adicional en todos los productos, todos los días en compras en cruzverde.com y App. Válido entre el 01/01/2026 hasta el 31/12/2026 Aplica sobre el monto que se cargue en la tarjeta. Vigente todos los días. Por compras personas naturales consumidores finales. El Tope del beneficio mensual corresponde al 7% del Monto de la línea de crédito vigente. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones enhttps://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
+   "pct": 7,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-1df383ab732c",
+   "banco": "spin",
+   "comercio": "Netflix, Disney+, Max y Spotify",
+   "titulo": "50% de descuento en plataformas Streaming",
+   "descripcion": "Exclusivo para nuevos usarios que suscriban su Tarjeta Spin Visa para el pago de Netflix, Disney Plus, Max y Spotify. Válido entre el 01/01/2026 hasta el 31/12/2026 50% de Descuento exclusivo para usuarios nuevos que suscriban su Tarjeta Spin Visa para el pago de servicios en plataformas de entretenimiento Netflix, Disney Plus, Max y Spotify. Tope de devolución mensual por plataforma de $6,000. Válido solo el primer mes por usuario. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones en tarjetaspin.cl, en bases legales: https://www.tarjetaspin.cl/se",
+   "pct": 50,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-1a891c1e663e",
+   "banco": "spin",
+   "comercio": "Rappi",
+   "titulo": "40% Descuento en todas las categorías",
+   "descripcion": "Exclusivo para clientes que realicen compras a través de la plataforma de Rappi pagando con su tarjeta de Spin Visa. Válido entre el 01/01/2026 hasta el 31/12/2026 Aplica al momento de la compra y sobre monto total de la boleta con tope mensual $10.000 por cliente. Descuento aplica solo días jueves. Promoción , ambos días inclusive.. Revisa condiciones en tarjetaspin.cl, en bases legales enhttps://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
+   "pct": 40,
+   "rubro": "delivery",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope mensual $10.000 por cliente",
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-a8468f706f58",
+   "banco": "spin",
+   "comercio": "OXXO",
+   "titulo": "30% de descuento en Oxxo",
+   "descripcion": "Tope de devolución mensual por cliente de $5.000. Descuento reflejado en el siguiente o subsiguiente estado de cuenta. Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de devolución mensual por cliente de $5.000. Revisa condiciones en https://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
+   "pct": 30,
+   "rubro": "supermercados",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por cliente de $5.000.",
+   "modalidad": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-0f53d5e1f3d0",
+   "banco": "spin",
+   "comercio": "Mi Mascota",
+   "titulo": "15% de descuento adicional en todo Mi Mascota",
+   "descripcion": "Al momento de realizar la compra en Locales adheridos Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de descuento por transacción $5.000. Acumulable con otras promociones vigentes, salvo que expresamente se indique lo contrario",
+   "pct": 15,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa",
+    "Tarjeta Spin (Cruz Verde y Maicao)"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento por transacción $5.000.",
+   "modalidad": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-61c34688fdcb",
+   "banco": "spin",
+   "comercio": "Mi Mascota web/app",
+   "titulo": "15% de Descuento en Todo Mi Mascota",
+   "descripcion": "15% de cashback por compras realizadas en www.cruzverde.com y/o App de Farmacias Cruz Verde. Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de descuento por transacción $5.000. Acumulable con otras promociones vigentes, salvo que expresamente se indique lo contrario. El beneficio indicado se verá reflejado en el siguiente o subsiguiente estado de cuenta.",
+   "pct": 15,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento por transacción $5.000.",
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-0f5ebec01448",
+   "banco": "spin",
+   "comercio": "Supermercados",
+   "titulo": "$5.000 de Cashback en supermercados",
+   "descripcion": "Todos los días martes obtén un descuento de $5.000 en compras superiores a $30.000 en supermercados presencial y online. Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de devolución mensual por cliente de $5.000. El descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Beneficio exclusivo en supermercados afiliados a redes adquirencias nacionales (Multicaja/Klap,Transbank,Getnet,Red Global (Banco Estado),BCI Pagos,Kushki,Mercado Pago,Baaskit Pagos S.A.",
+   "pct": null,
+   "rubro": "supermercados",
+   "dias": [
+    1
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por cliente de $5.000.",
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-1273acb34371",
+   "banco": "spin",
+   "comercio": "Burger King",
+   "titulo": "40% de Descuento en Burger King",
+   "descripcion": "En tu compra presencial (locales y AutoKing). Se deberá solicitar la aplicación del descuento en caja antes de la realización del pago. Válido entre el 01/01/2026 hasta el 31/12/2026 40% de descuento los días miércoles en locales Burger King adheridos pagando con Tarjeta Spin Visa, en compras superiores a $3.000, con un tope de $15.000 por compra. Se deberá solicitar la aplicación del descuento en caja antes de la realización del pago. Válido únicamente en Chile.",
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de $15.000 por compra",
+   "modalidad": "Presencial",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-dec387af458a",
+   "banco": "spin",
+   "comercio": "Recarga Bip! (Movired)",
+   "titulo": "50% de descuento en tu recarga BIP! Y BIP!QR",
+   "descripcion": "Válido todos los días al pagar con Tarjeta Spin Visa en movired.cl Válido entre el 01/01/2026 hasta el 31/12/2026 Beneficio exclusivo para clientes que carguen su Tarjeta Bip! O Bip QR con Tarjeta Spin Visa en Movired.cl, recibirán un 50% de devolución en sus recargas (Tope dscto.mensual por cliente $10.000). El descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Revisa condiciones en https://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
+   "pct": 50,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope dscto.mensual por cliente $10.000",
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "imagen": null,
    "regiones": [],
    "comunas": []
   },

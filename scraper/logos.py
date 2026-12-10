@@ -30,6 +30,7 @@ HOMES = {
     "security": "https://www.bancosecurity.cl/",
     "tenpo": "https://www.tenpo.cl/",
     "mach": "https://www.machbank.cl/",
+    # spin: web/logos/spin.png bajado a mano (tarjetaspin.cl no envía la cadena completa del certificado)
 }
 EXT = {"image/png": "png", "image/svg+xml": "svg", "image/jpeg": "jpg", "image/webp": "webp",
        "image/x-icon": "ico", "image/vnd.microsoft.icon": "ico"}

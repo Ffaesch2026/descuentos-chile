@@ -25,7 +25,7 @@ SALIDA = ROOT / "data" / "descuentos.json"
 WEB_DATA = ROOT / "web" / "data" / "descuentos.json"
 
 BANCOS = ["bancochile", "santander", "bci", "bancoestado", "scotiabank", "itau",
-          "falabella", "ripley", "cencosud", "security", "tenpo", "mach", "bice"]
+          "falabella", "ripley", "cencosud", "security", "tenpo", "mach", "bice", "spin"]
 
 
 MANUALES = ROOT / "data" / "manuales.json"

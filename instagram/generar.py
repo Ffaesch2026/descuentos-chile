@@ -37,6 +37,7 @@ BANCOS = [
     ("falabella", "Banco Falabella", "#3a8f2a"), ("ripley", "Banco Ripley", "#5b2a86"),
     ("cencosud", "Tarjeta Cencosud", "#0068b3"), ("security", "Banco Security", "#6d1f6b"),
     ("tenpo", "Tenpo", "#00a88a"), ("mach", "MACH", "#6c2bd9"), ("bice", "Banco BICE", "#0a2d6e"),
+    ("spin", "Tarjeta Spin (Cruz Verde)", "#7449d1"),
 ]
 # Filas cuyo "comercio" es en realidad una categoría (ej. MACH publica "Restaurantes")
 GENERICOS = {"restaurantes", "restaurant", "cuponera generica", "cuponera genérica", "restaurantes adheridos", "comercios adheridos", "supermercados", "farmacias"}
@@ -645,7 +646,8 @@ HASHTAG_MARCA = "#descuentosalmes"
 HASHTAG_BANCO = {"bancochile": "bancodechile", "santander": "santanderchile", "bci": "bcichile",
                  "bancoestado": "bancoestado", "scotiabank": "scotiabankchile", "itau": "itauchile",
                  "falabella": "bancofalabella", "ripley": "bancoripley", "cencosud": "tarjetacencosud",
-                 "security": "bancosecurity", "tenpo": "tenpo", "mach": "somosmach", "bice": "bancobice"}
+                 "security": "bancosecurity", "tenpo": "tenpo", "mach": "somosmach", "bice": "bancobice",
+                 "spin": "tarjetaspin"}
 HASHTAG_RUBRO = {"restaurantes": "restaurantes{ciudad}", "cafeterias": "cafeterias{ciudad}", "combustible": "bencina",
                  "farmacias": "farmacias", "viajes": "viajes", "entretencion": "panoramas{ciudad}",
                  "vestuario": "vestuario", "delivery": "delivery", "supermercados": "supermercados", "otros": "beneficios"}
@@ -869,7 +871,7 @@ def renderizar(htmls: list[str], out: Path) -> None:
 MAX_COMUNAS_LOCAL = 4   # un descuento con locales en más comunas es una cadena: va en los posts generales
 BANCO_CORTO = {"bancochile": "B. de Chile", "santander": "Santander", "bci": "BCI", "bancoestado": "BancoEstado",
                "scotiabank": "Scotiabank", "itau": "Itaú", "falabella": "Falabella", "ripley": "Ripley",
-               "cencosud": "Cencosud", "security": "Security", "tenpo": "Tenpo", "mach": "MACH", "bice": "BICE"}
+               "cencosud": "Cencosud", "security": "Security", "tenpo": "Tenpo", "mach": "MACH", "bice": "BICE", "spin": "Spin"}
 CSS_REG = """
 .rrow{display:grid;grid-template-columns:64px 112px 1fr auto;align-items:center;height:40px;padding:0 10px;border-top:1px solid #e6ebe9;font-size:22px;gap:6px}
 .rrow:nth-child(even of .rrow){background:#f4f6f5}
