@@ -68,7 +68,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 ## Reglas de Instagram (`instagram/`)
 
 - **Calendario** (`calendario.json`, 7:00 Chile): día 2 Restaurantes RM + Cafeterías y heladerías RM,
-  3 Combustible todo Chile, 4 Salud y farmacias RM, 5 Entretención RM, 6 Viajes + Delivery + Vestuario RM,
+  3 Combustible todo Chile, 4 Salud y farmacias RM + Belleza y bienestar RM, 5 Entretención RM + Deporte RM
+  (Belleza y Deporte desde ene-2027), 6 Viajes + Delivery + Vestuario RM,
   7 Restaurantes Regiones. Supermercados existe pero está inactivo (pocos descuentos y engañosos).
   `ajuste_dias` corre un mes completo (diciembre 2026 = −1 día, pedido por el dueño solo para ese mes).
 - **Portada** de todo carrusel de descuentos: encabezado `DESCUENTOS CON TARJETA - MES AÑO` (mes de los datos).

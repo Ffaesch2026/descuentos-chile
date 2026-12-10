@@ -26,8 +26,20 @@
    "activo": true
   },
   {
+   "dia": 4,
+   "rubro": "belleza",
+   "region": "RM",
+   "activo": true
+  },
+  {
    "dia": 5,
    "rubro": "entretencion",
+   "region": "RM",
+   "activo": true
+  },
+  {
+   "dia": 5,
+   "rubro": "deporte",
    "region": "RM",
    "activo": true
   },
