@@ -486,46 +486,85 @@ def _tema(iconos, grande, extra_portada="", franja=None):
 
 
 # ---- Enero: vacaciones, playa y olas ----
-def _gaviota(x, y, r, op=.6):
-    return _g(f'<path d="M{x - r} {y} q{r * .5:.0f} {-r * .55:.0f} {r} 0 q{r * .5:.0f} {-r * .55:.0f} {r} 0"/>', op, 3)
+def _gaviota(x, y, r, op=.95, dir_=1):
+    """Gaviota en vuelo, a color: alas largas y curvas (gris perla con puntas negras y una mancha blanca),
+    cuerpo y cabeza blancos, pico amarillo con la mancha roja típica y ojo oscuro. r = media envergadura."""
+    def P(px, py, s_=1):
+        return f"{x + s_ * px * r:.1f} {y + py * r:.1f}"
+    lw = max(r * .025, 1)
+    alas = ""
+    for s_ in (-1, 1):
+        ala = (f"M{P(.06, -.02, s_)} C{P(.18, -.28, s_)} {P(.38, -.36, s_)} {P(.5, -.26, s_)}"
+               f" C{P(.66, -.16, s_)} {P(.84, -.02, s_)} {P(1, .14, s_)}"
+               f" C{P(.82, .08, s_)} {P(.64, .04, s_)} {P(.52, -.04, s_)}"
+               f" C{P(.4, .04, s_)} {P(.22, .1, s_)} {P(.04, .1, s_)}Z")
+        punta = (f"M{P(.78, .02, s_)} C{P(.86, .05, s_)} {P(.94, .1, s_)} {P(1, .14, s_)}"
+                 f" C{P(.92, .11, s_)} {P(.84, .1, s_)} {P(.76, .07, s_)}Z")
+        alas += (f'<path d="{ala}" fill="url(#alaGaviota)" stroke="#64748b" stroke-width="{lw:.1f}" stroke-linejoin="round"/>'
+                 f'<path d="{punta}" fill="#1f2937"/>'
+                 f'<circle cx="{x + s_ * .9 * r:.1f}" cy="{y + .095 * r:.1f}" r="{max(r * .018, .8):.1f}" fill="#ffffff"/>')
+    hx, hy = x + dir_ * r * .16, y - r * .04
+    cuerpo = (f'<path d="M{x - dir_ * r * .3:.1f} {y + r * .07:.1f} C{x - dir_ * r * .1:.1f} {y - r * .04:.1f} {x + dir_ * r * .1:.1f} {y - r * .04:.1f}'
+              f' {hx:.1f} {hy:.1f} C{x + dir_ * r * .12:.1f} {y + r * .1:.1f} {x - dir_ * r * .1:.1f} {y + r * .14:.1f} {x - dir_ * r * .3:.1f} {y + r * .07:.1f}Z"'
+              f' fill="#ffffff" stroke="#64748b" stroke-width="{lw:.1f}"/>'
+              f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="{r * .085:.1f}" fill="#ffffff" stroke="#64748b" stroke-width="{lw:.1f}"/>'
+              f'<path d="M{hx + dir_ * r * .07:.1f} {hy - r * .015:.1f} L{hx + dir_ * r * .2:.1f} {hy + r * .02:.1f} L{hx + dir_ * r * .07:.1f} {hy + r * .04:.1f}Z" fill="#facc15"/>'
+              f'<circle cx="{hx + dir_ * r * .165:.1f}" cy="{hy + r * .022:.1f}" r="{max(r * .012, .7):.1f}" fill="#dc2626"/>'
+              f'<circle cx="{hx + dir_ * r * .02:.1f}" cy="{hy - r * .02:.1f}" r="{max(r * .016, .8):.1f}" fill="#111827"/>')
+    grad = ('<defs><linearGradient id="alaGaviota" x1="0" y1="0" x2="0" y2="1">'
+            '<stop offset="0" stop-color="#f8fafc"/><stop offset=".55" stop-color="#cbd5e1"/><stop offset="1" stop-color="#94a3b8"/></linearGradient></defs>')
+    return f'<g opacity="{op}">{grad}{alas}{cuerpo}</g>'
 
 
-def _quitasol(x, y, r, op=.75):
-    """Quitasol de playa inclinado, con gajos y el palo clavado en la arena (x, y = punta del palo)."""
+def _sol_color(x, y, r, op=.95):
     import math
-    top_y = y - r * 2.1
-    cuerpo = (f'<path d="M{x - r} {top_y + r * .55:.0f} Q{x} {top_y - r * .55:.0f} {x + r} {top_y + r * .55:.0f}"/>'
-              + "".join(f'<path d="M{x - r + k * r * .5:.0f} {top_y + r * .55:.0f} q{r * .25:.0f} {-r * .2:.0f} {r * .5:.0f} 0"/>' for k in range(4))
-              + f'<path d="M{x - r * .5:.0f} {top_y + r * .55:.0f} Q{x - r * .15:.0f} {top_y - r * .1:.0f} {x} {top_y - r * .02:.0f}'
-              f' M{x + r * .5:.0f} {top_y + r * .55:.0f} Q{x + r * .15:.0f} {top_y - r * .1:.0f} {x} {top_y - r * .02:.0f}"/>'
-              + f'<path d="M{x} {top_y - r * .02:.0f} V{y}"/>')
-    return _g(f'<g transform="rotate(-14 {x} {y})">{cuerpo}</g>', op, 4)
+    rayos = "".join(f'<path d="M{x + math.cos(a) * r * .68:.0f} {y + math.sin(a) * r * .68:.0f}L{x + math.cos(a) * r:.0f} {y + math.sin(a) * r:.0f}"/>'
+                    for a in [i * math.pi / 6 for i in range(12)])
+    return (f'<g opacity="{op}"><g stroke="#fbbf24" stroke-width="{max(r * .09, 2):.1f}" stroke-linecap="round">{rayos}</g>'
+            f'<circle cx="{x}" cy="{y}" r="{r * .5:.0f}" fill="#fde047" stroke="#f59e0b" stroke-width="{max(r * .06, 1.5):.1f}"/></g>')
 
 
-def _palmera(x, y, alto, op=.7, dir_=1):
-    """Palmera: tronco curvo con anillos y hojas arqueadas con foliolos (x, y = base del tronco)."""
-    import math
+def _quitasol(x, y, r, op=.95):
+    """Quitasol de playa abombado, a gajos rojos y blancos, con palo de madera (x, y = punta del palo)."""
+    top = y - r * 2.2
+    base = top + r * .7
+    xs = [x - r + k * r * .5 for k in range(5)]
+    gajos = ""
+    for k in range(4):
+        a, b = xs[k], xs[k + 1]
+        ca = (x + (a - x) * .55, top + (base - top) * .1)   # curva de la costura (abombada)
+        cb = (x + (b - x) * .55, top + (base - top) * .1)
+        color = "#ef4444" if k % 2 == 0 else "#ffffff"
+        gajos += (f'<path d="M{x} {top:.0f} Q{ca[0]:.0f} {ca[1]:.0f} {a:.0f} {base:.0f} Q{(a + b) / 2:.0f} {base - r * .22:.0f} {b:.0f} {base:.0f}'
+                  f' Q{cb[0]:.0f} {cb[1]:.0f} {x} {top:.0f}Z" fill="{color}" stroke="#b91c1c" stroke-width="2" stroke-linejoin="round"/>')
+    cuerpo = (f'<path d="M{x} {top:.0f} V{y}" stroke="#92400e" stroke-width="{max(r * .08, 3):.1f}" stroke-linecap="round"/>' + gajos
+              + f'<circle cx="{x}" cy="{top - 3:.0f}" r="{max(r * .07, 3):.1f}" fill="#b91c1c"/>')
+    return f'<g opacity="{op}" transform="rotate(-14 {x} {y})">{cuerpo}</g>'
+
+
+def _palmera(x, y, alto, op=.95, dir_=1):
+    """Palmera a color: tronco café con anillos, hojas verdes y cocos (x, y = base del tronco)."""
     tx, ty = x + dir_ * alto * .22, y - alto
     cx0, cy0 = x - dir_ * alto * .04, y - alto * .5
-    el = f'<path d="M{x} {y} Q{cx0:.0f} {cy0:.0f} {tx:.0f} {ty:.0f}"/>'
+    el = f'<path d="M{x} {y} Q{cx0:.0f} {cy0:.0f} {tx:.0f} {ty:.0f}" fill="none" stroke="#a16207" stroke-width="{alto * .07:.0f}" stroke-linecap="round"/>'
     for k in range(1, 8):
         t = k / 8
         px = (1 - t) ** 2 * x + 2 * (1 - t) * t * cx0 + t ** 2 * tx
         py = (1 - t) ** 2 * y + 2 * (1 - t) * t * cy0 + t ** 2 * ty
-        el += f'<path d="M{px - alto * .035:.0f} {py + 3:.0f} l{alto * .07:.0f} -6"/>'
+        el += f'<path d="M{px - alto * .035:.0f} {py + 3:.0f} l{alto * .07:.0f} -6" stroke="#713f12" stroke-width="3" stroke-linecap="round"/>'
     L = alto * .5
-    for lado, sube, caida in ((-1, .30, .55), (-1, .42, .2), (1, .42, .2), (1, .30, .55), (-1, .15, .85), (1, .15, .85)):
+    hojas = ""
+    for lado, sube, caida, verde in ((-1, .15, .85, "#15803d"), (1, .15, .85, "#15803d"), (-1, .30, .55, "#16a34a"),
+                                     (1, .30, .55, "#16a34a"), (-1, .42, .2, "#22c55e"), (1, .42, .2, "#22c55e")):
         ex, ey = tx + lado * L, ty + L * caida
         qx, qy = tx + lado * L * .45, ty - L * sube
-        el += f'<path d="M{tx:.0f} {ty:.0f} Q{qx:.0f} {qy:.0f} {ex:.0f} {ey:.0f}"/>'
-        for k in range(2, 9):  # foliolos colgando a lo largo de la hoja
-            t = k / 9
-            px = (1 - t) ** 2 * tx + 2 * (1 - t) * t * qx + t ** 2 * ex
-            py = (1 - t) ** 2 * ty + 2 * (1 - t) * t * qy + t ** 2 * ey
-            l = L * .16 * (1 - t * .5)
-            el += f'<path d="M{px:.0f} {py:.0f} l{lado * l * .35:.0f} {l:.0f}"/>'
-    el += f'<circle cx="{tx - 8:.0f}" cy="{ty + 12:.0f}" r="6"/><circle cx="{tx + 7:.0f}" cy="{ty + 15:.0f}" r="6"/>'
-    return _g(el, op, 3)
+        q2x, q2y = tx + lado * L * .5, ty - L * sube + L * .28
+        hojas += (f'<path d="M{tx:.0f} {ty:.0f} Q{qx:.0f} {qy:.0f} {ex:.0f} {ey:.0f} Q{q2x:.0f} {q2y:.0f} {tx:.0f} {ty + 4:.0f}Z" '
+                  f'fill="{verde}" stroke="#14532d" stroke-width="2" stroke-linejoin="round"/>'
+                  f'<path d="M{tx:.0f} {ty:.0f} Q{qx:.0f} {qy + L * .1:.0f} {ex:.0f} {ey:.0f}" fill="none" stroke="#14532d" stroke-width="1.5"/>')
+    cocos = (f'<circle cx="{tx - 9:.0f}" cy="{ty + 12:.0f}" r="{alto * .035:.0f}" fill="#78350f"/>'
+             f'<circle cx="{tx + 8:.0f}" cy="{ty + 15:.0f}" r="{alto * .035:.0f}" fill="#92400e"/>')
+    return f'<g opacity="{op}">{el}{hojas}{cocos}</g>'
 
 
 def _mar(op=.35):
@@ -535,44 +574,55 @@ def _mar(op=.35):
             f'<rect x="0" y="{H * .45:.0f}" width="{W}" height="{H * .55:.0f}" fill="url(#mar)"/>')
 
 
-def _arena(y, op=.14):
-    """Franja de arena (relleno suave) en el borde inferior."""
-    return (f'<path d="M0 {y} Q270 {y - 18} 540 {y} T1080 {y} V{H} H0Z" fill="#fde68a" opacity="{op}"/>')
+def _arena(y, op=.9):
+    """Franja de arena dorada en el borde inferior."""
+    return (f'<path d="M0 {y} Q270 {y - 14} 540 {y} T1080 {y} V{H} H0Z" fill="#fcd34d" opacity="{op}"/>'
+            f'<path d="M0 {y + 10} Q270 {y - 4} 540 {y + 10} T1080 {y + 10} V{H} H0Z" fill="#f5c451" opacity="{op}"/>')
 
 
-def _olas_fondo(y, op=.45, filas=2, amp=12, paso=90, desde=0):
-    """Olas desde x=desde hasta el borde derecho (por defecto a lo ancho)."""
+def _olas_fondo(y, op=.9, filas=2, amp=12, paso=90, desde=0, relleno=True):
+    """Olas turquesa con espuma blanca, desde x=desde hasta el borde derecho."""
     el = ""
     for f in range(filas):
         yy = y + f * amp * 1.6
         x0 = desde - (paso / 2 if f % 2 else 0)
         n = int((W - x0) / paso) + 2
         d = f"M{x0:.0f} {yy:.0f}" + "".join(f" q{paso / 4:.0f} {-amp} {paso / 2:.0f} 0 t{paso / 2:.0f} 0" for _ in range(n))
-        el += f'<path d="{d}"/>'
-    return _g(el, op, 3)
+        if relleno:
+            el += f'<path d="{d} V{yy + amp * 2.2:.0f} H{x0:.0f}Z" fill="{("#22d3ee", "#06b6d4", "#0891b2")[f % 3]}" opacity=".55"/>'
+        el += f'<path d="{d}" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>'
+    return f'<g opacity="{op}">{el}</g>'
 
 
-def _franja_enero(op=.55):
-    iconos = [_sol, _gaviota, _ola]
-    return "".join(iconos[k % 3](x, 26, 14, op) for k, x in enumerate(range(90, 1060, 110)))
+def _franja_enero(op=.9):
+    el = ""
+    for k, x in enumerate(range(90, 1060, 110)):
+        if k % 3 == 0:
+            el += _sol_color(x, 26, 16, op)
+        elif k % 3 == 1:
+            el += _gaviota(x, 30, 26, op, 1 if k % 2 else -1)
+        else:
+            el += _olas_fondo(26, op, 1, 5, 18, desde=x - 18, relleno=False).replace(f"M{x - 18:.0f} 26", f"M{x - 18:.0f} 26", 1) if False else \
+                  f'<path d="M{x - 18} 26 q4.5 -6 9 0 t9 0 t9 0 t9 0" fill="none" stroke="#a5f3fc" stroke-width="3" stroke-linecap="round" opacity="{op}"/>' \
+                  f'<path d="M{x - 18} 34 q4.5 -6 9 0 t9 0 t9 0 t9 0" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round" opacity="{op}"/>'
+    return el
 
 
 def _deco_enero(tipo: str) -> str:
     if tipo == "portada":
-        # Mar en degradado, escena de playa sobre "Desliza", olas y arena al pie
-        el = (_mar(.3) + _franja_enero(.5) + _arena(1318, .2)
-              + _palmera(1045, 1196, 190, .7, -1) + _quitasol(890, 1196, 44, .7)
-              + _sol(1015, 520, 38, .45) + _gaviota(950, 640, 18, .45) + _gaviota(1010, 680, 13, .4)
-              + _olas_fondo(1300, .45, 1))
+        # Mar en degradado, escena de playa a color sobre "Desliza", olas y arena al pie
+        el = (_mar(.3) + _franja_enero() + _olas_fondo(1296, .95, 1, 10, 90) + _arena(1322)
+              + _palmera(1045, 1196, 190, .95, -1) + _quitasol(890, 1196, 44)
+              + _sol_color(1015, 520, 40) + _gaviota(950, 650, 48, .95, -1) + _gaviota(1025, 715, 32, .9, -1))
     elif tipo == "cierre":
         # Atardecer sobre el mar a la derecha (sin cruzar los textos de la izquierda)
-        el = (_mar(.3) + _franja_enero(.5) + _arena(1318, .2)
-              + _sol(900, 560, 70, .55) + _olas_fondo(660, .5, 3, 12, 100, desde=740)
-              + _palmera(1030, 1130, 280, .65, -1) + _quitasol(800, 1130, 58, .65)
-              + _gaviota(780, 420, 20, .5) + _gaviota(840, 385, 14, .45) + _gaviota(1010, 440, 16, .45)
-              + _olas_fondo(1300, .4, 1))
+        el = (_mar(.3) + _franja_enero()
+              + _sol_color(900, 560, 70) + _olas_fondo(640, .95, 3, 12, 100, desde=740)
+              + _olas_fondo(1296, .95, 1, 10, 90) + _arena(1322)
+              + _palmera(1030, 1130, 280, .95, -1) + _quitasol(800, 1130, 58)
+              + _gaviota(800, 420, 52, .95) + _gaviota(905, 365, 36, .9) + _gaviota(1010, 455, 42, .95, -1))
     else:  # imágenes con tablas: margen superior y olas al pie, sin tapar información
-        el = _franja_enero(.5) + _olas_fondo(1324, .35, 1, 9, 80)
+        el = _franja_enero() + _olas_fondo(1326, .8, 1, 8, 80)
     return f'<svg class="deco" viewBox="0 0 {W} {H}">{el}</svg>'
 
 

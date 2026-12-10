@@ -75,7 +75,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 - **Portada** de todo carrusel de descuentos: encabezado `DESCUENTOS CON TARJETA - MES AÑO` (mes de los datos).
   No aplica a Cumpleaños.
 - **Color y temática por mes** (`TEMAS_MES`, `DECORACION_MES` en `generar.py`), dibujos sobrios de línea
-  blanca en zonas libres sin tapar información: ene celeste vacaciones (playa: palmera, quitasol, gaviotas, olas y arena al pie, mar en degradado; `_deco_enero`), feb coral San Valentín, mar naranjo
+  blanca en zonas libres sin tapar información: ene celeste vacaciones (playa **a color**, pedido del dueño: palmera verde, quitasol rojo y blanco, gaviotas
+  realistas, sol amarillo, olas turquesa y arena dorada al pie; `_deco_enero`), feb coral San Valentín, mar naranjo
   clases, abr café otoño, may fucsia Día de la Madre, jun gris lluvias, jul verde pino invierno, ago verde
   azulado Mes del Niño, sep azul patrio Fiestas Patrias, oct negro/naranjo Halloween, nov morado jacarandá
   primavera, **dic rojo Navidad**. Cafeterías tiene además ilustración de taza y helado.
