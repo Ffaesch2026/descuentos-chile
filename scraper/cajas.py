@@ -1,0 +1,160 @@
+"""Beneficios para afiliados de cajas de compensación (Los Andes y 18 de Septiembre).
+
+Uso:
+    python -m scraper.cajas                # escribe data/cajas.json
+
+No son descuentos con tarjeta: son convenios por ser afiliado (normalmente anuales). Solo se usan
+para publicaciones de Instagram a pedido (instagram/cajas.py); no van a la web.
+La Araucana bloquea a los navegadores automáticos y Los Héroes casi no informa porcentajes: no se incluyen.
+"""
+from __future__ import annotations
+
+import html
+import json
+import re
+from concurrent.futures import ThreadPoolExecutor
+from datetime import datetime, timezone
+from pathlib import Path
+
+import requests
+from bs4 import BeautifulSoup
+
+ROOT = Path(__file__).resolve().parent.parent
+SALIDA = ROOT / "data" / "cajas.json"
+UA = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131 Safari/537.36"}
+
+# Categoría común (para agrupar en Instagram) a partir de la categoría de cada caja
+CATEGORIAS = ["Salud", "Dental", "Educación", "Turismo y panoramas", "Deporte", "Hogar y servicios"]
+ANDES_CAT = {"salud": "Salud", "bebe": "Salud", "educacion": "Educación", "turismo-y-tiempo-libre": "Turismo y panoramas",
+             "hogar-y-servicios": "Hogar y servicios", "deporte-y-vida-sana": "Deporte",
+             "beneficios-sostenibles": "Hogar y servicios"}
+C18_CAT = {"SALUD": "Salud", "DENTAL": "Dental", "EDUCACIÓN": "Educación", "EDUCACION": "Educación",
+           "TURISMO": "Turismo y panoramas", "RECREACIÓN": "Turismo y panoramas", "RECREACION": "Turismo y panoramas",
+           "SERVICIOS Y OTROS": "Hogar y servicios"}
+DENTAL_RX = re.compile(r"dental|odontol|ortodonc", re.I)
+
+
+def _txt(s: str) -> str:
+    return re.sub(r"\s+", " ", html.unescape(s or "")).strip()
+
+
+def _get(url: str) -> str:
+    r = requests.get(url, headers=UA, timeout=40)
+    r.raise_for_status()
+    return r.text
+
+
+def _pcts(t: str) -> list[int]:
+    return [int(x) for x in re.findall(r"(\d{1,2})\s?%", t) if 0 < int(x) <= 90]
+
+
+def _fecha(t: str) -> str | None:
+    m = re.search(r"(\d{2})-(\d{2})-(\d{4})", t or "")
+    return f"{m[3]}-{m[2]}-{m[1]}" if m else None
+
+
+# ---------- Caja Los Andes ----------
+ANDES = "https://masbeneficios.cajalosandes.cl"
+
+
+def _andes_links() -> dict[str, str]:
+    links: dict[str, str] = {}
+    for cat in ANDES_CAT:
+        soup = BeautifulSoup(_get(f"{ANDES}/{cat}"), "html.parser")
+        for a in soup.select("a[href*='-convenio?beneficio=']"):
+            href = a["href"] if a["href"].startswith("http") else f"{ANDES}/{a['href'].lstrip('/')}"
+            slug = re.search(r"beneficio=([^&]+)", href)[1]
+            pref = href.split(".cl/")[1].split("-convenio")[0]
+            if pref in ANDES_CAT:  # se omite "Grandes beneficios para pensionados"
+                links.setdefault(slug, href)
+    return links
+
+
+def _andes_ficha(url: str) -> dict | None:
+    soup = BeautifulSoup(_get(url), "html.parser")
+    nombre = soup.select_one(".nombre-convenio")
+    if not nombre:
+        return None
+    valor = _txt(soup.select_one(".dcto-numero").get_text(" ") if soup.select_one(".dcto-numero") else "")
+    slug = _txt(soup.select_one(".slug").get_text(" ") if soup.select_one(".slug") else "")
+    filas = {(_txt(tr.find_all("td")[0].get_text(" "))): _txt(tr.find_all("td")[1].get_text(" "))
+             for tr in soup.select(".info-beneficio tr") if len(tr.find_all("td")) == 2}
+    incluye = _txt(soup.select_one(".incluyeText").get_text(" ") if soup.select_one(".incluyeText") else "")
+    detalle = slug[len(valor):].strip() if slug.lower().startswith(valor.lower()) else slug
+    cat = ANDES_CAT[url.split(".cl/")[1].split("-convenio")[0]]
+    if cat == "Salud" and DENTAL_RX.search(f"{nombre.get_text()} {slug} {incluye}"):
+        cat = "Dental"
+    if re.search(r"agotado", f"{valor} {slug}", re.I):
+        return None
+    valor = re.sub(r"\s*(de\s+)?(dcto|dto|descuento)\.?$", "", valor, flags=re.I).strip()
+    return {"caja": "losandes", "comercio": _txt(nombre.get_text(" ")), "categoria": cat, "valor": valor,
+            "detalle": detalle, "texto": incluye[:600], "pct": max(_pcts(valor) or _pcts(slug) or [0]) or None,
+            "modalidad": filas.get("Uso", "").replace("Uso ", ""), "vigencia_hasta": _fecha(filas.get("Vigencia", "")),
+            "regiones": None, "url": url}
+
+
+# ---------- Caja 18 de Septiembre ----------
+C18 = "https://beneficios.caja18.cl"
+
+
+def _c18_links() -> list[str]:
+    links = []
+    for pag in range(1, 20):
+        r = requests.get(f"{C18}/wp-json/wp/v2/posts", params={"per_page": 100, "page": pag, "_fields": "link"},
+                         headers=UA, timeout=60)
+        if r.status_code != 200:
+            break
+        lote = [p["link"] for p in r.json()]
+        links += [l for l in lote if "/trabajadores/" in l]
+        if len(lote) < 100:
+            break
+    return links
+
+
+def _c18_ficha(url: str) -> dict | None:
+    soup = BeautifulSoup(_get(url), "html.parser")
+    titulo = soup.select_one("h1.titulo")
+    if not titulo:
+        return None
+    sub = _txt(soup.select_one("h1.subtitulo").get_text(" ") if soup.select_one("h1.subtitulo") else "")
+    bajada = soup.select_one("p.bajadadetitulo")
+    texto = _txt(bajada.get_text(" ") if bajada else "")
+    cat_raw, regiones = "", ""
+    for p in soup.select(".asoc-emp p"):
+        t = _txt(p.get_text(" "))
+        if t.startswith("Categoria beneficio"):
+            cat_raw = t.replace("Categoria beneficio", "").strip().upper()
+        elif t.startswith("Descuento disponible para la:"):
+            regiones = t.split(":", 1)[1].strip()
+    pcts = _pcts(f"{sub} {texto}")
+    if pcts:
+        valor = f"Hasta {max(pcts)}%" if len(set(pcts)) > 1 else f"{pcts[0]}%"
+        # lo que viene después del % más alto, como detalle corto
+        m = re.search(rf"{max(pcts)}\s?%\s*(?:de\s*)?(?:dcto\.?|descuento|dto\.?)?\s*(?:en\s+)?([^.<]{{3,70}})", texto, re.I)
+        detalle = ("En " + m[1].strip()) if m and len(m[1].strip()) > 3 else ""
+    else:
+        m = re.search(r"\$\s?[\d.]+", texto)
+        valor = f"Desde {m[0].replace(' ', '')}" if m and re.search(r"desde|valor|precio", texto, re.I) else "Precio especial"
+        detalle = sub.capitalize() or texto[:60]
+    n_reg = regiones.count("Región")
+    cat = C18_CAT.get(cat_raw, "Hogar y servicios")
+    return {"caja": "caja18", "comercio": _txt(titulo.get_text(" ")), "categoria": cat, "valor": valor,
+            "detalle": detalle, "texto": texto[:600], "pct": max(pcts) if pcts else None, "modalidad": "",
+            "vigencia_hasta": None,
+            "regiones": "Todo Chile" if n_reg >= 14 else regiones or None, "url": url}
+
+
+def main() -> None:
+    with ThreadPoolExecutor(8) as ex:
+        andes = [x for x in ex.map(_andes_ficha, _andes_links().values()) if x]
+        c18 = [x for x in ex.map(_c18_ficha, _c18_links()) if x]
+    data = {"generado": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+            "cajas": {"losandes": {"nombre": "Caja Los Andes", "sitio": ANDES, "cantidad": len(andes)},
+                      "caja18": {"nombre": "Caja 18 de Septiembre", "sitio": f"{C18}/trabajadores/", "cantidad": len(c18)}},
+            "beneficios": andes + c18}
+    SALIDA.write_text(json.dumps(data, ensure_ascii=False, indent=1), "utf-8")
+    print(f"Los Andes: {len(andes)} · Caja 18: {len(c18)} → {SALIDA}")
+
+
+if __name__ == "__main__":
+    main()
