@@ -210,7 +210,7 @@ def _rubro_final(rubro: str | None, comercio: str, titulo: str, descripcion: str
     # Los bancos usan "Vestuario/Hogar" u "Otros" como categoría amplia: si el nombre del comercio
     # indica claramente otro rubro (un cine, una boletería, una farmacia...), gana el nombre
     nuevos = date.today().isoformat() >= RUBROS_NUEVOS_DESDE
-    if re.search(r"(?<![a-z])(lipigas|abastible|gasco)(?![a-z])", sin_tildes(comercio).lower()):
+    if re.search(r"(?<![a-z])(lipigas|abastible|gasco)(?![a-z])", sin_tildes(comercio).lower()) and (nuevos or r == "vestuario"):
         return "vestuario" if nuevos else "otros"  # gas licuado: gasto del hogar (pedido del dueño, ene-2027)
     if r == "vestuario" and re.search(r"(?<![a-z])prosegur(?![a-z])", sin_tildes(comercio).lower()):
         return "otros"  # seguridad: no es vestuario ni hogar
