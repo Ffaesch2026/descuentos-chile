@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-09T12:23:35+00:00",
+ "generado": "2026-12-10T16:08:11+00:00",
  "descuentos": [
   {
    "comercio": "A las Rocas",
@@ -718,6 +718,21 @@
    "fuente": "https://banco.bice.cl/personas/beneficios/le-vice"
   },
   {
+   "comercio": "LG",
+   "titulo": "LG",
+   "descripcion": "Personas Beneficios BICE LG LG Shopping Fecha límite: Hasta 31 de Diciembre de 2026 ¿Dónde?: Online Visítanos en: Dirección Online Ciudades Online Ir a sitio web Descripción del beneficio: 10% de dcto. adicional en productos seleccionados y hasta 12 cuotas sin interés CAE: 1,47%. Para hacer válido el beneficio: Ingresa a tiendas online y elige tus productos. Luego ingresa en la casilla de cupón los primeros 6 dígitos de tu tarjeta débito y crédito Banco BICE y el descuento se verá reflejado en el total a pagar, en productos seleccionados. Además puedes pagar con tu tarjeta de crédito tienes ha",
+   "pct": 47,
+   "rubro": null,
+   "dias": null,
+   "tarjetas": [
+    "Tarjeta de crédito BICE",
+    "Tarjeta de débito BICE"
+   ],
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://banco.bice.cl/personas/beneficios/lg",
+   "fuente": "https://banco.bice.cl/personas/beneficios/lg"
+  },
+  {
    "comercio": "Lipka",
    "titulo": "Lipka",
    "descripcion": "Personas Beneficios BICE Lipka Lipka Shopping Fecha límite: Hasta 31 de Diciembre de 2026 ¿Dónde?: Tienda Online Dirección Open Kennedy, Las Condes. Mercado Urbano Tobalaba, Las Condes. C.C. Apumanque, Las Condes. Mall del Centro Concepción. Concepción. Ciudades Las condes, concepción y tienda online. Ir a sitio web Descripción del beneficio: 20% de dcto. todos los lunes en tienda online y tiendas físicas con tus Tarjetas BICE. Tu destino para aromas que calman, encantan y te transportan. Desde 2010, nos hemos comprometido a ofrecer los mejores productos aromáticos para el hogar, el jardín y l",
@@ -849,6 +864,20 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://banco.bice.cl/personas/beneficios/melinas",
    "fuente": "https://banco.bice.cl/personas/beneficios/melinas"
+  },
+  {
+   "comercio": "Banco BICE",
+   "titulo": "Banco BICE",
+   "descripcion": "Banco BICE ¿Viajar, estudiar o un nuevo auto? Que nada te detenga Haz realidad tus proyectos con nuestro Crédito de Consumo Conoce más Haz crecer tus ahorros con una Tasa Especial 4,92% anual Simula tu Depósito a Plazo y contrata 100% digital. Conoce más ¡Hasta 50% de dcto. para tus compras en estas fiestas! Descubre beneficios para tus preparativos y ese regalo especial que estás buscando, con tus Tarjetas Banco BICE. Saber más ¡10 cuotas sin interés en educación! Exclusivo con Tarjeta de Crédito Signature, Infinite y Limitless Banco BICE. CAE: 1,45%. Saber más 1 2 3 4 Crédito de consumo ¿Via",
+   "pct": 100,
+   "rubro": "combustible",
+   "dias": null,
+   "tarjetas": [
+    "Tarjeta de crédito BICE"
+   ],
+   "vigencia_hasta": null,
+   "url": "https://banco.bice.cl/personas/beneficios/micopiloto-shell",
+   "fuente": "https://banco.bice.cl/personas/beneficios/micopiloto-shell"
   },
   {
    "comercio": "Moretta Wines",
@@ -1049,14 +1078,14 @@
   {
    "comercio": "Primeros Pueblos",
    "titulo": "Primeros Pueblos",
-   "descripcion": "Personas Beneficios BICE Primeros Pueblos Primeros Pueblos Shopping Fecha límite: Hasta 01 de Enero de 2027 ¿Dónde?: Tienda Online y Presencial Visítanos en: Dirección Nueva Costanera 3900 L.288 Planta Baja, Casa Costanera, Vitacura, Santiago. Arturo Prat 427, Temuco. Av. Jorge Alessandri Rodríguez 3177 Módulo MBL-112 Sector Aires, Piso 1. Talcahuano. Ciudades Online Región Metropolitana Temuco Talcahuano Ir a sitio web Descripción del beneficio: 15% dcto. en el total de tu compra en tienda online y de manera presencial en tiendas pagando con Tarjeta débito o crédito Banco BICE. Primeros Puebl",
+   "descripcion": "Personas Beneficios BICE Primeros Pueblos Primeros Pueblos Shopping Fecha límite: Hasta 31 de Diciembre de 2026 ¿Dónde?: Tienda Online y Presencial Visítanos en: Dirección Nueva Costanera 3900 L.288 Planta Baja, Casa Costanera, Vitacura, Santiago. Arturo Prat 427, Temuco. Av. Jorge Alessandri Rodríguez 3177 Módulo MBL-112 Sector Aires, Piso 1. Talcahuano. Ciudades Online Región Metropolitana Temuco Talcahuano Ir a sitio web Descripción del beneficio: 15% dcto. en el total de tu compra en tienda online y de manera presencial en tiendas pagando con Tarjeta débito o crédito Banco BICE. Primeros P",
    "pct": 15,
    "rubro": null,
    "dias": null,
    "tarjetas": [
     "Tarjeta de crédito BICE"
    ],
-   "vigencia_hasta": "2027-01-01",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://banco.bice.cl/personas/beneficios/primeros-pueblos",
    "fuente": "https://banco.bice.cl/personas/beneficios/primeros-pueblos"
   },
@@ -1543,7 +1572,7 @@
   {
    "comercio": "Visa",
    "titulo": "Visa - 35% en cashback por compras en EEUU",
-   "descripcion": "Personas Beneficios BICE Visa - 35% en cashback por compras en EEUU Visa - 35% en cashback por compras en EEUU Shopping Fecha límite: Hasta 31 de Diciembre de 2026 ¿Dónde?: Online Visítanos en: Ciudades Online Descripción del beneficio: Obtén hasta un 35% de cashback inscribiendo tu tarjeta Visa Banco BICE en Cashback VISA y comprando en hoteles, restaurantes y tiendas seleccionadas en EEUU Para hacer válido el beneficio: Para acceder a este beneficio debes: 1) Crear una cuenta a través del sitio de Cashback Visa 2) Registrar tus tarjetas de débito Visa Banco BICE o crédito Visa Banco BICE par",
+   "descripcion": "Personas Beneficios BICE Visa - 35% en cashback por compras en EEUU Visa - 35% en cashback por compras en EEUU Shopping Fecha límite: Hasta 31 de Diciembre de 2026 ¿Dónde?: Online Visítanos en: Ciudades Online Ir a sitio web Descripción del beneficio: Obtén hasta un 35% de cashback inscribiendo tu tarjeta Visa Banco BICE en Cashback VISA y comprando en hoteles, restaurantes y tiendas seleccionadas en EEUU Para hacer válido el beneficio: Para acceder a este beneficio debes: 1) Crear una cuenta a través del sitio de Cashback Visa 2) Registrar tus tarjetas de débito Visa Banco BICE o crédito Visa",
    "pct": 35,
    "rubro": "viajes",
    "dias": null,
