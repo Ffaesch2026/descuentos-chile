@@ -5,3 +5,5 @@ __pycache__/
 scripts/*.log
 instagram/salida/
 scripts/ultima-actualizacion.txt
+reels/out/
+reels/node_modules/
