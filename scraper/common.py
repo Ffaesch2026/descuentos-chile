@@ -252,6 +252,20 @@ def tipo_tarjeta(nombre: str) -> str:
     return "credito"
 
 
+_CODIGO_RX = re.compile(r"\b[A-Z][A-Z0-9]{5,20}\b")
+
+
+def extraer_codigos(texto: str) -> list[str]:
+    """Códigos de descuento para apps (ej. BCHPEYA1226): mayúsculas con algún número.
+    Se leen del texto completo antes de recortar la descripción (en BancoEstado el código
+    viene al final, en los pasos para usarlo)."""
+    vistos = []
+    for c in _CODIGO_RX.findall(texto or ""):
+        if re.search(r"\d", c) and len(re.findall(r"[A-Z]", c)) >= 3 and c not in vistos:
+            vistos.append(c)
+    return vistos[:4]
+
+
 def nuevo_descuento(
     *,
     banco: str,
@@ -302,6 +316,7 @@ def nuevo_descuento(
         "comercio": comercio,
         "titulo": titulo,
         "descripcion": descripcion[:600],
+        "codigos": extraer_codigos(f"{titulo} {descripcion}"),
         "pct": pct,
         "rubro": _rubro_final(rubro, comercio, titulo, descripcion),
         "dias": sorted(set(dias)),

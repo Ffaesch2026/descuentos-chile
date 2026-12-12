@@ -865,8 +865,9 @@ def descripcion(sel, data, a, rubro_txt, region_txt, mes_txt, gen) -> str:
     for bid, filas in sel.items():
         d = max(filas, key=lambda x: (x["_orden"], -len(x["dias"])))
         destacados.append(f"• {nombres[bid]}: {_valor_texto(d['_valor'])} en {nombre_comercio(d)} ({_dias_texto(d['dias'])})")
-    codigos_txt = "🎟️ En la penúltima imagen están los códigos de descuento de cada banco para PedidosYa, Rappi y Justo." \
-        if a.rubro == "delivery" else ""
+    apps = [p[1] for p in filas_codigos(data["descuentos"])] if a.rubro == "delivery" else []
+    codigos_txt = ("🎟️ En la penúltima imagen están los códigos de descuento de cada banco para "
+                   + (", ".join(apps[:-1]) + " y " + apps[-1] if len(apps) > 1 else apps[0]) + ".") if apps else ""
     lectura = ("💳 Cómo leerlo: en cada banco, la franja de color indica a qué tarjetas aplica "
                "(crédito y débito, solo crédito o solo tarjetas premium como Black o Infinite)."
                if a.por_tarjeta else "")
@@ -901,19 +902,29 @@ def descripcion(sel, data, a, rubro_txt, region_txt, mes_txt, gen) -> str:
 
 # ---- Delivery: imagen con los códigos de descuento (PedidosYa, Rappi, Justo…) ----
 PLATAFORMAS = [("pedidosya", "PedidosYa", "#fa0050", r"pedidos ?ya"), ("rappi", "Rappi", "#ff441f", r"rappi"),
-               ("justo", "Justo", "#0f9d58", r"\bjusto\b"), ("ubereats", "Uber Eats", "#06a35a", r"uber ?eats"),
+               ("justo", "Justo", "#0f9d58", r"\bjusto\b"), ("ubereats", "Uber Eats", "#142328", r"uber ?eats"),
                ("didi", "DiDi Food", "#ff7d41", r"didi ?food")]
-_CODIGO_RX = __import__("re").compile(r"\b[A-Z][A-Z0-9]{5,20}\b")
 
 
 def codigos(d: dict) -> list[str]:
-    """Códigos de descuento que aparecen en el título o la descripción (ej. BCHPEYA1126)."""
-    import re as _re
-    vistos = []
-    for c in _CODIGO_RX.findall(f'{d.get("titulo", "")} {d.get("descripcion", "")}'):
-        if _re.search(r"\d", c) and len(_re.findall(r"[A-Z]", c)) >= 3 and c not in vistos:
+    """Códigos de descuento (ej. BCHPEYA1226): los que guardó el scraper antes de recortar la
+    descripción y los que aparecen en el título o la descripción."""
+    from scraper.common import extraer_codigos
+    vistos = list(d.get("codigos") or [])
+    for c in extraer_codigos(f'{d.get("titulo", "")} {d.get("descripcion", "")}'):
+        if c not in vistos:
             vistos.append(c)
     return vistos[:4]
+
+
+def _pide_codigo(d: dict) -> bool:
+    """El banco dice que hay que ingresar un código o cupón, pero no lo pudimos leer."""
+    import re as _re
+    t = f'{d.get("titulo", "")} {d.get("descripcion", "")}'.lower()
+    return bool(_re.search(r"c[óo]digo|promocode|cup[óo]n", t)) and "automátic" not in t and "automatic" not in t
+
+
+SIN_CODIGO = "Ver código en el sitio del banco"
 
 
 def _tope_corto(t: str) -> str:
@@ -935,15 +946,19 @@ def filas_codigos(descuentos) -> list[tuple]:
     import re as _re
     grupos = {}
     for d in descuentos:
-        cs = codigos(d)
-        if not cs:
-            continue
         txt = f'{d["comercio"]} {d.get("titulo", "")}'.lower()
         plat = next((p for p in PLATAFORMAS if _re.search(p[3], txt)), None)
         if not plat:
             continue
         com = nombre_comercio(d)
         resto = _re.sub(r"(?i)\s*[-–]?\s*(pedidos ?ya|rappi|justo|uber ?eats|didi ?food)\s*", " ", com).strip(" -–")
+        cs = codigos(d)
+        # Descuento de la app misma que pide código, pero el código no se pudo leer (ej. BancoEstado
+        # pone el de Uber Eats al final de los pasos): igual se muestra, con aviso de ver el sitio.
+        if not cs and not resto and valor(d) and _pide_codigo(d):
+            cs = [SIN_CODIGO]
+        if not cs:
+            continue
         detalle = resto if resto and plat[0] != "justo" else ("Restaurantes adheridos" if plat[0] == "justo" else "")
         clave = (d["banco"], tuple(cs))
         g = grupos.setdefault(plat[0], {"plat": plat, "filas": {}})
@@ -966,6 +981,8 @@ CSS_COD = """
 .crow .cods div{display:flex;flex-wrap:wrap;gap:6px}
 .code{font-family:ui-monospace,'SFMono-Regular',Menlo,Consolas,monospace;font-weight:700;font-size:21px;letter-spacing:.04em;
   color:#15201d;background:#fff;border:2px dashed var(--pc);border-radius:8px;padding:3px 9px}
+.nocode{font-size:17px;font-weight:700;color:#5d6a66;line-height:1.2}
+.una .nocode{font-size:20px}
 .crow small{font-size:15px;font-weight:600;color:#5d6a66;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .ph{background:var(--pc);color:#fff;height:62px;padding:0 18px;display:flex;align-items:center;justify-content:space-between}
 .ph b{font-family:'Bricolage Grotesque',sans-serif;font-weight:800;font-size:30px}
@@ -988,7 +1005,8 @@ def html_codigos(plataformas, mes_txt, n, total) -> str:
         return (f'<div class="crow"><span class="bk" style="--bc:{colores.get(f["banco"], "#333")}">'
                 f'<b>{e(BANCO_CORTO.get(f["banco"], f["banco"]))}</b><i>{e(f["tarjeta"])}</i></span>'
                 f'<span class="v">{e(f["valor"])}</span><span class="cods"><div>'
-                + "".join(f'<span class="code">{e(c)}</span>' for c in f["codigos"]) +
+                + "".join(f'<span class="code">{e(c)}</span>' if c != SIN_CODIGO else f'<span class="nocode">{e(c)}</span>'
+                          for c in f["codigos"]) +
                 f'</div>{f"<small>{e(extra)}</small>" if extra else ""}</span></div>')
     # Pocas filas: una sola columna a todo el ancho; muchas: dos columnas equilibradas
     una = sum(len(p[3]) for p in plataformas) + 1.4 * len(plataformas) <= 15

@@ -92,7 +92,9 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   reels. Orden: marca `#descuentosalmes`, rubro (con ciudad si aplica, ej. #restaurantessantiago), la cadena
   conocida del post (#cinepolis, #starbuckschile; `CADENAS_CONOCIDAS`) y los bancos con más descuentos
   (#bancoestado, #santanderchile; `HASHTAG_BANCO`). Cumpleaños y Black Friday siguen la misma regla.
-- **Delivery** lleva una imagen extra con los **códigos de descuento** por app (PedidosYa, Rappi, Justo…).
+- **Delivery** lleva una imagen extra con los **códigos de descuento** por app (PedidosYa, Rappi, Justo, Uber Eats…).
+  El scraper guarda los códigos (`codigos`) antes de recortar la descripción (BancoEstado los pone al final). Si la
+  oferta de la app pide código y no se pudo leer, sale igual con "Ver código en el sitio del banco" (nunca inventar códigos).
 - **Regiones** (`--region REG`): restaurantes por comuna fuera de la RM, de norte a sur, solo locales
   (≤ 4 comunas), los mejores de cada comuna.
 - Un banco sin datos del mes en curso **no aparece** (no publicar descuentos de un mes anterior).
