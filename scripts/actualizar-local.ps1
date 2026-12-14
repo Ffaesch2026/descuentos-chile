@@ -5,7 +5,7 @@
 # Uso manual:  powershell -ExecutionPolicy Bypass -File scripts\actualizar-local.ps1
 # Para dejarlo automático, ejecutar una vez scripts\instalar-tarea.ps1
 
-param([switch]$Forzar)  # -Forzar: actualizar aunque no toque
+param([switch]$Forzar)  # -Forzar: actualizar aunque no toque (ya se actualizó este mes)
 
 $ErrorActionPreference = "Stop"
 $Repo = Split-Path -Parent $PSScriptRoot
@@ -40,11 +40,13 @@ function Leer-Bancos {
 $Marca = Join-Path $Repo "scripts\ultima-actualizacion.txt"
 
 try {
-    # La tarea corre todos los días; solo se actualiza el día 1 de cada mes o si pasaron 3 días o más
-    if (-not $Forzar -and (Test-Path $Marca) -and (Get-Date).Day -ne 1) {
+    # La tarea corre todos los días, pero solo actualiza una vez al mes: el día 1, o el primer día
+    # que el computador esté encendido si ese mes todavía no se ha actualizado
+    if (-not $Forzar -and (Test-Path $Marca)) {
         $ultima = [datetime]::ParseExact((Get-Content $Marca -Raw).Trim(), "yyyy-MM-dd", $null)
-        if (((Get-Date).Date - $ultima).TotalDays -lt 3) {
-            Escribir "Última actualización: $($ultima.ToString('yyyy-MM-dd')). Nada que hacer hoy."
+        $hoy = (Get-Date).Date
+        if ($ultima.Year -eq $hoy.Year -and $ultima.Month -eq $hoy.Month) {
+            Escribir "Última actualización: $($ultima.ToString('yyyy-MM-dd')). La próxima es el día 1 del mes siguiente."
             exit 0
         }
     }

@@ -22,7 +22,7 @@ if (-not (Test-Path $Python)) { & $py.Source -m venv $Venv }
 & $Python -m pip install --quiet -r (Join-Path $Repo "requirements.txt")
 & $Python -m playwright install chromium
 
-Write-Host "3/4  Programando la tarea (todos los días a las 9:00; actualiza el día 1 y cada 3 días)..."
+Write-Host "3/4  Programando la tarea (todos los días a las 9:00; actualiza una vez al mes, el día 1)..."
 $script = Join-Path $Repo "scripts\actualizar-local.ps1"
 $accion = New-ScheduledTaskAction -Execute "powershell.exe" `
     -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$script`"" -WorkingDirectory $Repo
