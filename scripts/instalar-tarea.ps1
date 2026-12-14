@@ -26,7 +26,7 @@ Write-Host "3/4  Programando la tarea (todos los días a las 9:00; actualiza una
 $script = Join-Path $Repo "scripts\actualizar-local.ps1"
 $accion = New-ScheduledTaskAction -Execute "powershell.exe" `
     -Argument "-NoProfile -ExecutionPolicy Bypass -WindowStyle Hidden -File `"$script`"" -WorkingDirectory $Repo
-# Todos los días a las 9:00; el script decide si hace falta actualizar (día 1 o 3+ días sin actualizar)
+# Todos los días a las 9:00; el script decide si hace falta actualizar (día 1, o el primer día del mes que se encienda)
 $diario = New-ScheduledTaskTrigger -Daily -At "09:00"
 $ajustes = New-ScheduledTaskSettingsSet -StartWhenAvailable -RunOnlyIfNetworkAvailable `
     -ExecutionTimeLimit (New-TimeSpan -Minutes 30) -AllowStartIfOnBatteries -DontStopIfGoingOnBatteries
