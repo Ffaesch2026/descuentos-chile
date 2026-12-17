@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-14T12:08:45+00:00",
+ "generado": "2026-12-17T10:58:38+00:00",
  "bancos": {
   "bancochile": {
    "id": "bancochile",
@@ -7,7 +7,7 @@
    "sitio": "https://sitiospublicos.bancochile.cl/personas/beneficios",
    "estado": "ok",
    "cantidad": 807,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "falabella": {
@@ -15,8 +15,8 @@
    "nombre": "Banco Falabella / CMR",
    "sitio": "https://www.bancofalabella.cl/descuentos",
    "estado": "ok",
-   "cantidad": 241,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "cantidad": 243,
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "ripley": {
@@ -24,8 +24,8 @@
    "nombre": "Banco Ripley",
    "sitio": "https://www.bancoripley.cl/beneficios-y-promociones",
    "estado": "ok",
-   "cantidad": 169,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "cantidad": 168,
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "santander": {
@@ -43,7 +43,7 @@
    "sitio": "https://www.tarjetacencosud.cl/publico/beneficios/landing/inicio",
    "estado": "ok",
    "cantidad": 40,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "tenpo": {
@@ -52,7 +52,7 @@
    "sitio": "https://www.tenpo.cl/beneficios",
    "estado": "ok",
    "cantidad": 38,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "mach": {
@@ -61,7 +61,7 @@
    "sitio": "https://www.machbank.cl/beneficios",
    "estado": "ok",
    "cantidad": 20,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "security": {
@@ -69,8 +69,8 @@
    "nombre": "Banco Security",
    "sitio": "https://personas.bancosecurity.cl/beneficios",
    "estado": "ok",
-   "cantidad": 161,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "cantidad": 163,
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "bancoestado": {
@@ -87,8 +87,8 @@
    "nombre": "Scotiabank",
    "sitio": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "estado": "ok",
-   "cantidad": 211,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "cantidad": 212,
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "itau": {
@@ -96,8 +96,8 @@
    "nombre": "Itaú",
    "sitio": "https://itaubeneficios.cl/beneficios/",
    "estado": "ok",
-   "cantidad": 182,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "cantidad": 183,
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "bci": {
@@ -105,8 +105,8 @@
    "nombre": "BCI",
    "sitio": "https://www.bci.cl/beneficios/beneficios-bci",
    "estado": "ok",
-   "cantidad": 296,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "cantidad": 299,
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "bice": {
@@ -115,7 +115,7 @@
    "sitio": "https://banco.bice.cl/personas/beneficios",
    "estado": "ok",
    "cantidad": 165,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   },
   "spin": {
@@ -124,7 +124,7 @@
    "sitio": "https://www.tarjetaspin.cl/seccion/beneficios",
    "estado": "ok",
    "cantidad": 15,
-   "actualizado": "2026-12-14T12:08:45+00:00",
+   "actualizado": "2026-12-17T10:58:38+00:00",
    "error": null
   }
  },
@@ -10402,85 +10402,6 @@
    "comunas": []
   },
   {
-   "id": "bancochile-4c39657e2dc5",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. martes presencial",
-   "descripcion": "40% dto. martes en compras presenciales. . . Tope de dto. $35.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 3.900 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida martes 8 y 15 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el de",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/699/389394f2-bb44-48e4-9f63-48d14e38c341/original/logo-HP-presencial.jpg",
-   "regiones": [
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "LI",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LR",
-    "LL",
-    "AI",
-    "MA"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Calama",
-    "Chillán",
-    "Concepción",
-    "Copiapó",
-    "Curicó",
-    "Iquique",
-    "La Serena",
-    "Los Ángeles",
-    "Melipilla",
-    "Osorno",
-    "Ovalle",
-    "Puerto Montt",
-    "Puerto Varas",
-    "Punta Arenas",
-    "Rancagua",
-    "San Fernando",
-    "Santa Cruz",
-    "Santiago",
-    "Talca",
-    "Talcahuano",
-    "Temuco",
-    "Valdivia",
-    "Villarrica",
-    "Viña del Mar"
-   ]
-  },
-  {
    "id": "bancochile-1077dca69812",
    "banco": "bancochile",
    "comercio": "Bravo Cabrera",
@@ -13036,62 +12957,6 @@
    ]
   },
   {
-   "id": "bancochile-37942186a0fb",
-   "banco": "bancochile",
-   "comercio": "Kaya Unite",
-   "titulo": "30% dto. martes presencial y online",
-   "descripcion": "Kaya Unite es una marca de ropa chilena que promueve una cultura positiva, ligado a la música de raíces africanas y deportes al aire libre. . . 30% dto. martes 8, 15 y 22 de diciembre en compra presencial y en kayaunite.com . . Para compra presencial solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. en kayaunite.com . Descuento no aplica para valor del despacho. . Revisa cobertura de despacho en kayaunite.com . No acumulable con otras promociones. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoci",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-24",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/kaya-unite",
-   "imagen": "https://assets.bancochile.cl/uploads/000/074/810/bb6eeac3-1867-47f8-b20e-1bf3187e9cd3/original/logo-web-kaya.jpg",
-   "regiones": [
-    "VS",
-    "RM",
-    "LI",
-    "BI",
-    "LL"
-   ],
-   "comunas": [
-    "Colina",
-    "Concepción",
-    "Las Condes",
-    "Lo Barnechea",
-    "Pichilemu",
-    "Providencia",
-    "Puerto Varas",
-    "Santiago",
-    "Vitacura",
-    "Viña del Mar"
-   ]
-  },
-  {
    "id": "bancochile-f20d9c0c5c30",
    "banco": "bancochile",
    "comercio": "Purapampa",
@@ -13128,45 +12993,6 @@
    "vigencia_hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/purapampa",
    "imagen": "https://assets.bancochile.cl/uploads/000/096/447/a97ab98d-34e8-4b2f-aaa4-b6eb517b2495/original/logo-web-Purapampa.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-1a76d420a1b8",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. martes online",
-   "descripcion": "40% dto . martes en hushpuppies.cl . . Genera tu código e ingrésalo como cupón en hushpuppies.cl . Tope de dto. $35.000 . 3.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en hushpuppies.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida martes 8 y 15 de diciembre de 2026. Exclusivo para clientes qu",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -16542,97 +16368,6 @@
    "comunas": [
     "Las Condes"
    ]
-  },
-  {
-   "id": "bancochile-f7b317e2eec5",
-   "banco": "bancochile",
-   "comercio": "Velvet Bakery",
-   "titulo": "Hasta 30% dto. martes y jueves presencial",
-   "descripcion": "Velvet Bakery es una pastelería del más rico estilo Americano que ofrece una amplia variedad de Barritas, Tortas, Productos Veganos, Postres, Cheesecakes, productos sin azúcar y más. . Para nosotros es importante ofrecer una experiencia de satisfacción completa, por lo mismo en VELVET no sólo encontrarán una amplia variedad de productos de primera calidad y hermoso diseño, sino que también podrán disfrutar de una experiencia personalizada y única. . Los invitamos a vivir la Experiencia VELVET . . 30% dto. en tentaciones, cajitas mix, petit bites. . 25% dto. en tortas cheesecakes, pies y trozos",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
-   "dias": [
-    1,
-    3
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $30.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/velvet-bakery",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/234/6b12522f-fa8f-4de2-acc1-bd3cb63bd2a2/original/logo-web-velvet.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes",
-    "Providencia",
-    "Ñuñoa"
-   ]
-  },
-  {
-   "id": "bancochile-d6fe796d8ca0",
-   "banco": "bancochile",
-   "comercio": "Biobrands",
-   "titulo": "25% dto online todos los días",
-   "descripcion": "Biobrands cree que pequeños cambios pueden generar un gran impacto. Por ello, desarrolla productos de higiene personal que cuidan de las personas y también del planeta. Como marca chilena comprometida con el consumo consciente, ofrece alternativas elaboradas con ingredientes de origen natural. Sus productos son veganos, cruelty free, sustentables y reciclables, promoviendo un estilo de vida más responsable con el medio ambiente. Porque cada elección importa. . . 25% dto. todos los días en https://www.biobrands.co . Obtén tu descuento ingresando los 6 primeros dígitos de tus Tarjetas del Chile ",
-   "codigos": [],
-   "pct": 25,
-   "rubro": "otros",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/biobrands",
-   "imagen": "https://assets.bancochile.cl/uploads/000/106/833/523b6005-e462-45e7-b810-424dd94220f0/original/logo-web-Biobrush.jpg",
-   "regiones": [],
-   "comunas": []
   },
   {
    "id": "bancochile-15b3197d7a80",
@@ -20446,55 +20181,6 @@
    ]
   },
   {
-   "id": "bancochile-057c57c971b5",
-   "banco": "bancochile",
-   "comercio": "AC Odontología",
-   "titulo": "50% dto. todos los días presencial",
-   "descripcion": "En AC Odontología somos una clínica especializada en el área de la Implantología Oral (implantes dentales). Somos pioneros en tratamientos de Implantología Oral con Carga Inmediata y planificación digital 3D. Contamos con la dedicación y experiencia de profesionales de vasta y reconocida trayectoria, con la más alta tecnología y modernas instalaciones. ¡Te esperamos! . . 50% dto. todos los días en el arancel clínico . Solicita tu descuento al momento de pagar de manera presencial. . No incluye costos de laboratorio, derecho de pabellón, sedación médica ni insumos. . No acumulable con otras pro",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/ac-odontologia",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/781/a5ac74a3-43c1-4c5d-b3ae-5de8208abd6e/original/logo-web-AC-Odontologia.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
    "id": "bancochile-40ed07252dd9",
    "banco": "bancochile",
    "comercio": "Clínica Versalles",
@@ -20801,77 +20487,6 @@
    ],
    "comunas": [
     "Concepción"
-   ]
-  },
-  {
-   "id": "bancochile-f250a3acfd24",
-   "banco": "bancochile",
-   "comercio": "Rally Kart",
-   "titulo": "Hasta 40% en vueltas extras todos los días presencial.",
-   "descripcion": "Ven a disfrutar de toda la adrenalina y siéntete como un piloto de fórmula. . 40% de vueltas extras a tu compra en carrera corta normal o desafío, hasta las 14 horas. . 30% más en vueltas extras a tu compra en las entradas Carrera Corta, Carrera Normal o Carrera Desafío después de las 14 hrs. . Válido de lunes a domingo, no aplica para otras promociones, ni festivos. . Solicita beneficio al momento de pagar con tus tarjetas del Banco, en una sola boleta. . Las vueltas no son acumulables. . Solo se aplica al finalizar la compra. . Las Cantidades de vueltas son verificadas por cada sucursal. . V",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "entretencion",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rally-kart",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/546/f7c3676c-f970-4b00-965d-51c558af0c3c/original/logo-web-Rally-Kart.jpg",
-   "regiones": [
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "ML",
-    "NB",
-    "BI",
-    "LL"
-   ],
-   "comunas": [
-    "Cerrillos",
-    "Chillán",
-    "Copiapó",
-    "Independencia",
-    "La Florida",
-    "La Serena",
-    "Las Condes",
-    "Maipú",
-    "Peñalolén",
-    "Puente Alto",
-    "Quilicura",
-    "San Pedro de la Paz",
-    "Talca",
-    "Talcahuano",
-    "Valparaíso",
-    "Viña del Mar"
    ]
   },
   {
@@ -21252,141 +20867,6 @@
    ]
   },
   {
-   "id": "bancochile-f043d8f2b320",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. martes presencial",
-   "descripcion": "40% dto . martes en compras presenciales. . . Tope de dto. $35.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 1.150 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida martes 8 y 15 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el d",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/111/c4be15f1-6447-4549-b035-709970bd28c2/original/logo-web-Hush-puppies.jpg",
-   "regiones": [
-    "AN",
-    "VS",
-    "RM",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LL"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Chillán",
-    "Curicó",
-    "Osorno",
-    "Santiago",
-    "Talcahuano",
-    "Temuco",
-    "Viña del Mar"
-   ]
-  },
-  {
-   "id": "bancochile-ae0c90d994f9",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. martes online",
-   "descripcion": "40% dto. martes en hushpuppieskids.cl . . Genera tu código e ingrésalo como cupón en hushpuppieskids.cl . Tope de dto. $35.000 . 1.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en hushpuppieskids.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida martes 8 y 15 de diciembre de 2026. Exclusivo para ",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-15",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/418/48018f54-32a2-4d14-9d00-7969727b3098/original/logo-web-HP-kids.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-6cfc84422191",
-   "banco": "bancochile",
-   "comercio": "Zapatos.cl",
-   "titulo": "40% dto. lunes online",
-   "descripcion": "40% dto. lunes en zapatos.cl . . Genera tu código e ingrésalo como cupón en zapatos.cl . Tope de dto. $35.000 . 1.500 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en zapatos.cl . Descuento no aplica para compras con facturas y en cambios. . Excluye las marcas Vans, Norseg y gift cards. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida lunes 7 y 14 de diciembre de",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-14",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/zapatos-cl-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/077/661/b0c3e91b-27c4-4fea-8028-4889893417bc/original/logo-web-zapatos-online.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-f394a63f6519",
    "banco": "bancochile",
    "comercio": "Clínica Kibido",
@@ -21523,115 +21003,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/mercado-carozzi",
    "imagen": "https://assets.bancochile.cl/uploads/000/108/759/341b9860-e31f-480f-8e79-d2a70f05b890/original/logo-web-Mercado-Carozzi.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-221cb5f9ddfe",
-   "banco": "bancochile",
-   "comercio": "Merrell",
-   "titulo": "40% dto. lunes presencial",
-   "descripcion": "40% dto. lunes en compras presenciales. . . Tope de dto. $35.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 2.150 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida lunes 7 y 14 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el desc",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-14",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/merrell-presencial-40dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/111/252/978cc486-3304-4c0b-96d0-8b8c694b8030/original/logo-web-merrel-naranjo.png",
-   "regiones": [
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LR",
-    "LL",
-    "AI"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Calama",
-    "Chillán",
-    "Concepción",
-    "Copiapó",
-    "Curicó",
-    "La Serena",
-    "Los Ángeles",
-    "Pucón",
-    "Puerto Montt",
-    "Puerto Varas",
-    "Santiago",
-    "Talca",
-    "Talcahuano",
-    "Temuco",
-    "Valdivia",
-    "Viña del Mar"
-   ]
-  },
-  {
-   "id": "bancochile-d3cda8186f66",
-   "banco": "bancochile",
-   "comercio": "Merrell",
-   "titulo": "40% dto. lunes online",
-   "descripcion": "40% dto. lunes en merrell.cl . . Genera tu código e ingrésalo como cupón en merrell.cl . Tope de dto. $35.000 . 3.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en merrell.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida lunes 7 y 14 de diciembre de 2026. Exclusivo para clientes que paguen con Ta",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $35.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-14",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/merrell-online-40dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/111/252/978cc486-3304-4c0b-96d0-8b8c694b8030/original/logo-web-merrel-naranjo.png",
    "regiones": [],
    "comunas": []
   },
@@ -39898,55 +39269,6 @@
    "comunas": []
   },
   {
-   "id": "bancochile-8895629540ec",
-   "banco": "bancochile",
-   "comercio": "DESI AVOCCO",
-   "titulo": "30% dto. todos los días presencial y online",
-   "descripcion": "DESI Outdoor te acompaña en rutas outdoor y senderos: impermeable, respirable y con planta Vibram. La italiana AVOCCO Running potencia tus carreras más extremas con su planta de fibra de carbono y sólo 200 gramos de peso. . . 30% dto. todos los días presencial y en desi.cl . Para compra presencial solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. . Descuento no aplica para valor del despacho. . Revisa cobertura de despacho en desi.cl . No acumulable con otras promociones. . Descuento exclusivo pagando con tus T",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/desi-avocco",
-   "imagen": "https://assets.bancochile.cl/uploads/000/096/007/8eb2af5b-88ae-43b5-885e-e2f0f0ad0f96/original/logo-web-DESI-AVOCCO.jpg",
-   "regiones": [
-    "AR"
-   ],
-   "comunas": [
-    "Purén"
-   ]
-  },
-  {
    "id": "bancochile-9e617ed7a9e3",
    "banco": "bancochile",
    "comercio": "IZIPIZI",
@@ -43268,6 +42590,77 @@
    ]
   },
   {
+   "id": "bancochile-f250a3acfd24",
+   "banco": "bancochile",
+   "comercio": "Rally Kart",
+   "titulo": "Hasta 40% en vueltas extras todos los días presencial.",
+   "descripcion": "Ven a disfrutar de toda la adrenalina y siéntete como un piloto de fórmula. . 40% de vueltas extras a tu compra en carrera corta normal o desafío, hasta las 14 horas. . 30% más en vueltas extras a tu compra en las entradas Carrera Corta, Carrera Normal o Carrera Desafío después de las 14 hrs. . Válido de lunes a domingo, no aplica para otras promociones, ni festivos. . Solicita beneficio al momento de pagar con tus tarjetas del Banco, en una sola boleta. . Las vueltas no son acumulables. . Solo se aplica al finalizar la compra. . Las Cantidades de vueltas son verificadas por cada sucursal. . V",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rally-kart",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/546/f7c3676c-f970-4b00-965d-51c558af0c3c/original/logo-web-Rally-Kart.jpg",
+   "regiones": [
+    "AT",
+    "CO",
+    "VS",
+    "RM",
+    "ML",
+    "NB",
+    "BI",
+    "LL"
+   ],
+   "comunas": [
+    "Cerrillos",
+    "Chillán",
+    "Copiapó",
+    "Independencia",
+    "La Florida",
+    "La Serena",
+    "Las Condes",
+    "Maipú",
+    "Peñalolén",
+    "Puente Alto",
+    "Quilicura",
+    "San Pedro de la Paz",
+    "Talca",
+    "Talcahuano",
+    "Valparaíso",
+    "Viña del Mar"
+   ]
+  },
+  {
    "id": "bancochile-8244eafcc739",
    "banco": "bancochile",
    "comercio": "Menducos",
@@ -43311,17 +42704,22 @@
    "comunas": []
   },
   {
-   "id": "bancochile-8da830b367a9",
+   "id": "bancochile-057c57c971b5",
    "banco": "bancochile",
-   "comercio": "Trauko",
-   "titulo": "15% dto. lunes y martes presencial y online",
-   "descripcion": "Cada producto de Trauko tiene asociado el tiempo que demoró un artesano local en confeccionarlo. De esta manera, con la venta de cada producto, se están sumando horas de historia y horas de trabajo artesanal nacional. . . 15% dto. lunes y martes en compra presencial y en traukochile.cl . Para compra presencial solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. . escuento no aplica para el valor del despacho. . Revisa cobertura de despacho en traukochile.cl . No acumulable con otras promociones. . Descuento exclu",
+   "comercio": "AC Odontología",
+   "titulo": "50% dto. todos los días presencial",
+   "descripcion": "En AC Odontología somos una clínica especializada en el área de la Implantología Oral (implantes dentales). Somos pioneros en tratamientos de Implantología Oral con Carga Inmediata y planificación digital 3D. Contamos con la dedicación y experiencia de profesionales de vasta y reconocida trayectoria, con la más alta tecnología y modernas instalaciones. ¡Te esperamos! . . 50% dto. todos los días en el arancel clínico . Solicita tu descuento al momento de pagar de manera presencial. . No incluye costos de laboratorio, derecho de pabellón, sedación médica ni insumos. . No acumulable con otras pro",
    "codigos": [],
-   "pct": 15,
-   "rubro": "vestuario",
+   "pct": 50,
+   "rubro": "farmacias",
    "dias": [
     0,
-    1
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -43342,17 +42740,16 @@
     "debito"
    ],
    "tope": null,
-   "modalidad": "Presencial y Online",
+   "modalidad": "Presencial",
    "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/trauko",
-   "imagen": "https://assets.bancochile.cl/uploads/000/107/633/c938f739-fb4f-465b-b172-0fb936abd504/original/logo-web-Trauko.jpg",
+   "vigencia_hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/ac-odontologia",
+   "imagen": "https://assets.bancochile.cl/uploads/000/108/781/a5ac74a3-43c1-4c5d-b3ae-5de8208abd6e/original/logo-web-AC-Odontologia.jpg",
    "regiones": [
     "RM"
    ],
    "comunas": [
-    "Las Condes",
-    "Lo Barnechea"
+    "Vitacura"
    ]
   },
   {
@@ -43541,6 +42938,51 @@
    "vigencia_hasta": "2027-05-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/top-spin",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/086/5efd3f08-dc48-42fd-85df-b72a18bca67e/original/logo-web-Top-Spin.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-d6fe796d8ca0",
+   "banco": "bancochile",
+   "comercio": "Biobrands",
+   "titulo": "25% dto online todos los días",
+   "descripcion": "Biobrands cree que pequeños cambios pueden generar un gran impacto. Por ello, desarrolla productos de higiene personal que cuidan de las personas y también del planeta. Como marca chilena comprometida con el consumo consciente, ofrece alternativas elaboradas con ingredientes de origen natural. Sus productos son veganos, cruelty free, sustentables y reciclables, promoviendo un estilo de vida más responsable con el medio ambiente. Porque cada elección importa. . . 25% dto. todos los días en https://www.biobrands.co . Obtén tu descuento ingresando los 6 primeros dígitos de tus Tarjetas del Chile ",
+   "codigos": [],
+   "pct": 25,
+   "rubro": "otros",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-05-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/biobrands",
+   "imagen": "https://assets.bancochile.cl/uploads/000/106/833/523b6005-e462-45e7-b810-424dd94220f0/original/logo-web-Biobrush.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -47123,6 +46565,203 @@
    ]
   },
   {
+   "id": "bancochile-cff3d7b59f93",
+   "banco": "bancochile",
+   "comercio": "Rockford",
+   "titulo": "40% dto. domingo presencial",
+   "descripcion": "40% dto. domingo en compras presenciales. . . Tope de dto. $45.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el desc",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "vestuario",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de dto. $45.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
+   "regiones": [
+    "CO",
+    "VS",
+    "RM",
+    "ML",
+    "NB",
+    "BI",
+    "LR"
+   ],
+   "comunas": [
+    "Chillán",
+    "Curicó",
+    "La Florida",
+    "La Reina",
+    "La Serena",
+    "Las Condes",
+    "Los Ángeles",
+    "Maipú",
+    "Providencia",
+    "Talcahuano",
+    "Vitacura",
+    "Viña del Mar",
+    "Zapallar"
+   ]
+  },
+  {
+   "id": "bancochile-11337f9b3c5d",
+   "banco": "bancochile",
+   "comercio": "Hush Puppies",
+   "titulo": "40% dto. domingo presencial",
+   "descripcion": "40% dto. domingo en compras presenciales. . . Tope de dto. $45.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el desc",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "vestuario",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de dto. $45.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/699/389394f2-bb44-48e4-9f63-48d14e38c341/original/logo-HP-presencial.jpg",
+   "regiones": [
+    "TA",
+    "AN",
+    "AT",
+    "CO",
+    "VS",
+    "RM",
+    "LI",
+    "ML",
+    "NB",
+    "BI",
+    "AR",
+    "LR",
+    "LL",
+    "AI",
+    "MA"
+   ],
+   "comunas": [
+    "Antofagasta",
+    "Calama",
+    "Chillán",
+    "Concepción",
+    "Copiapó",
+    "Curicó",
+    "Iquique",
+    "La Serena",
+    "Los Ángeles",
+    "Melipilla",
+    "Osorno",
+    "Ovalle",
+    "Puerto Montt",
+    "Puerto Varas",
+    "Punta Arenas",
+    "Rancagua",
+    "San Fernando",
+    "Santa Cruz",
+    "Santiago",
+    "Talca",
+    "Talcahuano",
+    "Temuco",
+    "Valdivia",
+    "Villarrica",
+    "Viña del Mar"
+   ]
+  },
+  {
+   "id": "bancochile-921b52afde2a",
+   "banco": "bancochile",
+   "comercio": "Hush Puppies Kids",
+   "titulo": "40% dto. domingo presencial",
+   "descripcion": "40% dto . domingo en compras presenciales. . . Tope de dto. $45.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 1.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el des",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "vestuario",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de dto. $45.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-presencial",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/111/c4be15f1-6447-4549-b035-709970bd28c2/original/logo-web-Hush-puppies.jpg",
+   "regiones": [
+    "AN",
+    "VS",
+    "RM",
+    "ML",
+    "NB",
+    "BI",
+    "AR",
+    "LL"
+   ],
+   "comunas": [
+    "Antofagasta",
+    "Chillán",
+    "Curicó",
+    "Osorno",
+    "Santiago",
+    "Talcahuano",
+    "Temuco",
+    "Viña del Mar"
+   ]
+  },
+  {
    "id": "bancochile-0f8ff8dc1c10",
    "banco": "bancochile",
    "comercio": "EL VOLCAN",
@@ -47248,6 +46887,107 @@
     "Talca",
     "Temuco",
     "Valdivia",
+    "Vitacura",
+    "Viña del Mar"
+   ]
+  },
+  {
+   "id": "bancochile-8cbcddceeacb",
+   "banco": "bancochile",
+   "comercio": "MacOnline - Apple",
+   "titulo": "20%dto. todos los días online",
+   "descripcion": ". 20% dto. en la web exclusiva de MacOnline del 16 al 18 de diciembre de 2026. . Válido en el sitio web exclusivo de MacOnline. . Ingresa el código BANCODECHILE como cupón de dto. al momento de pagar. . Tope de descuento $100.000. . Incluye iPad y AirPods (también sus últimas versiones), productos Beats y una selección de Marshall, Sonos y Bose. . Un uso por RUT. . Stock de 700 códigos usados. . No acumulable con otras promociones o descuentos. . Con Tus Tarjetas de Crédito del Chile paga en 3, 6, 12, 18 o 24 cuotas sin interés. . Aplica para todas las compras excepto para Apple Watch, Audio A",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "otros",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $100.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-18",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/maconline-apple-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/627/739fb4bc-0beb-4267-b771-de2de19da35c/original/logo-web-Maconline.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-37942186a0fb",
+   "banco": "bancochile",
+   "comercio": "Kaya Unite",
+   "titulo": "30% dto. martes presencial y online",
+   "descripcion": "Kaya Unite es una marca de ropa chilena que promueve una cultura positiva, ligado a la música de raíces africanas y deportes al aire libre. . . 30% dto. martes 8, 15 y 22 de diciembre en compra presencial y en kayaunite.com . . Para compra presencial solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. en kayaunite.com . Descuento no aplica para valor del despacho. . Revisa cobertura de despacho en kayaunite.com . No acumulable con otras promociones. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoci",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "vestuario",
+   "dias": [
+    1
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-24",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/kaya-unite",
+   "imagen": "https://assets.bancochile.cl/uploads/000/126/425/38fb9e2e-7ca4-41fe-af70-fb3d51dcd713/original/logo-web-Kaya-Unite.jpg",
+   "regiones": [
+    "VS",
+    "RM",
+    "LI",
+    "BI",
+    "LL"
+   ],
+   "comunas": [
+    "Colina",
+    "Concepción",
+    "Las Condes",
+    "Lo Barnechea",
+    "Pichilemu",
+    "Providencia",
+    "Puerto Varas",
+    "Santiago",
     "Vitacura",
     "Viña del Mar"
    ]
@@ -48266,7 +48006,7 @@
    "tope": "Tope de descuento $50.000",
    "modalidad": "Presencial",
    "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-04-30",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/majestic",
    "imagen": "https://assets.bancochile.cl/uploads/000/100/687/d541c9de-8d5b-4d9b-91e7-30a94a041e4e/original/logo-web-majestic.jpg",
    "regiones": [
@@ -48782,21 +48522,17 @@
    ]
   },
   {
-   "id": "bancochile-a09414420dec",
+   "id": "bancochile-8da830b367a9",
    "banco": "bancochile",
-   "comercio": "BUKA",
-   "titulo": "30% dto. en compra online.",
-   "descripcion": "Tienda Oficial de BUKA. . Encuentra todo lo que necesitas para disfrutar un rico aperitivo o darte el gustito que tanto buscas, porque con BUKA Dan Ganas de Pasarlo Bien. Visítanos y descubre todas nuestras categorías. . 30% dto. en www.buka.cl. . Obtén tu dcto ingresando los 6 primeros dígitos de tu Tarjeta como código de dcto. . No acumulable con otras promociones. . Instagram: @bukaoficial . Promoción válida hasta el 31 de diciembre de 2026. Descuento válido para clientes que paguen con Tarjetas de Crédito y Débito Banco de Chile y Banco Edwards en el sitio web del comercio. Descuento no ap",
+   "comercio": "Trauko",
+   "titulo": "15% dto. lunes y martes presencial y online",
+   "descripcion": "Cada producto de Trauko tiene asociado el tiempo que demoró un artesano local en confeccionarlo. De esta manera, con la venta de cada producto, se están sumando horas de historia y horas de trabajo artesanal nacional. . . 15% dto. lunes y martes en compra presencial y en traukochile.cl . Para compra presencial solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. . escuento no aplica para el valor del despacho. . Revisa cobertura de despacho en traukochile.cl . No acumulable con otras promociones. . Descuento exclu",
    "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
+   "pct": 15,
+   "rubro": "vestuario",
    "dias": [
     0,
-    1,
-    2,
-    3,
-    4,
-    6
+    1
    ],
    "tarjetas": [
     "Visa Infinite crédito",
@@ -48817,13 +48553,18 @@
     "debito"
    ],
    "tope": null,
-   "modalidad": "Online",
+   "modalidad": "Presencial y Online",
    "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/buka",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/501/83d63aa0-3db8-40ea-8734-8d8de9ca7feb/original/logo-web-buka.jpg",
-   "regiones": [],
-   "comunas": []
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/trauko",
+   "imagen": "https://assets.bancochile.cl/uploads/000/107/633/c938f739-fb4f-465b-b172-0fb936abd504/original/logo-web-Trauko.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Lo Barnechea"
+   ]
   },
   {
    "id": "bancochile-de14cb2c7fd5",
@@ -48984,6 +48725,262 @@
    ]
   },
   {
+   "id": "bancochile-a09414420dec",
+   "banco": "bancochile",
+   "comercio": "BUKA",
+   "titulo": "30% dto. en compra online.",
+   "descripcion": "Tienda Oficial de BUKA. . Encuentra todo lo que necesitas para disfrutar un rico aperitivo o darte el gustito que tanto buscas, porque con BUKA Dan Ganas de Pasarlo Bien. Visítanos y descubre todas nuestras categorías. . 30% dto. en www.buka.cl. . Obtén tu dcto ingresando los 6 primeros dígitos de tu Tarjeta como código de dcto. . No acumulable con otras promociones. . Instagram: @bukaoficial . Promoción válida hasta el 31 de diciembre de 2027. Descuento válido para clientes que paguen con Tarjetas de Crédito y Débito Banco de Chile y Banco Edwards en el sitio web del comercio. Descuento no ap",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/buka",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/501/83d63aa0-3db8-40ea-8734-8d8de9ca7feb/original/logo-web-buka.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-36ca3510a01d",
+   "banco": "bancochile",
+   "comercio": "Rockford",
+   "titulo": "40% dto. domingo online",
+   "descripcion": "40% dto. domingo en rkflife.com . . Genera tu código e ingrésalo como cupón en rkflife.com . Tope de dto. $45.000 . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en rkflife.com . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "vestuario",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de dto. $45.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-af7e8b382c56",
+   "banco": "bancochile",
+   "comercio": "Hush Puppies",
+   "titulo": "40% dto. domingo online",
+   "descripcion": "40% dto . domingo en hushpuppies.cl . . Genera tu código e ingrésalo como cupón en hushpuppies.cl . Tope de dto. $45.000 . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en hushpuppies.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que ",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "vestuario",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de dto. $45.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-40dto-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-f7b317e2eec5",
+   "banco": "bancochile",
+   "comercio": "Velvet Bakery",
+   "titulo": "Hasta 30% dto. martes y jueves presencial",
+   "descripcion": "Velvet Bakery es una pastelería del más rico estilo Americano que ofrece una amplia variedad de Barritas, Tortas, Productos Veganos, Postres, Cheesecakes, productos sin azúcar y más. . Para nosotros es importante ofrecer una experiencia de satisfacción completa, por lo mismo en VELVET no sólo encontrarán una amplia variedad de productos de primera calidad y hermoso diseño, sino que también podrán disfrutar de una experiencia personalizada y única. . Los invitamos a vivir la Experiencia VELVET . . 30% dto. en tentaciones, cajitas mix, petit bites. . 25% dto. en tortas cheesecakes, pies y trozos",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    1,
+    3
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $30.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/velvet-bakery",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/234/6b12522f-fa8f-4de2-acc1-bd3cb63bd2a2/original/logo-web-velvet.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Providencia",
+    "Ñuñoa"
+   ]
+  },
+  {
+   "id": "bancochile-8895629540ec",
+   "banco": "bancochile",
+   "comercio": "DESI AVOCCO",
+   "titulo": "30% dto. todos los días presencial y online",
+   "descripcion": "DESI Outdoor te acompaña en rutas outdoor y senderos: impermeable, respirable y con planta Vibram. La italiana AVOCCO Running potencia tus carreras más extremas con su planta de fibra de carbono y sólo 200 gramos de peso. . . 30% dto. todos los días presencial y en desi.cl . Para compra presencial solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como cupón de descuento. . Descuento no aplica para valor del despacho. . Revisa cobertura de despacho en desi.cl . No acumulable con otras promociones. . Descuento exclusivo pagando con tus T",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/desi-avocco",
+   "imagen": "https://assets.bancochile.cl/uploads/000/096/007/8eb2af5b-88ae-43b5-885e-e2f0f0ad0f96/original/logo-web-DESI-AVOCCO.jpg",
+   "regiones": [
+    "AR"
+   ],
+   "comunas": [
+    "Purén"
+   ]
+  },
+  {
+   "id": "bancochile-e2dc642fa687",
+   "banco": "bancochile",
+   "comercio": "Hush Puppies Kids",
+   "titulo": "40% dto. domingo online",
+   "descripcion": "40% dto. domingo en hushpuppieskids.cl . . Genera tu código e ingrésalo como cupón en hushpuppieskids.cl . Tope de dto. $45.000 . 1.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en hushpuppieskids.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para cl",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "vestuario",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de dto. $45.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-dto-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/418/48018f54-32a2-4d14-9d00-7969727b3098/original/logo-web-HP-kids.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "bci-5deffe0175cd",
    "banco": "bci",
    "comercio": "Carnes Premium",
@@ -49123,6 +49120,33 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/20-por-ciento-de-descuento-con-tarjetas-de-credito-1pjch1a",
    "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Chile-Open_bdc3b83b_14-52_1.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bci-bb308bf56c7c",
+   "banco": "bci",
+   "comercio": "Google Play",
+   "titulo": "Gaming y herramientas de IA en Google Play",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci Signature, Infinite y Mastercard Black. 50% de casbahck en Gaming y herramientas de IA comprando en Google Play con tus tarjetas de credito Bci. Tope de cashback$: 10.000.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "entretencion",
+   "dias": [],
+   "tarjetas": [
+    "Bci Mastercard Black crédito",
+    "Bci Visa Signature crédito",
+    "Bci Visa Infinite crédito"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-14",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/gaming-y-herramientas-de-ia-en-google-play-g3qbioi",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Google-Play_6b31a91f_19-11_1.png",
    "regiones": [],
    "comunas": []
   },
@@ -49378,6 +49402,58 @@
     "LR",
     "LL"
    ],
+   "comunas": []
+  },
+  {
+   "id": "bci-bf70032e3887",
+   "banco": "bci",
+   "comercio": "Prune",
+   "titulo": "17 - 18 y 19 de diciembre",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci. 30% de descuento, con tope de $60.000, este 17, 18 y 19 de diciembre en tiendas presenciales y online. Para compras online debes ingresar como código de descuento los 6 primeros dígitos de tu Tarjeta de Crédito Bci. Para compra presencial, debes solicitar el descuento en caja. No acumulable con otras promociones y/o descuentos. Hasta agotar stock.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "vestuario",
+   "dias": [],
+   "tarjetas": [
+    "Tarjetas de Crédito Bci"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope de $60.000",
+   "modalidad": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-19",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/17-18-y-19-de-diciembre-u596z5j",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Prune_0dcb8934_19-44_1.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bci-fc8a7d07e965",
+   "banco": "bci",
+   "comercio": "Juan Valdez",
+   "titulo": "Descuento en Nevados",
+   "descripcion": "Exclusivo con tus Tarjetas de Crédito Bci. 40% de dcto en NEVADOS de Juan Valdez, solo por hoy jueves 17 de diciembre pagando de forma presencial con tus Tarjetas de Crédito Bci. Para hacer efectivo el descuento, debes solicitarlo al momento de pedir la cuenta. No es acumulable con otras promociones y/o descuentos. Válido en locales Juan Valdez.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "cafeterias",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Bci"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-17",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/descuento-en-nevados-pv355k",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Juan-Valdez_3d2fcefe_19-54_1.png",
+   "regiones": [],
    "comunas": []
   },
   {
@@ -55278,7 +55354,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/domingo-a-miercoles-en-penalolen-brtydmm",
-   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Now-Restaurant-%26-Pub_3f4a2ad7_17-46_1.png",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Now-Restaurant-%26-Pub_3f4a2ad7_19-22_1.png",
    "regiones": [
     "RM"
    ],
@@ -58160,9 +58236,9 @@
    "comunas": []
   },
   {
-   "id": "bci-c5119e6c0906",
+   "id": "bci-987538ddbbda",
    "banco": "bci",
-   "comercio": "JetSmart",
+   "comercio": "JetSMART",
    "titulo": "especial en los packs LIGHT - SMART - FULL FLEX",
    "descripcion": "Exclusivo con tus tarjetas de Débito Bci. 20% de descuento pagando con tus Tarjetas de Crédito Bci todos los dias en los packs LIGHT, SMART, FULL FLEX, ingresando los primeros 6 dígitos de tu tarjeta como código promocional",
    "codigos": [],
@@ -58193,9 +58269,9 @@
    "comunas": []
   },
   {
-   "id": "bci-928cebcb8ba3",
+   "id": "bci-bacfbbe96036",
    "banco": "bci",
-   "comercio": "JetSmart",
+   "comercio": "JetSMART",
    "titulo": "Hasta 30 por ciento de dto. en tarifas de vuelos nac. e intern. desde/hacia Chile Todos los miércoles",
    "descripcion": "Exclusivo con tus tarjetas de Crédito Bci. Hasta 30% de descuento en tarifas de vuelos nacionales e internacionales desde/hacia Chile en JetSMART.com, pagando con Tarjeta de Crédito Bci . El descuento es escalonado según la clase tarifaria disponible al momento de la compra: a menor clase tarifaria, mayor descuento, con condiciones diferenciadas para tarifas promocionales. Vigencia de compra: Válida únicamente los días miércoles hasta fin de año. Codigo promocional para aplicar el descuento: BCIMACHC",
    "codigos": [],
@@ -58220,9 +58296,9 @@
    "comunas": []
   },
   {
-   "id": "bci-45cd59928c18",
+   "id": "bci-d8efe6ec38ed",
    "banco": "bci",
-   "comercio": "JetSmart",
+   "comercio": "JetSMART",
    "titulo": "Especial en los packs LIGHT - SMART - FULL FLEX",
    "descripcion": "Exclusivo con tus tarjetas de Crédito Bci. 30% de descuento pagando con tus Tarjetas de Crédito Bci todos los dias en los packs LIGHT, SMART, FULL FLEX, ingresando los primeros 6 dígitos de tu tarjeta como código promocional",
    "codigos": [],
@@ -58253,9 +58329,9 @@
    "comunas": []
   },
   {
-   "id": "bci-a24d5612a50c",
+   "id": "bci-7ba4ee632b2e",
    "banco": "bci",
-   "comercio": "JetSmart",
+   "comercio": "JetSMART",
    "titulo": "Membresía Travel Up",
    "descripcion": "Obtén cashback pagando la membresía Travel Up de Jetsmart con tu Tarjeta de Crédito Bci Válido 1 compra de Membresía Equipaje o Membresía Beneficios al año. 15% de cashback en Tarjetas de Crédito Classic o Gold 25% de cashback en tarjetas de Crédito Platinum 50% de cashback en Tarjetas de Crédito Signature, Black o Infinite Detalle Membresías: Membresía Equipaje, incluye: Equipaje de cabina o de bodega a elección. Valor $59.990 Membresía Beneficios, incluye: Equipaje de cabina y de bodega, selección de asiento estándar, embarque prioritario y cambios sin penalidad, sujetos a diferencias tarifa",
    "codigos": [],
@@ -58278,9 +58354,9 @@
    "comunas": []
   },
   {
-   "id": "bci-6706aef5d6e6",
+   "id": "bci-d920e074869f",
    "banco": "bci",
-   "comercio": "JetSmart",
+   "comercio": "JetSMART",
    "titulo": "Hasta 20 por ciento de dto. en tarifas de vuelos nac. e intern. desde/hacia Chile Todos los miércoles",
    "descripcion": "Exclusivo con tus tarjetas de Débito Bci. Hasta 20% de descuento en tarifas de vuelos nacionales e internacionales desde/hacia Chile en JetSMART.com, pagando con Tarjeta de Débito Bci . El descuento es escalonado según la clase tarifaria disponible al momento de la compra: a menor clase tarifaria, mayor descuento, con condiciones diferenciadas para tarifas promocionales. Vigencia de compra: Válida únicamente los días miércoles hasta fin de año. Codigo promocional para aplicar el descuento: BCIMACHD",
    "codigos": [],
@@ -58330,6 +58406,41 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/appshellaon261777603538.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "scotiabank-46c4bcb21f15",
+   "banco": "scotiabank",
+   "comercio": "Viajes Scotia: Hoteles",
+   "titulo": "Hasta $500.000 Dcto. en Hoteles Hilton y más en Viajes Scotia: Hoteles — Todos los días",
+   "descripcion": "¡Prepara tus próximas vacaciones con descuentos imperdibles! . Obtén $500.000 de descuento en paquetes con hoteles de la cadena Hilton y $300.000 en paquetes con hoteles RIU, Hyatt, Princess y Bahía Príncipe, por compras superiores a $1.500.000. Descuento automático. Ingresa a https://scotiabank.despegar.cl/ , elige tu paquete con hoteles participantes y obtén el descuento automáticamente al momento de pagar con tus Tarjetas Scotiabank. Compra mínima: Superior a $1.500.000 por reserva (monto total, no por persona). Descuentos: $500.000 en paquetes con hoteles Hilton y $300.000 en paquetes con ",
+   "codigos": [],
+   "pct": null,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Scotiabank",
+    "Tarjeta de Débito Scotiabank"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/VIAJESSCOTIA4SPOT26 (1)1797362402.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -58462,6 +58573,41 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/EATTOUCH18SPOT261788554042.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "scotiabank-b6c3c8b6abd3",
+   "banco": "scotiabank",
+   "comercio": "Samsung",
+   "titulo": "Hasta 50% Dcto. en Samsung — Todos los días",
+   "descripcion": "Disfruta hasta un 50% de descuento en productos seleccionados a través de Compra en samsung.com/cl/multistore/cl_scotiabank . Descuento se hará efectivo ingresando con los primeros 6 dígitos de tu Tarjeta de Crédito o Débito Scotiabank en http://samsung.com/cl/multistore/cl_scotiabank . Válido en productos seleccionados a través de samsung.com/cl/multistore/cl_scotiabank . Dirección: A través de samsung.com/cl/multistore/cl_scotiabank .",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "otros",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Scotiabank",
+    "Tarjeta de Débito Scotiabank"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/samsung navidad1796406603.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -63167,44 +63313,6 @@
    ]
   },
   {
-   "id": "scotiabank-8a7f4c8759b1",
-   "banco": "scotiabank",
-   "comercio": "Anima",
-   "titulo": "25% Dcto. en Anima — martes a domingo",
-   "descripcion": "Dirección: Constitución 172, Providencia. Válido hasta el 31 de diciembre de 2026. 25% Dcto. Providencia. Pagando con tus Tarjeta de Débito o Crédito Scotiabank en el Restaurante. Descuento de 25% de martes a domingo hasta el 31 de diciembre de 2026. Consultar días y horarios del restaurante en su dirección web. Sujeto a disponibilidad de los locales. Válido sólo para consumo presencial. Solicita el descuento al momento de pagar en el restaurante. Tope de descuento: $25.000 por cuenta y cliente titular. Descuento no acumulable con otras promociones. Promoción válida de martes a domingo hasta e",
-   "codigos": [],
-   "pct": 25,
-   "rubro": "restaurantes",
-   "dias": [
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjetas de Crédito Scotiabank",
-    "Tarjeta de Débito Scotiabank"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento: $25.000 por cuenta y cliente titular",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/platosycomida/rutagourmet",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/images/ANIMA1788221803.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Providencia"
-   ]
-  },
-  {
    "id": "scotiabank-1ea2f9c8a5f3",
    "banco": "scotiabank",
    "comercio": "Prístino",
@@ -65841,6 +65949,29 @@
    "vigencia_desde": null,
    "vigencia_hasta": null,
    "url": "https://itaubeneficios.cl/promociones-del-mes/lunes-40-de-dcto-en-tere-young/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "itau-ef5bfa2e62ea",
+   "banco": "itau",
+   "comercio": "Te invitamos a formar parte de Club Deportivo UC",
+   "titulo": "Te invitamos a formar parte de Club Deportivo UC",
+   "descripcion": "¡50% de descuento !",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://itaubeneficios.cl/promociones-del-mes/te-invitamos-a-formar-parte-de-club-deportivo-uc/",
    "imagen": null,
    "regiones": [],
    "comunas": []
@@ -70787,6 +70918,148 @@
    ]
   },
   {
+   "id": "falabella-6bae4719eb18",
+   "banco": "falabella",
+   "comercio": "Canjea tus Fpuntos por Regalos de Navidad | Banco Falabella",
+   "titulo": "Canjea tus Fpuntos por Regalos de Navidad",
+   "descripcion": "¡Tus Fpuntos valen oportunidades!.",
+   "codigos": [],
+   "pct": null,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-15",
+   "vigencia_hasta": "2026-12-24",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/promociones-fpuntos-navidad",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5ZocSr9Z9WXqdrOTQkYSsT/b2bfbf8f2af4b5c963dec8830c68306c/Cards_Fpuntos.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "falabella-adf1947397e2",
+   "banco": "falabella",
+   "comercio": "Juguetonazo Falabella",
+   "titulo": "Juguetonazo Falabella: HASTA 30% DE AHORRO",
+   "descripcion": "Hasta el 14 de diciembre.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-17",
+   "vigencia_hasta": "2026-12-20",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/jugueteria-falabella",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1MUgzQZeb6ipJORbspE5gN/5ab3333046428e7c0c3a53cfce960c01/Logo_falabella.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "falabella-16abb6768d03",
+   "banco": "falabella",
+   "comercio": "Entradas para Eliseo e-Karts en Santiago",
+   "titulo": "Entradas para Eliseo e-Karts en Santiago: 20% Descuento",
+   "descripcion": "Con tu CMR o Débito Banco Falabella. Regiones: Región Metropolitana de Santiago.",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/e-kart",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3DR41OKJFAc9OOhyeGXt9S/997fc2a5d344844b6eb6d587c4be0910/elise-e-kart-logo.jpeg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-94ea92fa0591",
+   "banco": "falabella",
+   "comercio": "Días D Carnes, Vinos y Cervezas",
+   "titulo": "Día D Carnes, Vinos y Cerveza: Hasta 40% descuento",
+   "descripcion": "Aprovecha todos los miércoles.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "otros",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "CMR Mastercard Elite",
+    "Tarjeta Débito Banco Falabella"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-10-20",
+   "vigencia_hasta": "2027-10-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/carnes-vinos-cervezas",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "falabella-103bce5dc676",
    "banco": "falabella",
    "comercio": "20 Klimber Sodimac",
@@ -70886,41 +71159,6 @@
    "vigencia_hasta": "2026-12-25",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "falabella-1fc6c6bca16b",
-   "banco": "falabella",
-   "comercio": "Navidad Sodimac",
-   "titulo": "Navidad Sodimac: 50% de ahorro",
-   "descripcion": "Sólo pagando con CMR.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "CMR Mastercard",
-    "CMR Mastercard Premium",
-    "CMR Mastercard Elite"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-09-24",
-   "vigencia_hasta": "2026-12-16",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/navidad-sodimac",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/7yNcgdKPwItUDExxJsPM6v/54c9922c74b2b7b6bbd1b6d2aad06663/Cards_Logo_Sodimac_2.webp",
    "regiones": [],
    "comunas": []
   },
@@ -76823,41 +77061,6 @@
    "comunas": []
   },
   {
-   "id": "falabella-6803750db364",
-   "banco": "falabella",
-   "comercio": "Primeclass Elite",
-   "titulo": "Beneficio en VIP Primeclass: 2 ingresos gratis al año",
-   "descripcion": "Exclusivo CMR Elite. Regiones: Región Metropolitana de Santiago.",
-   "codigos": [],
-   "pct": null,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "CMR Mastercard Elite"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/primeclass-elite",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/2XIkgfqCXZCpPSv14v0yxO/547fec69a622d98517d80591176f818b/Logos_Cards_Sitio_Beneficios_Primeclass_Pacifico.png",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": []
-  },
-  {
    "id": "falabella-8d8bcea68882",
    "banco": "falabella",
    "comercio": "Salones vip Pacific club",
@@ -77160,6 +77363,49 @@
     "ML",
     "BI",
     "AR"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-6e9e188eb9e9",
+   "banco": "falabella",
+   "comercio": "Cinemark Entradas",
+   "titulo": "Dcto en Cinemark: Desde $3.600 En Entradas",
+   "descripcion": "En entradas.",
+   "codigos": [],
+   "pct": null,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "CMR Mastercard Elite",
+    "Tarjeta Débito Banco Falabella"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/cinemark",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/22r9GC966DplrQ6OHi1ZxC/f62e057c327abfd075c60eb6284e4317/Logos_Cards_Sitio_Beneficios_Cinemark.png",
+   "regiones": [
+    "AP",
+    "TA",
+    "CO",
+    "VS",
+    "RM",
+    "LI",
+    "BI",
+    "LR",
+    "LL"
    ],
    "comunas": []
   },
@@ -78066,37 +78312,6 @@
    "comunas": []
   },
   {
-   "id": "falabella-a5ddf4c6fb7a",
-   "banco": "falabella",
-   "comercio": "Días D 20% Carnes de vacuno",
-   "titulo": "Día D Carnes: 20% descuento",
-   "descripcion": "Todos los Miércoles.",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "otros",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "CMR Mastercard",
-    "CMR Mastercard Premium",
-    "CMR Mastercard Elite",
-    "Tarjeta Débito Banco Falabella"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-10-20",
-   "vigencia_hasta": "2027-10-31",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/dias-d-20-carnes-de-vacuno",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6mqOwdSG5Plk57tRyLTg0r/83af17bc0cea71adb383b7a240bc008c/Cards_Tottus_Logo_Tottus.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "falabella-63436a0e083c",
    "banco": "falabella",
    "comercio": "Días D 20% Pollo y Pavo",
@@ -78916,7 +79131,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-deportivo-uss",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1vbGSi3W3Mt75OnXUP98ZC/ce572be848f764adc41b116a8a55693f/__arena_maipu-logo-web.webp",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/77PwUeysNQMLx417K78Fld/5ee0f735a856a7f20ae8ff0e41f9ba06/Cards_Octubre_LOGO_Club_USS.webp",
    "regiones": [
     "RM"
    ],
@@ -79147,7 +79362,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/club-de-padel-recrear",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1vbGSi3W3Mt75OnXUP98ZC/ce572be848f764adc41b116a8a55693f/__arena_maipu-logo-web.webp",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5LFsTmgGkD78AUXy7M21nf/897d28dd0d6f6d02b522ce8e67a5e8c5/__club_recrear-logo-web.webp",
    "regiones": [
     "RM"
    ],
@@ -79224,7 +79439,7 @@
    "banco": "falabella",
    "comercio": "Experiencia Futbol",
    "titulo": "Dcto en Experiencia Futbol: 40% Sin Tope",
-   "descripcion": "Exclusivo Presencial. Regiones: Región Metropolitana de Santiago.",
+   "descripcion": "Presencial y online. Regiones: Región Metropolitana de Santiago.",
    "codigos": [],
    "pct": 40,
    "rubro": "entretencion",
@@ -79242,9 +79457,9 @@
     "debito"
    ],
    "tope": "Sin tope",
-   "modalidad": "Presencial",
+   "modalidad": "Presencial / Online",
    "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2027-12-31",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/experiencia-futbol",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/7GBSDeWt2JzX6dRkpSjoFB/2685868b456d56d9a3ad59e066e99673/__experencia_futbol-logo-web.webp",
    "regiones": [
@@ -79257,7 +79472,7 @@
    "banco": "falabella",
    "comercio": "Experiencia King",
    "titulo": "Dcto en Experiencia King: 40% Sin Tope",
-   "descripcion": "Exclusivo Presencial. Regiones: Región Metropolitana de Santiago.",
+   "descripcion": "Presencial y online. Regiones: Región Metropolitana de Santiago.",
    "codigos": [],
    "pct": 40,
    "rubro": "entretencion",
@@ -79275,9 +79490,9 @@
     "debito"
    ],
    "tope": "Sin tope",
-   "modalidad": "Presencial",
+   "modalidad": "Presencial / Online",
    "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2027-12-31",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/experiencia-king",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/54OlUQuc0PsmD4Kb2z85B7/29570b189e46d1f0e2a1c190d2f5fdbe/__experencia_king-logo-web.webp",
    "regiones": [
@@ -79386,16 +79601,22 @@
    "comunas": []
   },
   {
-   "id": "falabella-acd9f2876eb2",
+   "id": "falabella-cc642966e0e8",
    "banco": "falabella",
-   "comercio": "Calendario de Adviento 14",
-   "titulo": "Entradas a Cinemark: Descubre un Beneficio Cada día",
-   "descripcion": "1.000 Fpuntos.",
+   "comercio": "Calendario de Adviento 17",
+   "titulo": "65.000 Fpuntos Perfume Dior Savage Hombre: Descubre un Beneficio Cada día",
+   "descripcion": "En Falabella.com.",
    "codigos": [],
    "pct": null,
    "rubro": "viajes",
    "dias": [
-    0
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
    ],
    "tarjetas": [
     "CMR Mastercard",
@@ -79408,10 +79629,10 @@
     "debito"
    ],
    "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-12-13",
-   "vigencia_hasta": "2026-12-14",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-14",
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-16",
+   "vigencia_hasta": "2026-12-17",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-17",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "comunas": []
@@ -79551,16 +79772,16 @@
    ]
   },
   {
-   "id": "ripley-bf3a3da1675e",
+   "id": "ripley-163172761694",
    "banco": "ripley",
-   "comercio": "Antonella Bar",
-   "titulo": "40% dcto en Antonella Bar",
-   "descripcion": "Burgers - Pizza R.M. (Las Condes / Vitacura) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av Apoquindo 7709, Las Condes; Av. Vitacura 7501, Vitacura.",
+   "comercio": "Uncle Fletch",
+   "titulo": "40% dcto en Uncle Fletch",
+   "descripcion": "Hamburguesas R.M. (Ñuñoa / Las Condes) Días: Martes. Vigencia: Hasta el 31 de diciembre. Locales: Jorge Washington 111, Ñuñoa; Av. Presidente Kennedy 5413, Piso 3, Las Condes.",
    "codigos": [],
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    3
+    1
    ],
    "tarjetas": [
     "Tarjeta de Crédito Banco Ripley Mastercard Black",
@@ -79576,26 +79797,26 @@
    "vigencia_desde": null,
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Antonella-bar_1780952374129.jpg?alt=media&token=aedee549-ff6f-4b72-a8d9-93555f560006",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-uncle-fletch_1790103483347.jpg?alt=media&token=2c786c3c-bc8f-4d94-b2a1-d7e6acfd0f04",
    "regiones": [
     "RM"
    ],
    "comunas": [
     "Las Condes",
-    "Vitacura"
+    "Ñuñoa"
    ]
   },
   {
-   "id": "ripley-ab9afe413d5b",
+   "id": "ripley-1ba5b2f7fc34",
    "banco": "ripley",
-   "comercio": "Gracielo Bar",
-   "titulo": "40% dcto en Gracielo Bar",
-   "descripcion": "Bar R.M. (Providencia) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Cirujano Guzman 194, Providencia.",
+   "comercio": "Taringa",
+   "titulo": "40% dcto en Taringa",
+   "descripcion": "Pizzas y sandiwch R.M. (Vitacura) Días: Martes. Vigencia: Hasta el 31 de diciembre. Locales: Av. Vitacura 5336,, Vitacura.",
    "codigos": [],
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    3
+    1
    ],
    "tarjetas": [
     "Tarjeta de Crédito Banco Ripley Mastercard Black",
@@ -79611,144 +79832,7 @@
    "vigencia_desde": null,
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Gracielo-Bar_1769031592513.jpg?alt=media&token=21ede05b-ab90-4803-af78-ebbcecdbeae3",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Providencia"
-   ]
-  },
-  {
-   "id": "ripley-ad565dfdf7a1",
-   "banco": "ripley",
-   "comercio": "Rossie La loca",
-   "titulo": "40% dcto en Rossie La loca",
-   "descripcion": "Restobar RM (Providencia / La Reina) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Tobalaba #947, Providencia; Aguas Claras #1700, La Reina.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-rosiie-la-loca_1790103739375.jpg?alt=media&token=ced8c4ac-1fa1-4413-a409-946dd1c55877",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "La Reina",
-    "Providencia"
-   ]
-  },
-  {
-   "id": "ripley-f9373cd5ef1d",
-   "banco": "ripley",
-   "comercio": "Ocean Pacific's",
-   "titulo": "40% dcto en Ocean Pacific's",
-   "descripcion": "Pescados y Mariscos R.M. (Santiago / Vitacura) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Huérfanos 2286, Santiago; Av. Padre Hurtado Norte 1480, Vitacura.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-ocean-pacifics_1774872389846.jpg?alt=media&token=df030481-4c43-4c33-aaa3-f8e3c1be23da",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Santiago",
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-9258477bddca",
-   "banco": "ripley",
-   "comercio": "La Yunta",
-   "titulo": "40% dcto en La Yunta",
-   "descripcion": "Sandwich Gourmet R.M. (Vitacura / Las Condes / Providencia) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av. Tabancura 1344, Vitacura; Av. El Bosque Central 18, Las Condes; Av. Manuel Montt 748, Providencia.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-la-yunta_1774872874706.jpg?alt=media&token=3bba164a-a3c6-4607-8bd7-e0ac4ca39204",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes",
-    "Providencia",
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-e0118f1b9d5b",
-   "banco": "ripley",
-   "comercio": "La Parrilla del Guaton Jeréz",
-   "titulo": "40% dcto en La Parrilla del Guaton Jeréz",
-   "descripcion": "Parrilladas R.M. (Vitacura) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Av. Padre Hurtado 1460, Vitacura.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    5
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-La-Parrilla-del-Guaton-Jerez_1787241799322.jpg?alt=media&token=f1a85c36-ccee-4696-aa37-f3480417e05c",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-taringa_1782320279896.jpg?alt=media&token=c77d5168-7ee8-4185-9211-3d4161c1bffe",
    "regiones": [
     "RM"
    ],
@@ -79757,47 +79841,16 @@
    ]
   },
   {
-   "id": "ripley-db0879bb8c3d",
+   "id": "ripley-94476102f95a",
    "banco": "ripley",
-   "comercio": "Don Carlos",
-   "titulo": "40% dcto en Don Carlos",
-   "descripcion": "Carnes R.M. (Las Condes) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Isidora Goyenechea 2895, Las Condes.",
+   "comercio": "Dublin Bar Barrio Italia",
+   "titulo": "40% dcto en Dublin Bar Barrio Italia",
+   "descripcion": "Bar R.M. (Providencia) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Bilbao 445, Providencia.",
    "codigos": [],
    "pct": 40,
    "rubro": "restaurantes",
    "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Don-carlos_1787841786807.jpg?alt=media&token=863af9a8-c150-47ae-9761-8f608a7c3399",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
-   "id": "ripley-704fda9cc5b8",
-   "banco": "ripley",
-   "comercio": "TPM",
-   "titulo": "40% dcto en TPM",
-   "descripcion": "Mediterranea R.M. (Las Condes / Providencia) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Las Condes 6766, Las Condes; Av. Presidente Riesco 5330 local 101C, Las Condes; Av. Tobalaba 455, Providencia; Manuel Montt 412, Providencia.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    5
+    2
    ],
    "tarjetas": [
     "Tarjeta de Crédito Banco Ripley Mastercard Black",
@@ -79813,12 +79866,11 @@
    "vigencia_desde": null,
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-TMP_1774876485089.jpg?alt=media&token=376266cc-7d53-4d2d-9dca-b9fdf785bf6b",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-dublin_1792682514276.jpg?alt=media&token=dc23ce6f-e331-46da-94ba-7ca7838cf1c8",
    "regiones": [
     "RM"
    ],
    "comunas": [
-    "Las Condes",
     "Providencia"
    ]
   },
@@ -80791,457 +80843,6 @@
    ]
   },
   {
-   "id": "ripley-537668524e5a",
-   "banco": "ripley",
-   "comercio": "Kansui",
-   "titulo": "40% dcto en Kansui",
-   "descripcion": "Ramen R.M. (Las Condes) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Américo Vespucio Norte 14, Las Condes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    5
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-kansui_1793022923346.jpg?alt=media&token=26c0869a-6262-48e4-8606-f25b0791a9b9",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
-   "id": "ripley-e14fb07400a6",
-   "banco": "ripley",
-   "comercio": "La Fabbrica",
-   "titulo": "40% dcto en La Fabbrica",
-   "descripcion": "Pizzería R.M. (La Reina / Lo Barnechea) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Av. Ossa 123, La Reina - Mall Plaza Egaña; El Rodeo 12850, local 76, Lo Barnechea.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-fabbrica_1790105337261.jpg?alt=media&token=2d63637e-235f-4c34-b998-44bb655f4fe5",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "La Reina",
-    "Lo Barnechea"
-   ]
-  },
-  {
-   "id": "ripley-94476102f95a",
-   "banco": "ripley",
-   "comercio": "Dublin Bar Barrio Italia",
-   "titulo": "40% dcto en Dublin Bar Barrio Italia",
-   "descripcion": "Bar R.M. (Providencia) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Bilbao 445, Providencia.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-dublin_1792682514276.jpg?alt=media&token=dc23ce6f-e331-46da-94ba-7ca7838cf1c8",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Providencia"
-   ]
-  },
-  {
-   "id": "ripley-1ba5b2f7fc34",
-   "banco": "ripley",
-   "comercio": "Taringa",
-   "titulo": "40% dcto en Taringa",
-   "descripcion": "Pizzas y sandiwch R.M. (Vitacura) Días: Martes. Vigencia: Hasta el 31 de diciembre. Locales: Av. Vitacura 5336,, Vitacura.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-taringa_1782320279896.jpg?alt=media&token=c77d5168-7ee8-4185-9211-3d4161c1bffe",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-6fe265a8678b",
-   "banco": "ripley",
-   "comercio": "Infiltrados",
-   "titulo": "40% dcto en Infiltrados",
-   "descripcion": "Ramen R.M. (Las Condes) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: Vitacura 5708, Vitacura.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Infiltrados-_1796070617307.jpg?alt=media&token=81921817-cffa-44c4-9659-809c7b73a167",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-1512092de619",
-   "banco": "ripley",
-   "comercio": "Rocoto",
-   "titulo": "40% dcto en Rocoto",
-   "descripcion": "Peruana R.M. (Vitacura / Las Condes / Providencia / Ñuñoa / Santiago Centro) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Partenón 1727, Vitacura; Av. Las Condes 7134, Las Condes; Av. Fco. Bilbao 2752, Providencia; Av. Pedro de Valdivia 2573, Ñuñoa; Roberto Espinoza 718, Santiago Centro.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796135728775.jpg?alt=media&token=659f20cf-9a46-4b81-a5b4-6975826ee235",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes",
-    "Providencia",
-    "Santiago",
-    "Vitacura",
-    "Ñuñoa"
-   ]
-  },
-  {
-   "id": "ripley-ea8438f9dff5",
-   "banco": "ripley",
-   "comercio": "Carnitas",
-   "titulo": "40% dcto en Carnitas",
-   "descripcion": "Mexicana R.M. (Vitacura / Las Condes / Providencia / Ñuñoa / Santiago Centro)) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Av. Ossa 123, La Reina - Mall Plaza Egaña; El Rodeo 12850, local 76, Lo Barnechea.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796135939084.jpg?alt=media&token=420f2103-0c2f-4a80-8466-6570272d7b55",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "La Reina",
-    "Lo Barnechea"
-   ]
-  },
-  {
-   "id": "ripley-55a529ce62d1",
-   "banco": "ripley",
-   "comercio": "Koychi",
-   "titulo": "40% dcto en Koychi",
-   "descripcion": "Korean Street Food R.M. (Providencia / Las Condes / La Florida / Ñuñoa) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av. Nueva Providencia 1681. Providencia; Mall Parque Arauco, Las Condes; Mall Plaza Los Dominicos, Las Condes; Mall Plaza Vespucio, La Florida; Jose Manuel Infante 1373, Ñuñoa.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-koychi_1785186069662.jpg?alt=media&token=58b664e4-6a92-4f60-8701-72dfcdc43307",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "La Florida",
-    "Las Condes",
-    "Providencia",
-    "Ñuñoa"
-   ]
-  },
-  {
-   "id": "ripley-efa7b8bc38ed",
-   "banco": "ripley",
-   "comercio": "Los Vikingos",
-   "titulo": "40% dcto en Los Vikingos",
-   "descripcion": "Carnes y Parrilladas R.M. (Providencia) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av Italia 1226, Providencia.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796136545477.jpg?alt=media&token=6517627c-8cb9-4ad3-925a-e816b425f178",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Providencia"
-   ]
-  },
-  {
-   "id": "ripley-df3e5bcf8f69",
-   "banco": "ripley",
-   "comercio": "Lulupok",
-   "titulo": "40% dcto en Lulupok",
-   "descripcion": "Pokebowls R.M. (Las Condes) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: Av. Presidente Kennedy 5413, Las Condes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-lulupoke_1793021977809.jpg?alt=media&token=3a88d665-8010-4340-a322-61bdef675920",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
-   "id": "ripley-b773f97800ba",
-   "banco": "ripley",
-   "comercio": "SushiSan",
-   "titulo": "40% dcto en SushiSan",
-   "descripcion": "Sushi R.M. (Las Condes) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av Las Condes 12253 Local 92, Las Condes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796138366725.jpg?alt=media&token=c64cc298-df16-4d0c-ad4b-35c1866dc613",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
-   "id": "ripley-6cf4d6fed759",
-   "banco": "ripley",
-   "comercio": "La Dicha",
-   "titulo": "40% dcto en La Dicha",
-   "descripcion": "Internacional R.M. (Vitacura) Días: Domingo. Vigencia: Hasta el 31 de diciembre. Locales: Alonso de Cordova 4355 Local 202, Vitacura.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-La-Dicha-_1787242064585.jpg?alt=media&token=14d6a2da-c0d7-4416-b199-41a877cc61a8",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-5f520fefa87d",
-   "banco": "ripley",
-   "comercio": "Lumiere Bistro",
-   "titulo": "40% dcto en Lumiere Bistro",
-   "descripcion": "Internacional R.M. (Las Condes) Días: Domingo. Vigencia: Hasta el 31 de diciembre. Locales: Puerta del Sol 19, Las Condes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796138805416.jpg?alt=media&token=f4e49197-3e54-4671-a61d-a4fff8cd2ade",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
    "id": "ripley-f694e8e9d943",
    "banco": "ripley",
    "comercio": "Gatopardo Bistró",
@@ -81265,37 +80866,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-gatopardo_1793739010754.jpg?alt=media&token=4a65c3c8-9bd6-4217-9de6-56641e69e3a3",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-dc356edb63ac",
-   "banco": "ripley",
-   "comercio": "Bistró Cascade",
-   "titulo": "50% dcto en Bistró Cascade",
-   "descripcion": "Francesa y de autor R.M. (Vitacura) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Alonso de Córdova 4308, Vitacura.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796146195478.jpg?alt=media&token=e2c10561-d7af-449e-8807-02b666aa8a20",
    "regiones": [
     "RM"
    ],
@@ -81342,40 +80912,6 @@
    "comunas": [
     "Las Condes",
     "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-1880da9f0ba5",
-   "banco": "ripley",
-   "comercio": "Zamai",
-   "titulo": "40% dcto en Zamai",
-   "descripcion": "Social Food V Región (Quillota ) Días: Lunes. Vigencia: Hasta el 31 de diciembre. Locales: La Concepción 415, Quillota.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796147102464.jpg?alt=media&token=417994ff-c59a-46b2-ab33-4ab98d0e1ccc",
-   "regiones": [
-    "VS"
-   ],
-   "comunas": [
-    "Quillota"
    ]
   },
   {
@@ -81822,137 +81358,6 @@
    ]
   },
   {
-   "id": "ripley-541db6cb4388",
-   "banco": "ripley",
-   "comercio": "Kevin and Bacon",
-   "titulo": "50% dcto en Kevin and Bacon",
-   "descripcion": "Hamburguesas R.M. (Las Condes) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av. Pdte. Kennedy 5601, Terraza 4° piso, Edificio Oriente, Parque Arauco, Las Condes.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "restaurantes",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-kevinandbacon_1793739475087.jpg?alt=media&token=c4f244ae-7483-4b16-bf5c-d2c36c6b0fdf",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
-   "id": "ripley-0f8779827f72",
-   "banco": "ripley",
-   "comercio": "Pizzería Popular",
-   "titulo": "50% dcto en Pizzería Popular",
-   "descripcion": "Pizza a la piedra, milanesas y pastas R.M. (Vitacura) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Alonso de Córdova 4236, Vitacura.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "restaurantes",
-   "dias": [
-    5
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796223099455.jpg?alt=media&token=43f8b2da-7e25-4538-a7c3-cce3257130ab",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-163172761694",
-   "banco": "ripley",
-   "comercio": "Uncle Fletch",
-   "titulo": "40% dcto en Uncle Fletch",
-   "descripcion": "Hamburguesas R.M. (Ñuñoa / Las Condes) Días: Martes. Vigencia: Hasta el 31 de diciembre. Locales: Jorge Washington 111, Ñuñoa; Av. Presidente Kennedy 5413, Piso 3, Las Condes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-uncle-fletch_1790103483347.jpg?alt=media&token=2c786c3c-bc8f-4d94-b2a1-d7e6acfd0f04",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes",
-    "Ñuñoa"
-   ]
-  },
-  {
-   "id": "ripley-f6fea6d580d8",
-   "banco": "ripley",
-   "comercio": "Rustico",
-   "titulo": "40% dcto en Rustico",
-   "descripcion": "Almuerzos y comidas de picoteos XII Región (Punta Arenas) Días: Lunes. Vigencia: Hasta el 31 de diciembre. Locales: Av. Bulnes 299, Punta Arenas.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $40.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Rustico_1785248892375.jpg?alt=media&token=745468a9-1b55-444a-a4c6-3ab118862f1f",
-   "regiones": [
-    "MA"
-   ],
-   "comunas": [
-    "Punta Arenas"
-   ]
-  },
-  {
    "id": "ripley-8626f84f8fd5",
    "banco": "ripley",
    "comercio": "Ora Bar",
@@ -81987,99 +81392,6 @@
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796301831892.jpg?alt=media&token=a7833eab-f920-4964-8298-b330abc9d01f",
    "regiones": [],
    "comunas": []
-  },
-  {
-   "id": "ripley-66876ec6c5d5",
-   "banco": "ripley",
-   "comercio": "Kiara Nikkei",
-   "titulo": "50% dcto en Kiara Nikkei",
-   "descripcion": "Nikkei R.M. (Lo Barnechea) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: El Rodeo 13332, Lo Barnechea.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-kiara_1793732866155.jpg?alt=media&token=1c249e7a-c335-4a60-a83b-da9ec43e2446",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Lo Barnechea"
-   ]
-  },
-  {
-   "id": "ripley-87e3d42a3d06",
-   "banco": "ripley",
-   "comercio": "La Cocina de Javier",
-   "titulo": "50% dcto en La Cocina de Javier",
-   "descripcion": "Española R.M. (Vitacura) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: Vitacura 7482, Vitacura.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "restaurantes",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796223462084.jpg?alt=media&token=e4e14cab-8c6d-49bc-9b1a-a300e3fc481c",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Vitacura"
-   ]
-  },
-  {
-   "id": "ripley-666176a68b35",
-   "banco": "ripley",
-   "comercio": "Olivia Trattoria",
-   "titulo": "50% dcto en Olivia Trattoria",
-   "descripcion": "Italiana (Trattoria) R.M. (Las Condes) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: O'Connell 165, Las Condes.",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "restaurantes",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796305930774.jpg?alt=media&token=04868746-143e-4f72-998f-f5564cdf159a",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
   },
   {
    "id": "ripley-9a9055039098",
@@ -82147,6 +81459,915 @@
    ],
    "comunas": [
     "Temuco"
+   ]
+  },
+  {
+   "id": "ripley-f6fea6d580d8",
+   "banco": "ripley",
+   "comercio": "Rustico",
+   "titulo": "40% dcto en Rustico",
+   "descripcion": "Almuerzos y comidas de picoteos XII Región (Punta Arenas) Días: Lunes. Vigencia: Hasta el 31 de diciembre. Locales: Av. Bulnes 299, Punta Arenas.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Rustico_1785248892375.jpg?alt=media&token=745468a9-1b55-444a-a4c6-3ab118862f1f",
+   "regiones": [
+    "MA"
+   ],
+   "comunas": [
+    "Punta Arenas"
+   ]
+  },
+  {
+   "id": "ripley-dc356edb63ac",
+   "banco": "ripley",
+   "comercio": "Bistró Cascade",
+   "titulo": "50% dcto en Bistró Cascade",
+   "descripcion": "Francesa y de autor R.M. (Vitacura) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Alonso de Córdova 4308, Vitacura.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796146195478.jpg?alt=media&token=e2c10561-d7af-449e-8807-02b666aa8a20",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-e14fb07400a6",
+   "banco": "ripley",
+   "comercio": "La Fabbrica",
+   "titulo": "40% dcto en La Fabbrica",
+   "descripcion": "Pizzería R.M. (La Reina / Lo Barnechea) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Av. Ossa 123, La Reina - Mall Plaza Egaña; El Rodeo 12850, local 76, Lo Barnechea.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-fabbrica_1790105337261.jpg?alt=media&token=2d63637e-235f-4c34-b998-44bb655f4fe5",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "La Reina",
+    "Lo Barnechea"
+   ]
+  },
+  {
+   "id": "ripley-1512092de619",
+   "banco": "ripley",
+   "comercio": "Rocoto",
+   "titulo": "40% dcto en Rocoto",
+   "descripcion": "Peruana R.M. (Vitacura / Las Condes / Providencia / Ñuñoa / Santiago Centro) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Partenón 1727, Vitacura; Av. Las Condes 7134, Las Condes; Av. Fco. Bilbao 2752, Providencia; Av. Pedro de Valdivia 2573, Ñuñoa; Roberto Espinoza 718, Santiago Centro.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796135728775.jpg?alt=media&token=659f20cf-9a46-4b81-a5b4-6975826ee235",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Providencia",
+    "Santiago",
+    "Vitacura",
+    "Ñuñoa"
+   ]
+  },
+  {
+   "id": "ripley-ea8438f9dff5",
+   "banco": "ripley",
+   "comercio": "Carnitas",
+   "titulo": "40% dcto en Carnitas",
+   "descripcion": "Mexicana R.M. (Vitacura / Las Condes / Providencia / Ñuñoa / Santiago Centro)) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: Av. Ossa 123, La Reina - Mall Plaza Egaña; El Rodeo 12850, local 76, Lo Barnechea.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796135939084.jpg?alt=media&token=420f2103-0c2f-4a80-8466-6570272d7b55",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "La Reina",
+    "Lo Barnechea"
+   ]
+  },
+  {
+   "id": "ripley-ad565dfdf7a1",
+   "banco": "ripley",
+   "comercio": "Rossie La loca",
+   "titulo": "40% dcto en Rossie La loca",
+   "descripcion": "Restobar RM (Providencia / La Reina) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Tobalaba #947, Providencia; Aguas Claras #1700, La Reina.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-rosiie-la-loca_1790103739375.jpg?alt=media&token=ced8c4ac-1fa1-4413-a409-946dd1c55877",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "La Reina",
+    "Providencia"
+   ]
+  },
+  {
+   "id": "ripley-ab9afe413d5b",
+   "banco": "ripley",
+   "comercio": "Gracielo Bar",
+   "titulo": "40% dcto en Gracielo Bar",
+   "descripcion": "Bar R.M. (Providencia) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Cirujano Guzman 194, Providencia.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Gracielo-Bar_1769031592513.jpg?alt=media&token=21ede05b-ab90-4803-af78-ebbcecdbeae3",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Providencia"
+   ]
+  },
+  {
+   "id": "ripley-541db6cb4388",
+   "banco": "ripley",
+   "comercio": "Kevin and Bacon",
+   "titulo": "50% dcto en Kevin and Bacon",
+   "descripcion": "Hamburguesas R.M. (Las Condes) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av. Pdte. Kennedy 5601, Terraza 4° piso, Edificio Oriente, Parque Arauco, Las Condes.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-kevinandbacon_1793739475087.jpg?alt=media&token=c4f244ae-7483-4b16-bf5c-d2c36c6b0fdf",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-bf3a3da1675e",
+   "banco": "ripley",
+   "comercio": "Antonella Bar",
+   "titulo": "40% dcto en Antonella Bar",
+   "descripcion": "Burgers - Pizza R.M. (Las Condes / Vitacura) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av Apoquindo 7709, Las Condes; Av. Vitacura 7501, Vitacura.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Antonella-bar_1780952374129.jpg?alt=media&token=aedee549-ff6f-4b72-a8d9-93555f560006",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-55a529ce62d1",
+   "banco": "ripley",
+   "comercio": "Koychi",
+   "titulo": "40% dcto en Koychi",
+   "descripcion": "Korean Street Food R.M. (Providencia / Las Condes / La Florida / Ñuñoa) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av. Nueva Providencia 1681. Providencia; Mall Parque Arauco, Las Condes; Mall Plaza Los Dominicos, Las Condes; Mall Plaza Vespucio, La Florida; Jose Manuel Infante 1373, Ñuñoa.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-koychi_1785186069662.jpg?alt=media&token=58b664e4-6a92-4f60-8701-72dfcdc43307",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "La Florida",
+    "Las Condes",
+    "Providencia",
+    "Ñuñoa"
+   ]
+  },
+  {
+   "id": "ripley-efa7b8bc38ed",
+   "banco": "ripley",
+   "comercio": "Los Vikingos",
+   "titulo": "40% dcto en Los Vikingos",
+   "descripcion": "Carnes y Parrilladas R.M. (Providencia) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av Italia 1226, Providencia.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796136545477.jpg?alt=media&token=6517627c-8cb9-4ad3-925a-e816b425f178",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Providencia"
+   ]
+  },
+  {
+   "id": "ripley-9258477bddca",
+   "banco": "ripley",
+   "comercio": "La Yunta",
+   "titulo": "40% dcto en La Yunta",
+   "descripcion": "Sandwich Gourmet R.M. (Vitacura / Las Condes / Providencia) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av. Tabancura 1344, Vitacura; Av. El Bosque Central 18, Las Condes; Av. Manuel Montt 748, Providencia.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-la-yunta_1774872874706.jpg?alt=media&token=3bba164a-a3c6-4607-8bd7-e0ac4ca39204",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Providencia",
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-f9373cd5ef1d",
+   "banco": "ripley",
+   "comercio": "Ocean Pacific's",
+   "titulo": "40% dcto en Ocean Pacific's",
+   "descripcion": "Pescados y Mariscos R.M. (Santiago / Vitacura) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Huérfanos 2286, Santiago; Av. Padre Hurtado Norte 1480, Vitacura.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-ocean-pacifics_1774872389846.jpg?alt=media&token=df030481-4c43-4c33-aaa3-f8e3c1be23da",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Santiago",
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-db0879bb8c3d",
+   "banco": "ripley",
+   "comercio": "Don Carlos",
+   "titulo": "40% dcto en Don Carlos",
+   "descripcion": "Carnes R.M. (Las Condes) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Isidora Goyenechea 2895, Las Condes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Don-carlos_1787841786807.jpg?alt=media&token=863af9a8-c150-47ae-9761-8f608a7c3399",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-b773f97800ba",
+   "banco": "ripley",
+   "comercio": "SushiSan",
+   "titulo": "40% dcto en SushiSan",
+   "descripcion": "Sushi R.M. (Las Condes) Días: Jueves. Vigencia: Hasta el 31 de diciembre. Locales: Av Las Condes 12253 Local 92, Las Condes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796138366725.jpg?alt=media&token=c64cc298-df16-4d0c-ad4b-35c1866dc613",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-666176a68b35",
+   "banco": "ripley",
+   "comercio": "Olivia Trattoria",
+   "titulo": "50% dcto en Olivia Trattoria",
+   "descripcion": "Italiana (Trattoria) R.M. (Las Condes) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: O'Connell 165, Las Condes.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796305930774.jpg?alt=media&token=04868746-143e-4f72-998f-f5564cdf159a",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-df3e5bcf8f69",
+   "banco": "ripley",
+   "comercio": "Lulupok",
+   "titulo": "40% dcto en Lulupok",
+   "descripcion": "Pokebowls R.M. (Las Condes) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: Av. Presidente Kennedy 5413, Las Condes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-lulupoke_1793021977809.jpg?alt=media&token=3a88d665-8010-4340-a322-61bdef675920",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-87e3d42a3d06",
+   "banco": "ripley",
+   "comercio": "La Cocina de Javier",
+   "titulo": "50% dcto en La Cocina de Javier",
+   "descripcion": "Española R.M. (Vitacura) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: Vitacura 7482, Vitacura.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796223462084.jpg?alt=media&token=e4e14cab-8c6d-49bc-9b1a-a300e3fc481c",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-6fe265a8678b",
+   "banco": "ripley",
+   "comercio": "Infiltrados",
+   "titulo": "40% dcto en Infiltrados",
+   "descripcion": "Ramen R.M. (Las Condes) Días: Viernes. Vigencia: Hasta el 31 de diciembre. Locales: Vitacura 5708, Vitacura.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-Infiltrados-_1796070617307.jpg?alt=media&token=81921817-cffa-44c4-9659-809c7b73a167",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-e0118f1b9d5b",
+   "banco": "ripley",
+   "comercio": "La Parrilla del Guaton Jeréz",
+   "titulo": "40% dcto en La Parrilla del Guaton Jeréz",
+   "descripcion": "Parrilladas R.M. (Vitacura) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Av. Padre Hurtado 1460, Vitacura.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    5
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-La-Parrilla-del-Guaton-Jerez_1787241799322.jpg?alt=media&token=f1a85c36-ccee-4696-aa37-f3480417e05c",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-5f520fefa87d",
+   "banco": "ripley",
+   "comercio": "Lumiere Bistro",
+   "titulo": "40% dcto en Lumiere Bistro",
+   "descripcion": "Internacional R.M. (Las Condes) Días: Domingo. Vigencia: Hasta el 31 de diciembre. Locales: Puerta del Sol 19, Las Condes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796138805416.jpg?alt=media&token=f4e49197-3e54-4671-a61d-a4fff8cd2ade",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-537668524e5a",
+   "banco": "ripley",
+   "comercio": "Kansui",
+   "titulo": "40% dcto en Kansui",
+   "descripcion": "Ramen R.M. (Las Condes) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Américo Vespucio Norte 14, Las Condes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    5
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-kansui_1793022923346.jpg?alt=media&token=26c0869a-6262-48e4-8606-f25b0791a9b9",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
+   ]
+  },
+  {
+   "id": "ripley-704fda9cc5b8",
+   "banco": "ripley",
+   "comercio": "TPM",
+   "titulo": "40% dcto en TPM",
+   "descripcion": "Mediterranea R.M. (Las Condes / Providencia) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Las Condes 6766, Las Condes; Av. Presidente Riesco 5330 local 101C, Las Condes; Av. Tobalaba 455, Providencia; Manuel Montt 412, Providencia.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    5
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-TMP_1774876485089.jpg?alt=media&token=376266cc-7d53-4d2d-9dca-b9fdf785bf6b",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Providencia"
+   ]
+  },
+  {
+   "id": "ripley-66876ec6c5d5",
+   "banco": "ripley",
+   "comercio": "Kiara Nikkei",
+   "titulo": "50% dcto en Kiara Nikkei",
+   "descripcion": "Nikkei R.M. (Lo Barnechea) Días: Miércoles. Vigencia: Hasta el 31 de diciembre. Locales: El Rodeo 13332, Lo Barnechea.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-kiara_1793732866155.jpg?alt=media&token=1c249e7a-c335-4a60-a83b-da9ec43e2446",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Lo Barnechea"
+   ]
+  },
+  {
+   "id": "ripley-6cf4d6fed759",
+   "banco": "ripley",
+   "comercio": "La Dicha",
+   "titulo": "40% dcto en La Dicha",
+   "descripcion": "Internacional R.M. (Vitacura) Días: Domingo. Vigencia: Hasta el 31 de diciembre. Locales: Alonso de Cordova 4355 Local 202, Vitacura.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-La-Dicha-_1787242064585.jpg?alt=media&token=14d6a2da-c0d7-4416-b199-41a877cc61a8",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-0f8779827f72",
+   "banco": "ripley",
+   "comercio": "Pizzería Popular",
+   "titulo": "50% dcto en Pizzería Popular",
+   "descripcion": "Pizza a la piedra, milanesas y pastas R.M. (Vitacura) Días: Sábado. Vigencia: Hasta el 31 de diciembre. Locales: Alonso de Córdova 4236, Vitacura.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "restaurantes",
+   "dias": [
+    5
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796223099455.jpg?alt=media&token=43f8b2da-7e25-4538-a7c3-cce3257130ab",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "ripley-1880da9f0ba5",
+   "banco": "ripley",
+   "comercio": "Zamai",
+   "titulo": "40% dcto en Zamai",
+   "descripcion": "Social Food V Región (Quillota ) Días: Lunes. Vigencia: Hasta el 31 de diciembre. Locales: La Concepción 415, Quillota.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-restofans",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796147102464.jpg?alt=media&token=417994ff-c59a-46b2-ab33-4ab98d0e1ccc",
+   "regiones": [
+    "VS"
+   ],
+   "comunas": [
+    "Quillota"
    ]
   },
   {
@@ -82400,7 +82621,7 @@
    "tope": "Tope de descuento: $5.000",
    "modalidad": null,
    "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2027-12-31",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-geitit_1795810056870.jpeg?alt=media&token=62f1e02b-e49f-4aef-8d98-8c63644f53d5",
    "regiones": [],
@@ -82435,7 +82656,7 @@
    "tope": "Tope de descuento: $20.000",
    "modalidad": null,
    "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2027-12-31",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1796148504734.jpg?alt=media&token=4d8b83d1-4b18-4b82-825a-8be831a7280b",
    "regiones": [],
@@ -82502,37 +82723,6 @@
    "comunas": []
   },
   {
-   "id": "ripley-ae4c81fc60d8",
-   "banco": "ripley",
-   "comercio": "Dulces Issa",
-   "titulo": "40% dcto. en Dulces Issa",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793815791327.jpg?alt=media&token=f8a8a63a-903d-4737-8fbc-fd48e806d2be",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "ripley-631966254440",
    "banco": "ripley",
    "comercio": "Helados Mó",
@@ -82557,9 +82747,40 @@
    "tope": null,
    "modalidad": null,
    "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793817777278.webp?alt=media&token=ec28bf7c-9cd2-4475-b49b-7c91dbbcafeb",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-ae4c81fc60d8",
+   "banco": "ripley",
+   "comercio": "Dulces Issa",
+   "titulo": "40% dcto. en Dulces Issa",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793815791327.jpg?alt=media&token=f8a8a63a-903d-4737-8fbc-fd48e806d2be",
    "regiones": [],
    "comunas": []
   },
@@ -82591,37 +82812,6 @@
    "vigencia_hasta": "2027-02-28",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793818222614.webp?alt=media&token=b099dce4-c7ff-484f-b6da-dde19aff900b",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-0299c533a603",
-   "banco": "ripley",
-   "comercio": "Armentina",
-   "titulo": "40% dcto. en Armentina",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793818728922.webp?alt=media&token=9e5d2d05-5223-4360-8308-13230bc1363c",
    "regiones": [],
    "comunas": []
   },
@@ -82686,6 +82876,42 @@
    "comunas": []
   },
   {
+   "id": "ripley-51fc9c54c5f5",
+   "banco": "ripley",
+   "comercio": "Sacacorchos",
+   "titulo": "40% dcto. en Sacacorchos",
+   "descripcion": "En cajas de 6 y 12 vinos seleccionados Un 40% de descuento todos los días, en cajas de 6 y 12 vinos seleccionados. Pagando con tus Tarjetas Banco Ripley. Días: Todos los días.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1769005089442.jpg?alt=media&token=b02f67b6-75a0-41a3-9d3e-3aa274750aa6",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "ripley-30675a76bc71",
    "banco": "ripley",
    "comercio": "Barrio Chicken",
@@ -82712,37 +82938,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
    "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1753732525416.jpeg?alt=media&token=772d5146-2377-4296-b110-b8b8640c810e",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-1f286ae92192",
-   "banco": "ripley",
-   "comercio": "Felipe Didier",
-   "titulo": "40% dcto. en Felipe Didier",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793819809429.jpg?alt=media&token=9e5be456-7bce-4d65-bd10-34854f128d16",
    "regiones": [],
    "comunas": []
   },
@@ -82783,205 +82978,14 @@
    "comunas": []
   },
   {
-   "id": "ripley-1ee2544009e7",
+   "id": "ripley-a109f945ab52",
    "banco": "ripley",
-   "comercio": "El Taller",
-   "titulo": "40% dcto. en El Taller",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793820070747.webp?alt=media&token=f1334531-b410-4e88-bdad-a6d4268fdd5b",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-5f4f2e544461",
-   "banco": "ripley",
-   "comercio": "Go Acai",
-   "titulo": "40% dcto. en Go Acai",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793820359809.jpg?alt=media&token=1fd492db-5472-41cb-b8e2-00032e60d931",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-7c9392379c69",
-   "banco": "ripley",
-   "comercio": "De Pura Madre",
-   "titulo": "40% dcto. en De Pura Madre",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793820924173.webp?alt=media&token=5f7cc20a-ffa2-4f14-a154-45b29d51c706",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-08c48617f27f",
-   "banco": "ripley",
-   "comercio": "Cory",
-   "titulo": "40% dcto. en Cory",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793821236508.webp?alt=media&token=10fa06ff-0c4c-40eb-8e20-80122637d4c6",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-48a6980ae255",
-   "banco": "ripley",
-   "comercio": "Tavelli",
-   "titulo": "40% dcto. en Tavelli",
-   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-11-04",
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793821558263.webp?alt=media&token=fdd99472-8ad1-417b-8bd5-975db5f96b58",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-51fc9c54c5f5",
-   "banco": "ripley",
-   "comercio": "Sacacorchos",
-   "titulo": "40% dcto. en Sacacorchos",
-   "descripcion": "En cajas de 6 y 12 vinos seleccionados Un 40% de descuento todos los días, en cajas de 6 y 12 vinos seleccionados. Pagando con tus Tarjetas Banco Ripley. Días: Todos los días.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta de Crédito Banco Ripley Mastercard Black",
-    "Tarjeta de Crédito Banco Ripley Mastercard",
-    "Tarjeta de Débito Banco Ripley"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1769005089442.jpg?alt=media&token=b02f67b6-75a0-41a3-9d3e-3aa274750aa6",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "ripley-2751b6a77af7",
-   "banco": "ripley",
-   "comercio": "Café FIKA",
-   "titulo": "20% dcto. en Café FIKA",
-   "descripcion": "En locales Un 20% de descuento todos los días en locales. No acumulable con promociones y descuentos. Días: Todos los días.",
+   "comercio": "HelloBeer",
+   "titulo": "20% dcto. en HelloBeer",
+   "descripcion": "En la web Un 20% de descuento en regalo de suscripciones 3, 6, 9 o 12 meses Días: Todos los días.",
    "codigos": [],
    "pct": 20,
-   "rubro": "cafeterias",
+   "rubro": "restaurantes",
    "dias": [
     0,
     1,
@@ -83005,7 +83009,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1753732391039.jpeg?alt=media&token=9a926da7-d4b8-4c4d-a173-8994dc7ca5cc",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1749658465398.jpeg?alt=media&token=06f018b8-7ad3-4b3b-ab2f-c3922c796630",
    "regiones": [],
    "comunas": []
   },
@@ -83046,14 +83050,200 @@
    "comunas": []
   },
   {
-   "id": "ripley-a109f945ab52",
+   "id": "ripley-0299c533a603",
    "banco": "ripley",
-   "comercio": "HelloBeer",
-   "titulo": "20% dcto. en HelloBeer",
-   "descripcion": "En la web Un 20% de descuento en regalo de suscripciones 3, 6, 9 o 12 meses Días: Todos los días.",
+   "comercio": "Armentina",
+   "titulo": "40% dcto. en Armentina",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793818728922.webp?alt=media&token=9e5d2d05-5223-4360-8308-13230bc1363c",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-685da5a5371a",
+   "banco": "ripley",
+   "comercio": "Dulce Barquillo",
+   "titulo": "40% dcto. en Dulce Barquillo",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793819274639.jpg?alt=media&token=039e2a24-07bd-48cc-b1a2-62788a21134c",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-1f286ae92192",
+   "banco": "ripley",
+   "comercio": "Felipe Didier",
+   "titulo": "40% dcto. en Felipe Didier",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793819809429.jpg?alt=media&token=9e5be456-7bce-4d65-bd10-34854f128d16",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-1ee2544009e7",
+   "banco": "ripley",
+   "comercio": "El Taller",
+   "titulo": "40% dcto. en El Taller",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793820070747.webp?alt=media&token=f1334531-b410-4e88-bdad-a6d4268fdd5b",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-7c9392379c69",
+   "banco": "ripley",
+   "comercio": "De Pura Madre",
+   "titulo": "40% dcto. en De Pura Madre",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793820924173.webp?alt=media&token=5f7cc20a-ffa2-4f14-a154-45b29d51c706",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-5f4f2e544461",
+   "banco": "ripley",
+   "comercio": "Go Acai",
+   "titulo": "40% dcto. en Go Acai",
+   "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Tarjeta de Crédito Banco Ripley Mastercard Black",
+    "Tarjeta de Crédito Banco Ripley Mastercard",
+    "Tarjeta de Débito Banco Ripley"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-04",
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793820359809.jpg?alt=media&token=1fd492db-5472-41cb-b8e2-00032e60d931",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "ripley-2751b6a77af7",
+   "banco": "ripley",
+   "comercio": "Café FIKA",
+   "titulo": "20% dcto. en Café FIKA",
+   "descripcion": "En locales Un 20% de descuento todos los días en locales. No acumulable con promociones y descuentos. Días: Todos los días.",
    "codigos": [],
    "pct": 20,
-   "rubro": "restaurantes",
+   "rubro": "cafeterias",
    "dias": [
     0,
     1,
@@ -83077,7 +83267,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1749658465398.jpeg?alt=media&token=06f018b8-7ad3-4b3b-ab2f-c3922c796630",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1753732391039.jpeg?alt=media&token=9a926da7-d4b8-4c4d-a173-8994dc7ca5cc",
    "regiones": [],
    "comunas": []
   },
@@ -83178,10 +83368,10 @@
    "comunas": []
   },
   {
-   "id": "ripley-685da5a5371a",
+   "id": "ripley-08c48617f27f",
    "banco": "ripley",
-   "comercio": "Dulce Barquillo",
-   "titulo": "40% dcto. en Dulce Barquillo",
+   "comercio": "Cory",
+   "titulo": "40% dcto. en Cory",
    "descripcion": "Compra online Exclusivamente en la web Promoción exclusivamente en la web. Descuento válido jueves y viernes pagando con Tarjetas del banco Ripley. Descuento no incluye costo de despacho, propinas, cigarrillos, menús y happy hours. Tope de descuento por transacción de $20.000. Días: Jueves y viernes.",
    "codigos": [],
    "pct": 40,
@@ -83204,7 +83394,7 @@
    "vigencia_desde": "2026-11-04",
    "vigencia_hasta": "2027-02-28",
    "url": "https://www.bancoripley.cl/beneficios-y-promociones#nav-comidadelivery",
-   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793819274639.jpg?alt=media&token=039e2a24-07bd-48cc-b1a2-62788a21134c",
+   "imagen": "https://firebasestorage.googleapis.com/v0/b/banco-ripley-sp-2-0.appspot.com/o/logo-_1793821236508.webp?alt=media&token=10fa06ff-0c4c-40eb-8e20-80122637d4c6",
    "regiones": [],
    "comunas": []
   },
@@ -85638,7 +85828,7 @@
    "vigencia_desde": "2026-12-01",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.tarjetacencosud.cl/publico/beneficios/landing/cruz-verde",
-   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/32746482621615414-cruz-verde-logo.webp",
+   "imagen": "https://staticresourcesfiles.blob.core.windows.net/content/wpub/static/08992985754706284-logo-cruzverde.webp",
    "regiones": [],
    "comunas": []
   },
@@ -86239,8 +86429,9 @@
    "banco": "security",
    "comercio": "Mercado Libre",
    "titulo": "Hasta 50% de dcto. en Mercado Libre - Mastercard",
-   "descripcion": "Aprovecha tu cupón de $15.000 de dcto. en sitio web y app Mercado Libre, con el código SECURITY15 y tu Tarjeta One. mercadolibre.cl y app Mercado Libre Aprovecha tu cupón de $15.000 de dcto. en sitio web y app Mercado Libre, con el código SECURITY15 y tu Tarjeta One. Ingresando el código SECURITY15 y pagando con tu Tarjeta de Crédito Mastercard One en mercadolibre.cl y app de Mercado Libre. ¡Hasta agotar stock! Válido para compras desde $30.000 en Mercado Libre. Verifica que el descuento se haya realizado antes de pagar. Solo 1 uso por usuario de Mercado Libre.",
+   "descripcion": "Aprovecha hasta $30.000 de dcto. en Mercado Libre, ingresando el cupón SECURITY30 y con tu Tarjeta One. mercadolibre.cl y app Mercado Libre Aprovecha hasta $30.000 de dcto. en mercadolibre.cl y app de Mercado Libre , con tu Tarjeta One. Cupón SECURITY30 válido por $30.000 de dcto. en compras desde $60.000. Cupón SECURITY15 válido por $15.000 de dcto. en compras desde $30.000. ¡Hasta agotar el fondo promocional! Verifica que el descuento se haya aplicado antes de finalizar tu compra. Válido para un uso por usuario de Mercado Libre.",
    "codigos": [
+    "SECURITY30",
     "SECURITY15"
    ],
    "pct": 50,
@@ -86267,6 +86458,42 @@
    "vigencia_hasta": null,
    "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/mercado-libre-mastercard",
    "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-11/Imagen%20-%202026-11-26T191353.879.png.webp?itok=EbQvWzqY",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "security-6e01e2c7e12c",
+   "banco": "security",
+   "comercio": "LG",
+   "titulo": "10% de dcto. adicional y hasta 12 CSI en LG",
+   "descripcion": "Exclusivo en tienda online con tu Tarjeta Debit y One (CAE: 1,47%). lg.com/cl/ 10% de dcto. adicional en productos seleccionados y hasta 12 cuotas sin interés, con tu Tarjeta One y Debit en tienda online (CAE: 1,47%). Ingresa a la y elige tus productos. Luego ingresa en la casilla de cupón los primeros 6 dígitos de tu Tarjeta Debit u One y el descuento se verá reflejado en el total a pagar, en productos seleccionados. Además, puedes pagar con tu Tarjeta One tienes hasta 12 cuotas sin interés (CAE: 1,47%). 10% de dcto. adicional a descuentos ya existentes en productos seleccionados. No incluye ",
+   "codigos": [],
+   "pct": 10,
+   "rubro": "otros",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Security Tarjeta de Crédito One",
+    "Security Tarjeta de Crédito Black One",
+    "Security Tarjeta de Débito Debit"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/lg",
+   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-12/Imagen%20-%202026-12-14T144026.811.png.webp?itok=WHwC5Z7w",
    "regiones": [],
    "comunas": []
   },
@@ -87232,6 +87459,42 @@
    "regiones": [
     "LL"
    ],
+   "comunas": []
+  },
+  {
+   "id": "security-e3f4ca46b1a4",
+   "banco": "security",
+   "comercio": "Liz Lencería",
+   "titulo": "20% de descuento en Liz Lencería",
+   "descripcion": "En tienda física y online, con tus Tarjetas Debit y One. Vitacura y sitio web. 20% de dcto. en tienda física y online, pagando con tus Tarjetas Debit y One. Al momento de pagar ingresa en cupón de descuento los 6 primeros dígitos de tus Tarjetas Debit y One. En tienda física, solicita tu descuento en caja y paga con tu tarjeta de crédito o débito. Descuento no acumulable con otras promociones y/o descuentos. En tienda online, no incluye costo de despacho. LIZ, marca brasileña especialista en confort, bienestar y belleza comprometida en ofrecerética, sustentabilidad y soluciones mágicas que enc",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Security Tarjeta de Crédito One",
+    "Security Tarjeta de Crédito Black One",
+    "Security Tarjeta de Débito Debit"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/liz-lenceria",
+   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-11/Imagen%20-%202026-11-12T145942.841.png.webp?itok=0_75XJLb",
+   "regiones": [],
    "comunas": []
   },
   {
@@ -89029,6 +89292,42 @@
    "comunas": []
   },
   {
+   "id": "security-90fa775988f8",
+   "banco": "security",
+   "comercio": "Primeros Pueblos",
+   "titulo": "15% de descuento en Primeros Pueblos",
+   "descripcion": "Exclusivo en tiendas físicas y online con tus tarjetas. RM, Temuco, Talcahuano y sito web. 15% de dcto., con tus tarjetas en tiendas físicas y online. En tienda online ingresa como cupón los primeros 6 dígitos de tu tarjeta débito o crédito. De manera presencial, pagando directamente en la caja con tus tarjetas. No acumulable con otras ofertas y/o promociones. No válido en costo de despacho. Primeros Pueblos es una iniciativa de CMPC que se centra en la promoción de productos artesanales de las regiones de La Araucanía y Biobío en Chile. Este proyecto busca resaltar el trabajo de emprendedores",
+   "codigos": [],
+   "pct": 15,
+   "rubro": "otros",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Security Tarjeta de Crédito One",
+    "Security Tarjeta de Crédito Black One",
+    "Security Tarjeta de Débito Debit"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/primeros-pueblos",
+   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-01/Imagen%20%2819%29.png.webp?itok=7j5TJSGT",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "security-456462a0814a",
    "banco": "security",
    "comercio": "Gusto Restobar",
@@ -89601,6 +89900,42 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://personas.bancosecurity.cl/beneficios/gourmet/rappi-1",
    "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-03/Burger%2BPizza03%20%281%29.png.webp?itok=uvodB_2U",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "security-e79ef66318e5",
+   "banco": "security",
+   "comercio": "Delsey Paris",
+   "titulo": "10% de descuento en Delsey Paris",
+   "descripcion": "Exclusivo en tienda online con Tarjeta Debit y One. delsey.cl 10% de dcto., con Tarjeta Debit y One en tienda online. Ingresando como cupón de descuento BSDELSEY en tienda online. Descuento no aplica en costo de envío. No válido en fechas Cyber ni Black Friday. Descuento válido desde el 15 de febrero hasta el 31 de diciembre del 2026. Venta online de maletas, bolsos, mochilas y otros accesorios de viaje.",
+   "codigos": [],
+   "pct": 10,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Security Tarjeta de Crédito One",
+    "Security Tarjeta de Crédito Black One",
+    "Security Tarjeta de Débito Debit"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/delsey-paris",
+   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-02/400x540_delsey-paris.png.webp?itok=9wqROyD5",
    "regiones": [],
    "comunas": []
   },
@@ -90604,78 +90939,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/eshopex",
    "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-03/Imagen%20%2831%29.png.webp?itok=GSePbm51",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "security-9b4346edb99a",
-   "banco": "security",
-   "comercio": "Samsung",
-   "titulo": "Hasta 30% de descuento en Samsung",
-   "descripcion": "Exclusivo en la web Tienda Samsung para clientes Security con tus tarjetas. Hasta 30% de dcto. en la web . Exclusivo ingresando como código de validación los primeros 6 dígitos de tu Tarjeta de Débito o Crédito Banco Security. Sigue los siguientes pasos para acceder al beneficio: Ingresa a la web e ingresa como código de acceso los primeros 6 dígitos de tu tarjeta débito o crédito. Disfruta de los precios especiales para los clientes. Descuento válido solo en . Beneficio de hasta 30% de descuento se realiza sobre el monto de la compra sin incluir el costo del despacho, exclusivo ingresado a la",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Security Tarjeta de Crédito One",
-    "Security Tarjeta de Crédito Black One",
-    "Security Tarjeta de Débito Debit"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-03-31",
-   "url": "https://personas.bancosecurity.cl/beneficios/hogar-y-tecnologia/samsung",
-   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-03/Imagen%20%2838%29.png.webp?itok=tfqFS4ZR",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "security-e79ef66318e5",
-   "banco": "security",
-   "comercio": "Delsey Paris",
-   "titulo": "10% de descuento en Delsey Paris",
-   "descripcion": "Los días viernes, exclusivo en tienda online con tarjetas de débito y crédito. delsey.cl 10% de dcto., con tarjeta de crédito y débito en tienda online. Ingresando como cupón de descuento BSDELSEY en tienda online. Descuento no aplica en costo de envío. No válido en fechas Cyber ni Black Friday. Descuento válido desde el 15 de febrero hasta el 31 de diciembre del 2026. Venta online de maletas, bolsos, mochilas y otros accesorios de viaje.",
-   "codigos": [],
-   "pct": 10,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Security Tarjeta de Crédito One",
-    "Security Tarjeta de Crédito Black One",
-    "Security Tarjeta de Débito Debit"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://personas.bancosecurity.cl/beneficios/shopping-y-servicios/delsey-paris",
-   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-02/400x540_delsey-paris.png.webp?itok=9wqROyD5",
    "regiones": [],
    "comunas": []
   },
