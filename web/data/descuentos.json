@@ -1,13 +1,13 @@
 {
- "generado": "2026-12-17T10:58:38+00:00",
+ "generado": "2026-12-21T11:06:03+00:00",
  "bancos": {
   "bancochile": {
    "id": "bancochile",
    "nombre": "Banco de Chile",
    "sitio": "https://sitiospublicos.bancochile.cl/personas/beneficios",
    "estado": "ok",
-   "cantidad": 807,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "cantidad": 799,
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "falabella": {
@@ -15,8 +15,8 @@
    "nombre": "Banco Falabella / CMR",
    "sitio": "https://www.bancofalabella.cl/descuentos",
    "estado": "ok",
-   "cantidad": 243,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "cantidad": 242,
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "ripley": {
@@ -25,7 +25,7 @@
    "sitio": "https://www.bancoripley.cl/beneficios-y-promociones",
    "estado": "ok",
    "cantidad": 168,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "santander": {
@@ -43,7 +43,7 @@
    "sitio": "https://www.tarjetacencosud.cl/publico/beneficios/landing/inicio",
    "estado": "ok",
    "cantidad": 40,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "tenpo": {
@@ -52,7 +52,7 @@
    "sitio": "https://www.tenpo.cl/beneficios",
    "estado": "ok",
    "cantidad": 38,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "mach": {
@@ -61,7 +61,7 @@
    "sitio": "https://www.machbank.cl/beneficios",
    "estado": "ok",
    "cantidad": 20,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "security": {
@@ -69,8 +69,8 @@
    "nombre": "Banco Security",
    "sitio": "https://personas.bancosecurity.cl/beneficios",
    "estado": "ok",
-   "cantidad": 163,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "cantidad": 162,
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "bancoestado": {
@@ -88,7 +88,7 @@
    "sitio": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "estado": "ok",
    "cantidad": 212,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "itau": {
@@ -96,8 +96,8 @@
    "nombre": "Itaú",
    "sitio": "https://itaubeneficios.cl/beneficios/",
    "estado": "ok",
-   "cantidad": 183,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "cantidad": 184,
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "bci": {
@@ -105,8 +105,8 @@
    "nombre": "BCI",
    "sitio": "https://www.bci.cl/beneficios/beneficios-bci",
    "estado": "ok",
-   "cantidad": 299,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "cantidad": 301,
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "bice": {
@@ -114,8 +114,8 @@
    "nombre": "Banco BICE",
    "sitio": "https://banco.bice.cl/personas/beneficios",
    "estado": "ok",
-   "cantidad": 165,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "cantidad": 163,
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   },
   "spin": {
@@ -124,7 +124,7 @@
    "sitio": "https://www.tarjetaspin.cl/seccion/beneficios",
    "estado": "ok",
    "cantidad": 15,
-   "actualizado": "2026-12-17T10:58:38+00:00",
+   "actualizado": "2026-12-21T11:06:03+00:00",
    "error": null
   }
  },
@@ -24808,70 +24808,6 @@
    ]
   },
   {
-   "id": "bancochile-a7f83d52ca68",
-   "banco": "bancochile",
-   "comercio": "Rosselot Rent a Car",
-   "titulo": "Hasta 30% dto todos los días",
-   "descripcion": ". Para obtener dto online indica que eres cliente del Banco en las observaciones al momento de completar el formulario de reserva. . Para obtener dto presencial solicita tu descuento al momento de pagar con las Tarjetas del Banco. . 30% dto. Sobre tarifa neta día base en todas las categorías de automóviles. . 20% dto. Sobre tarifa neta día en todas las categorías de camionetas, Jeep y Van (Los descuentos son aplicables en la tarifa full del arriendo). . Cliente beneficiario debe respetar las políticas de ROSSELOT para la prestación del servicio de arriendo. . Promoción válida hasta el 31 de di",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rosselot-rent-a-car",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/766/30d6a51c-1371-45cf-a0d2-4f6c2febbbec/original/logo-web-Rosselot-Rent-a-Car.jpg",
-   "regiones": [
-    "VS",
-    "RM",
-    "ML",
-    "BI",
-    "AR",
-    "LL"
-   ],
-   "comunas": [
-    "Concepción",
-    "Curicó",
-    "Linares",
-    "Los Ángeles",
-    "Puerto Montt",
-    "Quillota",
-    "San Antonio",
-    "Santiago",
-    "Talca",
-    "Temuco",
-    "Viña del Mar"
-   ]
-  },
-  {
    "id": "bancochile-97c8dfc4dcf9",
    "banco": "bancochile",
    "comercio": "TRAVEL SKY PLUS",
@@ -29381,56 +29317,6 @@
     "Maipú",
     "Providencia",
     "Viña del Mar"
-   ]
-  },
-  {
-   "id": "bancochile-9db140dfe719",
-   "banco": "bancochile",
-   "comercio": "Yoga Studio Chile",
-   "titulo": "Hasta 40% dto. todos los días",
-   "descripcion": "Yogastudio Chile es uno de los centros de yoga más grandes de Santiago. Contamos con 2 sucursales en donde recibimos a más de 100 practicantes por día. Ofrecemos más de 50 clases a la semana, distribuidas por niveles (Principiante, Intermedio, Avanzado) para que puedas comenzar tu práctica en cualquier momento, sin importar si tienes experiencia. . Nuestro enfoque como estudio es mantener la tradición de la practica, integrando de la mejor manera a cada nuevo practicante que decida aprender de esta hermosa y sanadora disciplina. . Solicita tu descuento al momento de pagar con tus Tarjetas del ",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/yoga-studio-chile",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/590/e47a7978-7be0-41a8-9462-7bbfe9dec631/original/logo-web-Yoga-Studio-Chile.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes",
-    "Providencia"
    ]
   },
   {
@@ -38700,51 +38586,6 @@
    ]
   },
   {
-   "id": "bancochile-01f25ddfea92",
-   "banco": "bancochile",
-   "comercio": "AVIS® Rent a Car",
-   "titulo": "30% dto. todos los días online",
-   "descripcion": "Avis Rent a Car es líder global de servicios de arriendo de vehículos con más de 5.000 oficinas de alquiler en cerca de 165 países de todo el mundo. En Chile la marca cuenta con presencia en las más importantes ciudades y aeropuertos nacionales. Además, Avis cuenta con una variada flota de vehículos que permiten satisfacer diversos requerimientos del mercado. . . 30% dto sobre T+K (Tarifa de Tiempo + Kilometraje) en reservas nacionales prepagadas en avis.cl o a través de Contact Center +56 2 27953900 . No aplica sobre CDW (seguro obligatorio). . No aplica sobre opcionales y servicios adicional",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/avis-rent-a-car",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/754/ed274015-8ff5-4c32-bcf6-fa54fbf02637/original/logo-web-AVIS.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-a618b6bad460",
    "banco": "bancochile",
    "comercio": "Creado en Chile",
@@ -40423,130 +40264,6 @@
    ]
   },
   {
-   "id": "bancochile-d764f77c709c",
-   "banco": "bancochile",
-   "comercio": "Fashion's Park",
-   "titulo": "Hasta 25% dto adicional. todos los días online y presencial",
-   "descripcion": ". 25% dto adicional lunes y 15% dto adicional martes a domingo. . Para compra online, obten descuento ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en fashionspark.com . Para compra presencial solicita tu descuento indicando el código 6476132834747 en caja la monento de pagar con tus Tarjetas del Chile. . Excluye 2x, 2x1, 3x. . No acumulable con otros cupones. . Beneficio no es válido para el despacho del producto. . Beneficio exclusivo pagando con Tus Tarjetas del Chile. . Promoción válida hasta el 31 de diciembre de 2027. Descuento válido sólo para clientes q",
-   "codigos": [],
-   "pct": 25,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/fashion-s-park",
-   "imagen": "https://assets.bancochile.cl/uploads/000/043/788/463641ec-5672-4f82-a398-b51e1b38f394/original/logo-web-Fashion_s-Park.jpg",
-   "regiones": [
-    "AP",
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "LI",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LR",
-    "LL",
-    "AI"
-   ],
-   "comunas": [
-    "Alto Hospicio",
-    "Angol",
-    "Antofagasta",
-    "Arica",
-    "Buin",
-    "Calama",
-    "Calera",
-    "Castro",
-    "Cauquenes",
-    "Cañete",
-    "Cerrillos",
-    "Chillán",
-    "Colina",
-    "Concepción",
-    "Conchalí",
-    "Constitución",
-    "Copiapó",
-    "Coquimbo",
-    "Coronel",
-    "Curicó",
-    "Estación Central",
-    "Huechuraba",
-    "Illapel",
-    "Independencia",
-    "Iquique",
-    "La Cisterna",
-    "La Florida",
-    "La Ligua",
-    "La Serena",
-    "La Unión",
-    "Linares",
-    "Los Andes",
-    "Los Ángeles",
-    "Maipú",
-    "Melipilla",
-    "Osorno",
-    "Peñaflor",
-    "Puente Alto",
-    "Puerto Montt",
-    "Quilicura",
-    "Quillota",
-    "Quilpué",
-    "Rancagua",
-    "San Antonio",
-    "San Bernardo",
-    "San Carlos",
-    "San Felipe",
-    "San Fernando",
-    "San Javier",
-    "San Vicente",
-    "Santa Cruz",
-    "Santiago",
-    "Talagante",
-    "Talca",
-    "Talcahuano",
-    "Temuco",
-    "Valdivia",
-    "Valparaíso",
-    "Villa Alemana",
-    "Villarrica",
-    "Viña del Mar",
-    "Ñuñoa"
-   ]
-  },
-  {
    "id": "bancochile-ac05fe14c9ab",
    "banco": "bancochile",
    "comercio": "ECODISFRAZ.CL",
@@ -40714,51 +40431,6 @@
    "regiones": [
     "RM"
    ],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-62e58f4e32fd",
-   "banco": "bancochile",
-   "comercio": "miCoca-Cola.cl",
-   "titulo": "30% dto. en miCoca-Cola.cl más despacho gratis",
-   "descripcion": "30% dto. en miCoca-Cola.cl más despacho gratis pagando con tus Tarjetas del Chile, del 14 al 20 de diciembre. . ¿Cómo obtener tu descuento? . Ingresa a miCoca-Cola.cl . Elige tu ciudad. . Agrega al carrito de compras los productos que quieras. . Luego, ingresa los 6 primeros dígitos de tu Tarjeta como código de descuento. . Recibe tu pedido y disfruta. . Importante: . Despacho gratis por compras sobre $30.000 después de aplicado el dto. . Beneficio exclusivo pagando con tus Tarjetas del Chile. . Beneficio no acumulable con otras promociones. . Tope de descuento $30.000 por compra. . Válido par",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $30.000",
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/micoca-cola-cl",
-   "imagen": "https://assets.bancochile.cl/uploads/000/043/299/02581ef7-a116-49ac-8717-74f5f9e39140/original/logo2_micocacola_1_.jpg",
-   "regiones": [],
    "comunas": []
   },
   {
@@ -41610,6 +41282,56 @@
     "Quilicura",
     "Talcahuano",
     "Viña del Mar"
+   ]
+  },
+  {
+   "id": "bancochile-9db140dfe719",
+   "banco": "bancochile",
+   "comercio": "Yoga Studio Chile",
+   "titulo": "Hasta 40% dto. todos los días",
+   "descripcion": "Yogastudio Chile es uno de los centros de yoga más grandes de Santiago. Contamos con 2 sucursales en donde recibimos a más de 100 practicantes por día. Ofrecemos más de 50 clases a la semana, distribuidas por niveles (Principiante, Intermedio, Avanzado) para que puedas comenzar tu práctica en cualquier momento, sin importar si tienes experiencia. . Nuestro enfoque como estudio es mantener la tradición de la practica, integrando de la mejor manera a cada nuevo practicante que decida aprender de esta hermosa y sanadora disciplina. . Solicita tu descuento al momento de pagar con tus Tarjetas del ",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/yoga-studio-chile",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/590/e47a7978-7be0-41a8-9462-7bbfe9dec631/original/logo-web-Yoga-Studio-Chile.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes",
+    "Providencia"
    ]
   },
   {
@@ -42483,6 +42205,70 @@
     "Vitacura",
     "Viña del Mar",
     "Ñuñoa"
+   ]
+  },
+  {
+   "id": "bancochile-a7f83d52ca68",
+   "banco": "bancochile",
+   "comercio": "Rosselot Rent a Car",
+   "titulo": "Hasta 30% dto todos los días",
+   "descripcion": ". Para obtener dto online indica que eres cliente del Banco en las observaciones al momento de completar el formulario de reserva. . Para obtener dto presencial solicita tu descuento al momento de pagar con las Tarjetas del Banco. . 30% dto. Sobre tarifa neta día base en todas las categorías de automóviles. . 20% dto. Sobre tarifa neta día en todas las categorías de camionetas, Jeep y Van (Los descuentos son aplicables en la tarifa full del arriendo). . Cliente beneficiario debe respetar las políticas de ROSSELOT para la prestación del servicio de arriendo. . Promoción válida hasta el 31 de di",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rosselot-rent-a-car",
+   "imagen": "https://assets.bancochile.cl/uploads/000/108/766/30d6a51c-1371-45cf-a0d2-4f6c2febbbec/original/logo-web-Rosselot-Rent-a-Car.jpg",
+   "regiones": [
+    "VS",
+    "RM",
+    "ML",
+    "BI",
+    "AR",
+    "LL"
+   ],
+   "comunas": [
+    "Concepción",
+    "Curicó",
+    "Linares",
+    "Los Ángeles",
+    "Puerto Montt",
+    "Quillota",
+    "San Antonio",
+    "Santiago",
+    "Talca",
+    "Temuco",
+    "Viña del Mar"
    ]
   },
   {
@@ -44243,6 +44029,51 @@
    ]
   },
   {
+   "id": "bancochile-01f25ddfea92",
+   "banco": "bancochile",
+   "comercio": "AVIS® Rent a Car",
+   "titulo": "30% dto. todos los días online",
+   "descripcion": "Avis Rent a Car es líder global de servicios de arriendo de vehículos con más de 5.000 oficinas de alquiler en cerca de 165 países de todo el mundo. En Chile la marca cuenta con presencia en las más importantes ciudades y aeropuertos nacionales. Además, Avis cuenta con una variada flota de vehículos que permiten satisfacer diversos requerimientos del mercado. . . 30% dto sobre T+K (Tarifa de Tiempo + Kilometraje) en reservas nacionales prepagadas en avis.cl o a través de Contact Center +56 2 27953900 . No aplica sobre CDW (seguro obligatorio). . No aplica sobre opcionales y servicios adicional",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/avis-rent-a-car",
+   "imagen": "https://assets.bancochile.cl/uploads/000/108/754/ed274015-8ff5-4c32-bcf6-fa54fbf02637/original/logo-web-AVIS.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "bancochile-01e9a0a6a8ee",
    "banco": "bancochile",
    "comercio": "Bacinari",
@@ -45672,47 +45503,6 @@
    ]
   },
   {
-   "id": "bancochile-2bac92dd9943",
-   "banco": "bancochile",
-   "comercio": "Puma",
-   "titulo": "Hasta 30% dto. lunes a miércoles online",
-   "descripcion": "PUMA es una de las marcas deportivas más reconocidas a nivel mundial, conocida por combinar rendimiento, innovación y estilo urbano. En puma.cl encontrarás miles de productos, desde zapatillas, ropa deportiva, accesorios y moda urbana. Diseñado para atletas, pensados para el día a día. . . Hasta 30% dto. lunes a miércoles online . 30% dto. en productos sin descuento. . 15% dto. en productos con descuento. . Exclusivo en cl.puma.com/alianzas.html ingresando tu código descargado. . Descuento no aplica para valor del despacho. . Beneficio no aplica para cyber. . Revisa cobertura de despacho en cl",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/puma",
-   "imagen": "https://assets.bancochile.cl/uploads/000/077/653/51a5d6fb-adc9-4e4d-925f-5b12345e1c6d/original/loago-web-Puma-.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-ac48e6ea5e08",
    "banco": "bancochile",
    "comercio": "Adidas",
@@ -46565,203 +46355,6 @@
    ]
   },
   {
-   "id": "bancochile-cff3d7b59f93",
-   "banco": "bancochile",
-   "comercio": "Rockford",
-   "titulo": "40% dto. domingo presencial",
-   "descripcion": "40% dto. domingo en compras presenciales. . . Tope de dto. $45.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el desc",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $45.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
-   "regiones": [
-    "CO",
-    "VS",
-    "RM",
-    "ML",
-    "NB",
-    "BI",
-    "LR"
-   ],
-   "comunas": [
-    "Chillán",
-    "Curicó",
-    "La Florida",
-    "La Reina",
-    "La Serena",
-    "Las Condes",
-    "Los Ángeles",
-    "Maipú",
-    "Providencia",
-    "Talcahuano",
-    "Vitacura",
-    "Viña del Mar",
-    "Zapallar"
-   ]
-  },
-  {
-   "id": "bancochile-11337f9b3c5d",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. domingo presencial",
-   "descripcion": "40% dto. domingo en compras presenciales. . . Tope de dto. $45.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el desc",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $45.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/699/389394f2-bb44-48e4-9f63-48d14e38c341/original/logo-HP-presencial.jpg",
-   "regiones": [
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "LI",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LR",
-    "LL",
-    "AI",
-    "MA"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Calama",
-    "Chillán",
-    "Concepción",
-    "Copiapó",
-    "Curicó",
-    "Iquique",
-    "La Serena",
-    "Los Ángeles",
-    "Melipilla",
-    "Osorno",
-    "Ovalle",
-    "Puerto Montt",
-    "Puerto Varas",
-    "Punta Arenas",
-    "Rancagua",
-    "San Fernando",
-    "Santa Cruz",
-    "Santiago",
-    "Talca",
-    "Talcahuano",
-    "Temuco",
-    "Valdivia",
-    "Villarrica",
-    "Viña del Mar"
-   ]
-  },
-  {
-   "id": "bancochile-921b52afde2a",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. domingo presencial",
-   "descripcion": "40% dto . domingo en compras presenciales. . . Tope de dto. $45.000 . Genera tu código de descuento y preséntalo al momento de pagar. . 1.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el des",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $45.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-presencial",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/111/c4be15f1-6447-4549-b035-709970bd28c2/original/logo-web-Hush-puppies.jpg",
-   "regiones": [
-    "AN",
-    "VS",
-    "RM",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LL"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Chillán",
-    "Curicó",
-    "Osorno",
-    "Santiago",
-    "Talcahuano",
-    "Temuco",
-    "Viña del Mar"
-   ]
-  },
-  {
    "id": "bancochile-0f8ff8dc1c10",
    "banco": "bancochile",
    "comercio": "EL VOLCAN",
@@ -46890,51 +46483,6 @@
     "Vitacura",
     "Viña del Mar"
    ]
-  },
-  {
-   "id": "bancochile-8cbcddceeacb",
-   "banco": "bancochile",
-   "comercio": "MacOnline - Apple",
-   "titulo": "20%dto. todos los días online",
-   "descripcion": ". 20% dto. en la web exclusiva de MacOnline del 16 al 18 de diciembre de 2026. . Válido en el sitio web exclusivo de MacOnline. . Ingresa el código BANCODECHILE como cupón de dto. al momento de pagar. . Tope de descuento $100.000. . Incluye iPad y AirPods (también sus últimas versiones), productos Beats y una selección de Marshall, Sonos y Bose. . Un uso por RUT. . Stock de 700 códigos usados. . No acumulable con otras promociones o descuentos. . Con Tus Tarjetas de Crédito del Chile paga en 3, 6, 12, 18 o 24 cuotas sin interés. . Aplica para todas las compras excepto para Apple Watch, Audio A",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "otros",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $100.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-18",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/maconline-apple-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/126/627/739fb4bc-0beb-4267-b771-de2de19da35c/original/logo-web-Maconline.jpg",
-   "regiones": [],
-   "comunas": []
   },
   {
    "id": "bancochile-37942186a0fb",
@@ -47968,55 +47516,6 @@
    ]
   },
   {
-   "id": "bancochile-1ac3aa0de2f9",
-   "banco": "bancochile",
-   "comercio": "Majestic",
-   "titulo": "25% dto. todos los días",
-   "descripcion": "25% dto. Todos los días en consumo presencial y retiro pagando en el local. . . Solicita tu descuento al momento de pagar en forma presencial. . No válido en menú, happy hour y fechas especiales como día de los enamorados, día de la madre, Navidad y Año Nuevo. . Tope de descuento $50.000 por mesa. . . Si eres Plan Océano obtén 20% dto. adicional Solicita tu dto. al momento de pagar en el restaurant y te devolveremos 20% de dto. adicional (Tope $20.000 por compra) como abono en tu siguiente o subsiguiente estado de cuenta de la Tarjeta con que pagaste. . Si eres Plan Cordillera obtén 10% dto. a",
-   "codigos": [],
-   "pct": 25,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $50.000",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-04-30",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/majestic",
-   "imagen": "https://assets.bancochile.cl/uploads/000/100/687/d541c9de-8d5b-4d9b-91e7-30a94a041e4e/original/logo-web-majestic.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Las Condes"
-   ]
-  },
-  {
    "id": "bancochile-1b625186666b",
    "banco": "bancochile",
    "comercio": "DBS",
@@ -48769,84 +48268,6 @@
    "comunas": []
   },
   {
-   "id": "bancochile-36ca3510a01d",
-   "banco": "bancochile",
-   "comercio": "Rockford",
-   "titulo": "40% dto. domingo online",
-   "descripcion": "40% dto. domingo en rkflife.com . . Genera tu código e ingrésalo como cupón en rkflife.com . Tope de dto. $45.000 . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en rkflife.com . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que paguen con",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $45.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/874/55d203b0-c6a9-4f0d-92b9-8aa7a6565200/original/logo-web-ROCKFORD.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-af7e8b382c56",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies",
-   "titulo": "40% dto. domingo online",
-   "descripcion": "40% dto . domingo en hushpuppies.cl . . Genera tu código e ingrésalo como cupón en hushpuppies.cl . Tope de dto. $45.000 . 5.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en hushpuppies.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para clientes que ",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "vestuario",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de dto. $45.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-40dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-f7b317e2eec5",
    "banco": "bancochile",
    "comercio": "Velvet Bakery",
@@ -48890,6 +48311,55 @@
     "Las Condes",
     "Providencia",
     "Ñuñoa"
+   ]
+  },
+  {
+   "id": "bancochile-01c52f63c998",
+   "banco": "bancochile",
+   "comercio": "Majestic",
+   "titulo": "30% dto. todos los días",
+   "descripcion": "30% dto. Todos los días en consumo presencial y retiro pagando en el local. . . Solicita tu descuento al momento de pagar en forma presencial. . No válido en menú, happy hour y fechas especiales como día de los enamorados, día de la madre, Navidad y Año Nuevo. . Tope de descuento $50.000 por mesa. . . Si eres Plan Océano obtén 20% dto. adicional Solicita tu dto. al momento de pagar en el restaurant y te devolveremos 20% de dto. adicional (Tope $20.000 por compra) como abono en tu siguiente o subsiguiente estado de cuenta de la Tarjeta con que pagaste. . Si eres Plan Cordillera obtén 10% dto. a",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $50.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-04-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/majestic",
+   "imagen": "https://assets.bancochile.cl/uploads/000/100/687/d541c9de-8d5b-4d9b-91e7-30a94a041e4e/original/logo-web-majestic.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Las Condes"
    ]
   },
   {
@@ -48942,15 +48412,62 @@
    ]
   },
   {
-   "id": "bancochile-e2dc642fa687",
+   "id": "bancochile-2bac92dd9943",
    "banco": "bancochile",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "40% dto. domingo online",
-   "descripcion": "40% dto. domingo en hushpuppieskids.cl . . Genera tu código e ingrésalo como cupón en hushpuppieskids.cl . Tope de dto. $45.000 . 1.000 códigos disponibles para esta promoción. . Descarga del código estará disponible el día que participe la marca, desde las 00:00 hrs. . No acumulable con otras promociones. . Descuento no aplica para el valor del despacho. . Revisa cobertura de despacho en hushpuppieskids.cl . Descuento no aplica para compras con facturas y en cambios. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida domingo 20 de diciembre de 2026. Exclusivo para cl",
+   "comercio": "Puma",
+   "titulo": "Hasta 30% dto. lunes a miércoles online",
+   "descripcion": "PUMA es una de las marcas deportivas más reconocidas a nivel mundial, conocida por combinar rendimiento, innovación y estilo urbano. En puma.cl encontrarás miles de productos, desde zapatillas, ropa deportiva, accesorios y moda urbana. Diseñado para atletas, pensados para el día a día. . . Hasta 30% dto. lunes a miércoles online . 30% dto. en productos sin descuento. . 15% dto. en productos con descuento. . Exclusivo en cl.puma.com/alianzas ingresando tu código descargado. . Descuento no aplica para valor del despacho. . Beneficio no aplica para cyber. . Revisa cobertura de despacho en cl.puma",
    "codigos": [],
-   "pct": 40,
+   "pct": 30,
    "rubro": "vestuario",
    "dias": [
+    0,
+    1,
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/puma",
+   "imagen": "https://assets.bancochile.cl/uploads/000/077/653/51a5d6fb-adc9-4e4d-925f-5b12345e1c6d/original/loago-web-Puma-.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-d764f77c709c",
+   "banco": "bancochile",
+   "comercio": "Fashion's Park",
+   "titulo": "Hasta 25% dto adicional. todos los días online y presencial",
+   "descripcion": ". 25% dto adicional lunes y 15% dto adicional martes a domingo. . Para compra online, obten descuento ingresando los 6 primeros dígitos de tu tarjeta al momento de finalizar compra en fashionspark.com . Para compra presencial solicita tu descuento indicando el código 6476132834747 en caja la monento de pagar con tus Tarjetas del Chile. . Excluye 2x, 2x1, 3x. . No acumulable con otros cupones. . Beneficio no es válido para el despacho del producto. . Beneficio exclusivo pagando con Tus Tarjetas del Chile. . Promoción válida hasta el 31 de diciembre de 2027. Descuento válido sólo para clientes q",
+   "codigos": [],
+   "pct": 25,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
     6
    ],
    "tarjetas": [
@@ -48971,14 +48488,93 @@
     "credito",
     "debito"
    ],
-   "tope": "Tope de dto. $45.000",
-   "modalidad": "Online",
+   "tope": null,
+   "modalidad": "Presencial y Online",
    "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-dto-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/418/48018f54-32a2-4d14-9d00-7969727b3098/original/logo-web-HP-kids.jpg",
-   "regiones": [],
-   "comunas": []
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/fashion-s-park",
+   "imagen": "https://assets.bancochile.cl/uploads/000/043/788/463641ec-5672-4f82-a398-b51e1b38f394/original/logo-web-Fashion_s-Park.jpg",
+   "regiones": [
+    "AP",
+    "TA",
+    "AN",
+    "AT",
+    "CO",
+    "VS",
+    "RM",
+    "LI",
+    "ML",
+    "NB",
+    "BI",
+    "AR",
+    "LR",
+    "LL",
+    "AI"
+   ],
+   "comunas": [
+    "Alto Hospicio",
+    "Angol",
+    "Antofagasta",
+    "Arica",
+    "Buin",
+    "Calama",
+    "Calera",
+    "Castro",
+    "Cauquenes",
+    "Cañete",
+    "Cerrillos",
+    "Chillán",
+    "Colina",
+    "Concepción",
+    "Conchalí",
+    "Constitución",
+    "Copiapó",
+    "Coquimbo",
+    "Coronel",
+    "Curicó",
+    "Estación Central",
+    "Huechuraba",
+    "Illapel",
+    "Independencia",
+    "Iquique",
+    "La Cisterna",
+    "La Florida",
+    "La Ligua",
+    "La Serena",
+    "La Unión",
+    "Linares",
+    "Los Andes",
+    "Los Ángeles",
+    "Maipú",
+    "Melipilla",
+    "Osorno",
+    "Peñaflor",
+    "Puente Alto",
+    "Puerto Montt",
+    "Quilicura",
+    "Quillota",
+    "Quilpué",
+    "Rancagua",
+    "San Antonio",
+    "San Bernardo",
+    "San Carlos",
+    "San Felipe",
+    "San Fernando",
+    "San Javier",
+    "San Vicente",
+    "Santa Cruz",
+    "Santiago",
+    "Talagante",
+    "Talca",
+    "Talcahuano",
+    "Temuco",
+    "Valdivia",
+    "Valparaíso",
+    "Villa Alemana",
+    "Villarrica",
+    "Viña del Mar",
+    "Ñuñoa"
+   ]
   },
   {
    "id": "bci-5deffe0175cd",
@@ -49128,7 +48724,7 @@
    "banco": "bci",
    "comercio": "Google Play",
    "titulo": "Gaming y herramientas de IA en Google Play",
-   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci Signature, Infinite y Mastercard Black. 50% de casbahck en Gaming y herramientas de IA comprando en Google Play con tus tarjetas de credito Bci. Tope de cashback$: 10.000.",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci Signature, Infinite, platinum y Mastercard Black. 50% de casbahck en Gaming y herramientas de IA comprando en Google Play con tus tarjetas de credito Bci Platinum, Black, Signature e Infinite. Tope de cashback$: 10.000.",
    "codigos": [],
    "pct": 50,
    "rubro": "entretencion",
@@ -49136,7 +48732,8 @@
    "tarjetas": [
     "Bci Mastercard Black crédito",
     "Bci Visa Signature crédito",
-    "Bci Visa Infinite crédito"
+    "Bci Visa Infinite crédito",
+    "Bci Platinum crédito"
    ],
    "tipos": [
     "credito"
@@ -49147,6 +48744,91 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/gaming-y-herramientas-de-ia-en-google-play-g3qbioi",
    "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Google-Play_6b31a91f_19-11_1.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bci-94897bdf6b1d",
+   "banco": "bci",
+   "comercio": "Salcobrand",
+   "titulo": "Descuento en Packs Navidad",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito o Débito Bci. 10% de descuento adicional (tope $15.000) en Packs de Navidad, pagando en locales Salcobrand con tus Tarjetas de Crédito y Débito Bci",
+   "codigos": [],
+   "pct": 10,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjetas de Crédito Bci",
+    "Tarjetas de Débito Bci"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope $15.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": "2026-12-19",
+   "vigencia_hasta": "2026-12-24",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/descuento-en-packs-navidad-fh5out9",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Salcobrand_bb013e6c_13-26_1.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bci-b7765c93b822",
+   "banco": "bci",
+   "comercio": "Salcobrand",
+   "titulo": "Productos solares seleccionados",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito o Débito Bci. 30% de descuento (sin tope) en productos Solares seleccionados, pagando en locales Salcobrand con tus Tarjetas de Crédito y Débito Bci",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [],
+   "tarjetas": [
+    "Tarjetas de Crédito Bci",
+    "Tarjetas de Débito Bci"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "sin tope) en productos Solares seleccionados, pa",
+   "modalidad": "Presencial",
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2026-12-27",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/productos-solares-seleccionados-gr9nfyq",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Salcobrand_ee1728ce_13-32_1.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bci-0b33f804df60",
+   "banco": "bci",
+   "comercio": "Viajes.Bci.cl",
+   "titulo": "Beneficios en Hoteles exclusivos pagando con tu Tarjeta Bci en Viajes Bci",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito o Débito Bci. Beneficio exclusivo comprando por viajes.bci.cl con tu Tarjeta de Crédito o Débito Bci Campaña Hoteles Viajes Bci A) HOTELES NOI Beneficio: Cupón de 50.000 de descuento para compras sobre 500.000 - Cupón: BLACKNOI - Stock: 20 cupos. - Vigencia: 26 noviembre al 31 de diciembre 2026 o hasta agotar stock SORTEO NOI: UNA NOCHE PARA DOS PERSONAS EN NOI VITACURA - Vigencia: para quienes compren desde el el 26/11 al 31/12 B) HOTELES HILTON Beneficio: CLP $200.000 de descuento en paquetes con 27 hoteles Hilton en 11 destinos distintos, por compras su",
+   "codigos": [
+    "HILTONBCI200",
+    "OASISBCI200",
+    "PRINCESSBCI200"
+   ],
+   "pct": 10,
+   "rubro": "viajes",
+   "dias": [],
+   "tarjetas": [
+    "Tarjetas de Crédito Bci",
+    "Tarjetas de Débito Bci"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-11-26",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/copia-black-en-viajes-bci-con-descuentos-en-paquetes-vuelos-y-hoteles-zeq00x9",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Viajes.Bci.cl_af984c61_14-33_1.png",
    "regiones": [],
    "comunas": []
   },
@@ -49257,6 +48939,29 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/en-la-cena-del-2027-8jk3fyg",
    "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Hotel-InterContinent_71f39696_17-20_1.png",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bci-f00530691b31",
+   "banco": "bci",
+   "comercio": "Cre´dito de consumo Bci",
+   "titulo": "Exclusivo para clientes Bci",
+   "descripcion": "Solo por hoy! Hasta 36% dcto. en tasa por Adviento Bci Exclusivo para clientes Bci contratando su Crédito de Consumo a través de Bci.cl o App Bci. Solo por hoy 21/12/2026, accede a hasta un 36% de descuento en la tasa de interés por el Calendario de Adviento Bci. Tasa y otorgamiento sujetos a evaluación comercial previa. El porcentaje de descuento final varía según la simulación de plazo y monto seleccionado.",
+   "codigos": [],
+   "pct": 36,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-21",
+   "vigencia_hasta": "2026-12-21",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/exclusivo-para-clientes-bci-4di5bxa",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Cre%C2%B4dito-de-consumo_67983cf8_12-49_1.png",
    "regiones": [],
    "comunas": []
   },
@@ -49402,58 +49107,6 @@
     "LR",
     "LL"
    ],
-   "comunas": []
-  },
-  {
-   "id": "bci-bf70032e3887",
-   "banco": "bci",
-   "comercio": "Prune",
-   "titulo": "17 - 18 y 19 de diciembre",
-   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci. 30% de descuento, con tope de $60.000, este 17, 18 y 19 de diciembre en tiendas presenciales y online. Para compras online debes ingresar como código de descuento los 6 primeros dígitos de tu Tarjeta de Crédito Bci. Para compra presencial, debes solicitar el descuento en caja. No acumulable con otras promociones y/o descuentos. Hasta agotar stock.",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [],
-   "tarjetas": [
-    "Tarjetas de Crédito Bci"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "tope de $60.000",
-   "modalidad": null,
-   "vigencia_desde": "2026-12-17",
-   "vigencia_hasta": "2026-12-19",
-   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/17-18-y-19-de-diciembre-u596z5j",
-   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Prune_0dcb8934_19-44_1.png",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bci-fc8a7d07e965",
-   "banco": "bci",
-   "comercio": "Juan Valdez",
-   "titulo": "Descuento en Nevados",
-   "descripcion": "Exclusivo con tus Tarjetas de Crédito Bci. 40% de dcto en NEVADOS de Juan Valdez, solo por hoy jueves 17 de diciembre pagando de forma presencial con tus Tarjetas de Crédito Bci. Para hacer efectivo el descuento, debes solicitarlo al momento de pedir la cuenta. No es acumulable con otras promociones y/o descuentos. Válido en locales Juan Valdez.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "cafeterias",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjetas de Crédito Bci"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-12-17",
-   "vigencia_hasta": "2026-12-17",
-   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/descuento-en-nevados-pv355k",
-   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Juan-Valdez_3d2fcefe_19-54_1.png",
-   "regiones": [],
    "comunas": []
   },
   {
@@ -56566,7 +56219,7 @@
    "banco": "bci",
    "comercio": "Tur.com",
    "titulo": "Obtén tu cupón de descuento para tur.com",
-   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci Platinium,Signature, infinite y Mastercard Black. Disfruta de un 25% de descuento en tours y actividades disponibles en Tur.com pagando con tu Tarjeta de Crédito Bci Platinum, Visa Signature, Visa Infinite o Mastercard Black. Además, entre el 19 de noviembre y el 15 de diciembre de 2026 cada compra cada compra será una opción para participar en el sorteo de 5 experiencias para 2 personas (valor máximo del premio $70.000 por persona). El sorteo se realizará el 23 de diciembre por Tur.com ¿Cómo obtengo el 25% ? 1.- Ingresa a tu App Bci. En el menú, selec",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito Bci Platinium,Signature, infinite y Mastercard Black. Disfruta de un 25% de descuento en todos los tours y actividades disponibles en Tur.com pagando con tu Tarjeta de Crédito Bci Platinum, Visa Signature, Visa Infinite o Mastercard Black. ¿Cómo utilizar tu beneficio? 1.- Ingresa a tu App Bci. En el menú, selecciona la opción \"\"Beneficios\"\" 2.- en el buscador de beneficios elige \"\"Tur.com\"\" 3.- Selecciona \"\"Lo quiero\"\" para obtener tus cupones únicos. ¡Y listo! Tienes un máximo de 6 códigos de descuento por cliente. Ingresa a Tur.com, selecciona los tours ",
    "codigos": [],
    "pct": 25,
    "rubro": "otros",
@@ -57266,7 +56919,7 @@
    "banco": "bci",
    "comercio": "Portal de Ortodoncia",
    "titulo": "Tratamientos dentales",
-   "descripcion": "Exclusivo con tus tarjetas de Crédito o Débito Bci. 75% de descuento en tratamientos de ortodoncia metálica, válido para adultos y niños, incluye: Instalación de brackets metálicos Controles de brackets metálicos y estéticos Estudio inicial de ortodoncia quirúrgica Control de contención Microtornillos 62% de descuento adicional En todas las especialidades dentales (excluye laboratorio). Especialidades Odontológicas: Odontopediatría, Periodoncia, Operatoria, Rehabilitación, Cirugía, Endodoncia, Implantología y Disfunción.estética, garantizando una atención de excelencia. Ubicación de Clínicas: ",
+   "descripcion": "Exclusivo con tus tarjetas de Crédito o Débito Bci. 75% de descuento en tratamientos de ortodoncia metálica, válido para adultos y niños, incluye: Instalación de brackets metálicos, Controles de brackets metálicos y estéticos, Estudio inicial de ortodoncia quirúrgica, Control de contención y microtornillos. 62% de descuento adicional en todas las especialidades dentales (excluye laboratorio): Odontopediatría, Periodoncia, Operatoria, Rehabilitación, Cirugía, Endodoncia, Implantología y Disfunción estética, garantizando una atención de excelencia. Accede hasta 12 cuotas sin interés en Invisalig",
    "codigos": [],
    "pct": 75,
    "rubro": "farmacias",
@@ -58437,7 +58090,7 @@
    ],
    "tope": null,
    "modalidad": null,
-   "vigencia_desde": "2026-12-15",
+   "vigencia_desde": "2026-12-14",
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/VIAJESSCOTIA4SPOT26 (1)1797362402.jpg",
@@ -58712,6 +58365,35 @@
    "comunas": []
   },
   {
+   "id": "scotiabank-fd012d74a73c",
+   "banco": "scotiabank",
+   "comercio": "Gasco",
+   "titulo": "40% Dcto. en Gasco — Todos los viernes",
+   "descripcion": "Disfruta de un 40% de descuento todos los viernes de diciembre de 2026 en Gasco . Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Las cargas no son acumulativas, se debe seleccionar solo una opción. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Tope de descuento $30.000 por cliente titular. Máximo 1 uso de cupón por cliente.",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "otros",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Scotiabank",
+    "Tarjeta de Débito Scotiabank"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento $30.000 por cliente titular",
+   "modalidad": null,
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "scotiabank-aebee8514ec9",
    "banco": "scotiabank",
    "comercio": "Construyendo Movimiento",
@@ -58745,35 +58427,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CONSTRUYENDOMOV1796059125.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "scotiabank-fd012d74a73c",
-   "banco": "scotiabank",
-   "comercio": "Gasco",
-   "titulo": "40% Dcto. en Gasco — Todos los viernes",
-   "descripcion": "Disfruta de un 40% de descuento todos los viernes de diciembre de 2026 en Gasco . Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Las cargas no son acumulativas, se debe seleccionar solo una opción. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Tope de descuento $30.000 por cliente titular. Máximo 1 uso de cupón por cliente.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "otros",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Tarjetas de Crédito Scotiabank",
-    "Tarjeta de Débito Scotiabank"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento $30.000 por cliente titular",
-   "modalidad": null,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -67810,6 +67463,35 @@
    ]
   },
   {
+   "id": "itau-fa6f22a6fdca",
+   "banco": "itau",
+   "comercio": "LIQUO",
+   "titulo": "20% de descuento en LIQUO",
+   "descripcion": "De compras · Vitacura, RM · Presencial",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [
+    "Tarjetas Itaú (todas)"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
+   "url": "https://itaubeneficios.cl/de-compras/liquo/",
+   "imagen": "https://itaubeneficios.cl/wp-content/uploads/2026/12/logo-5.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
    "id": "itau-175a180b2e39",
    "banco": "itau",
    "comercio": "E-Mobility",
@@ -70955,41 +70637,6 @@
    "comunas": []
   },
   {
-   "id": "falabella-adf1947397e2",
-   "banco": "falabella",
-   "comercio": "Juguetonazo Falabella",
-   "titulo": "Juguetonazo Falabella: HASTA 30% DE AHORRO",
-   "descripcion": "Hasta el 14 de diciembre.",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "CMR Mastercard",
-    "CMR Mastercard Premium",
-    "CMR Mastercard Elite"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": "2026-12-17",
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/jugueteria-falabella",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1MUgzQZeb6ipJORbspE5gN/5ab3333046428e7c0c3a53cfce960c01/Logo_falabella.webp",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "falabella-16abb6768d03",
    "banco": "falabella",
    "comercio": "Entradas para Eliseo e-Karts en Santiago",
@@ -71089,13 +70736,13 @@
    "comunas": []
   },
   {
-   "id": "falabella-c70a5a7a26db",
+   "id": "falabella-934c2f7a53d9",
    "banco": "falabella",
    "comercio": "Luis Miguel en Chile – Preventa Exclusiva | Banco Falabella",
-   "titulo": "Preventa Exclusiva de Luis Miguel en Chile: 20% Descuento",
-   "descripcion": "Con tu CMR o Débito Banco Falabella.",
+   "titulo": "Preventa Exclusiva de Luis Miguel en Chile: Preventa Exclusiva",
+   "descripcion": "Concierto 19 de diciembre.",
    "codigos": [],
-   "pct": 20,
+   "pct": null,
    "rubro": "entretencion",
    "dias": [
     0,
@@ -76080,7 +75727,7 @@
    "tope": null,
    "modalidad": "Online",
    "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2027-01-01",
+   "vigencia_hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/avis-budget",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/6lLxLCcfAOcaYZ8aPlv1kU/c98a745369f99ca8ad153ca32e19d8e0/Cards_Diciembre2_LOGO_AvisBudget.webp",
    "regiones": [],
@@ -77021,7 +76668,7 @@
    "tope": null,
    "modalidad": null,
    "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/maleta-gratis-elite",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
    "regiones": [],
@@ -77054,7 +76701,7 @@
    "tope": null,
    "modalidad": null,
    "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2027-01-01",
+   "vigencia_hasta": "2027-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/traslado-al-aeropuerto-elite",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2iMamaCbur2aoFvO266XyO/a3ec8b254c2f516dcaf8b193673b0dfb/Logos_Logo_Viajes_Falabella.webp",
    "regiones": [],
@@ -79601,11 +79248,11 @@
    "comunas": []
   },
   {
-   "id": "falabella-cc642966e0e8",
+   "id": "falabella-8a31318172b3",
    "banco": "falabella",
-   "comercio": "Calendario de Adviento 17",
-   "titulo": "65.000 Fpuntos Perfume Dior Savage Hombre: Descubre un Beneficio Cada día",
-   "descripcion": "En Falabella.com.",
+   "comercio": "Calendario de Adviento 21",
+   "titulo": "$$150000 dcto Viajes Falabella pagando con tu CMR: Descubre un Beneficio Cada día",
+   "descripcion": "En Paquetes Internacionales.",
    "codigos": [],
    "pct": null,
    "rubro": "viajes",
@@ -79629,10 +79276,10 @@
     "debito"
    ],
    "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": "2026-12-16",
-   "vigencia_hasta": "2026-12-17",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-17",
+   "modalidad": null,
+   "vigencia_desde": "2026-12-20",
+   "vigencia_hasta": "2026-12-21",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/calendario-adviento-21",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/2ZRExV84OX6QbhQtDCVZEc/0a8f1e1978b72011425ccbed31519394/18453611-b685-4e94-a705-b1c6c58ca849.webp",
    "regiones": [],
    "comunas": []
@@ -88082,46 +87729,6 @@
     "Providencia",
     "Rancagua",
     "Viña del Mar"
-   ]
-  },
-  {
-   "id": "security-1befcdbd3a29",
-   "banco": "security",
-   "comercio": "VIK",
-   "titulo": "15% de dcto. adicional en VIK",
-   "descripcion": "Sobre tarifa preferencial de $885.000 por noche en Hotel VIK Chile para clientes con tus Tarjetas Debit y One. San Vicente de Tagua Tagua. Obtén un 15% de dcto. adicional sobre tarifa preferencial de $885.000 por noche en Hotel VIK Chile para clientes Banco Security con tus Tarjetas Debit y One. Reservas máximo hasta el 20 de diciembre de 2026. Precio de alojamiento por 1 noche, para 2 personas, en habitación Suite en modalidad “Full Experience” que incluye: Desayuno buffet en Restaurant Milla Milla, Almuerzo de tres tiempos + 2 copas de vino y soft drinks en Restaurant Milla Milla, Cena de cu",
-   "codigos": [],
-   "pct": 15,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Security Tarjeta de Crédito One",
-    "Security Tarjeta de Crédito Black One",
-    "Security Tarjeta de Débito Debit"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://personas.bancosecurity.cl/beneficios/viajes/vik",
-   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-10/Imagen%20-%202026-10-09T132151.820.png.webp?itok=rUqBQnKB",
-   "regiones": [
-    "LI"
-   ],
-   "comunas": [
-    "San Vicente"
    ]
   },
   {
@@ -97696,35 +97303,6 @@
    "manual": true
   },
   {
-   "id": "bice-03701c0a9774",
-   "banco": "bice",
-   "comercio": "Hotel VIK Chile",
-   "titulo": "Hotel VIK Chile",
-   "descripcion": "Personas Beneficios BICE Hotel VIK Chile Hotel VIK Chile Viajes y transporte Fecha límite: Hasta 20 de Diciembre de 2026 ¿Dónde?: Correo Visítanos en: Dirección San Vicente de Tagua Tagua Email reservas@vikchile.com Ciudades San Vicente de Tagua Tagua Ir a sitio web Descripción del beneficio: Obtén un 15% de dcto. al preferencial de $$885.000 por noche en Hotel VIK Chile para clientes con Tarjeta de crédito o débito de Banco BICE. Reservas máximo hasta el 20 de diciembre de 2026. Precio de alojamiento por 1 noche, para 2 personas, en habitación Suite en modalidad “Full Experience” que incluye:",
-   "codigos": [],
-   "pct": 15,
-   "rubro": "viajes",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta de crédito BICE",
-    "Tarjeta de débito BICE"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://banco.bice.cl/personas/beneficios/hotel-vik-chile-1",
-   "imagen": null,
-   "regiones": [],
-   "comunas": [],
-   "fuente": "https://banco.bice.cl/personas/beneficios/hotel-vik-chile-1",
-   "manual": true
-  },
-  {
    "id": "bice-8bfff397173f",
    "banco": "bice",
    "comercio": "Huilo Huilo",
@@ -99149,33 +98727,6 @@
    "regiones": [],
    "comunas": [],
    "fuente": "https://banco.bice.cl/personas/beneficios/ventisquero-experiencia",
-   "manual": true
-  },
-  {
-   "id": "bice-3132704e6a95",
-   "banco": "bice",
-   "comercio": "Hotel VIK Chile",
-   "titulo": "Hotel VIK Chile",
-   "descripcion": "Personas Beneficios BICE Hotel VIK Chile Hotel VIK Chile Viajes y transporte Fecha límite: Hasta 20 de Diciembre de 2026 ¿Dónde?: Correo Visítanos en: Dirección San Vicente de Tagua Tagua Email reservas@vikchile.com Ciudades San Vicente de Tagua Tagua Ir a sitio web Descripción del beneficio: Obtén un 20% de dcto. adicional al preferencial de $$885.000 por noche en Hotel VIK Chile para clientes con Tarjeta Limitless Banco BICE. Vik Chile ha cosechado la admiración internacional desde su inauguración, atrayendo viajeros de todo el mundo para disfrutar de esta innovadora experiencia de viaje, qu",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "viajes",
-   "dias": [],
-   "tarjetas": [
-    "Visa Limitless crédito BICE"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-20",
-   "url": "https://banco.bice.cl/personas/beneficios/vik-hotel",
-   "imagen": null,
-   "regiones": [],
-   "comunas": [],
-   "fuente": "https://banco.bice.cl/personas/beneficios/vik-hotel",
    "manual": true
   },
   {
