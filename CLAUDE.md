@@ -118,7 +118,7 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   Color propio: degradado con los colores de las 4 cajas (azul, azul marino, verde azulado, naranjo), con los dibujos
   del mes encima; portada con los logos oficiales (`instagram/logos/`). Publicar con rubro `Cajas`.
 
-## Mapa por comuna (`web/mapa.html`, muestra: sin publicar hasta que el dueño lo apruebe)
+## Mapa por comuna (`web/mapa.html`, publicado el 29-dic-2026 en /mapa.html)
 
 - Mapa de la región con el número de descuentos por comuna; al tocar una comuna se abre el mapa de calles con un pin
   por local (pedido del dueño) y la lista abajo. Los pines que se tapan se juntan en un círculo con la cantidad. Filtros: día
