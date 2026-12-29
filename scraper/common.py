@@ -284,10 +284,13 @@ def nuevo_descuento(
     imagen: str | None = None,
     ubicaciones: list[str] | None = None,
     regiones: list[str] | None = None,
+    locales: list[dict] | None = None,
 ) -> dict:
     """ubicaciones: textos que son direcciones o lugares ("Av. X 123, Las Condes",
     "Región de Valparaíso"); de ahí se deducen región y comuna.
     regiones: ids de región ya conocidos (ver scraper/regiones.json, ej. "RM", "VS").
+    locales: direcciones de cada local para los pines del mapa (scraper/locales.py):
+    {"d": dirección, "c": comuna o None, "lat"/"lng" si el banco las da}.
     Sin ubicación = descuento válido en todo Chile u online."""
     from scraper import geo
 
@@ -330,6 +333,7 @@ def nuevo_descuento(
         "imagen": imagen,
         "regiones": regs,
         "comunas": coms,
+        "locales": [{**l, "d": limpiar(l["d"])[:140]} for l in locales or [] if limpiar(l["d"])][:80],
     }
 
 

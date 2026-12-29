@@ -1,6 +1,7 @@
 "use strict";
 // Mapa por comuna. Lee los mismos datos que la web principal (data/descuentos.json) y los
-// límites de data/comunas.json (ver scripts/generar-comunas.py). Rubros y bancos: mismo orden que app.js.
+// límites de data/comunas.json (ver scripts/generar-comunas.py). Al elegir una comuna se abre el mapa de calles
+// (MapLibre + OpenFreeMap) con un pin por local, de data/locales.json (ver scraper/locales.py). Rubros y bancos: mismo orden que app.js.
 const DIAS = ["Lun", "Mar", "Mié", "Jue", "Vie", "Sáb", "Dom"];
 const DIAS_L = ["los lunes", "los martes", "los miércoles", "los jueves", "los viernes", "los sábados", "los domingos"];
 const MESES = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"];
@@ -29,7 +30,7 @@ const HOY = (ahora.getDay() + 6) % 7;
 const FECHA = `${ahora.getFullYear()}-${String(ahora.getMonth() + 1).padStart(2, "0")}-${String(ahora.getDate()).padStart(2, "0")}`;
 const plural = (n) => `${n} ${n === 1 ? "descuento" : "descuentos"}`;
 
-let DATOS = [], REGIONES = [], GEO = {}, LOGOS = {}, BINFO = {};
+let DATOS = [], REGIONES = [], GEO = {}, PINES = {}, LOGOS = {}, BINFO = {};
 let formas = []; // comunas de la región dibujada: {n, anillos (lon/lat), el, cx, cy, caja}
 let ver = { x: 0, y: 0, w: 1 }, base = null, kx = 1;
 const st = { reg: ls.get("mapaReg", "RM"), com: "", rubro: "restaurantes", dia: HOY, bancos: new Set(), n: POR_PAGINA };
@@ -185,10 +186,139 @@ svg.addEventListener("wheel", (e) => {
   e.preventDefault(); const r = $("#lienzo").getBoundingClientRect();
   zoom(Math.exp(-e.deltaY * .002), e.clientX - r.left, e.clientY - r.top);
 }, { passive: false });
-$("#mas").onclick = () => base && zoom(1.6);
-$("#menos").onclick = () => base && zoom(1 / 1.6);
+$("#mas").onclick = () => (st.com && calles ? calles.zoomIn() : base && zoom(1.6));
+$("#menos").onclick = () => (st.com && calles ? calles.zoomOut() : base && zoom(1 / 1.6));
 let anchoPrevio = 0;
 new ResizeObserver(() => { const w = tam()[0]; if (base && w !== anchoPrevio) encuadrar(base); else if (base) aplicarVista(); anchoPrevio = w; }).observe($("#lienzo"));
+
+// ---------- Mapa de calles con pines ----------
+let calles = null, cargando = null, marcas = [], puntos = [], abierto = null, yo = null, marcaYo = null, comDibujada = "";
+const cajaCom = (n) => {
+  let c = [1 / 0, 1 / 0, -1 / 0, -1 / 0]; const f = formas.find((o) => o.n === n);
+  if (!f) return null;
+  c = f.caja; return [[c[0] / kx / 1e4, -c[3] / 1e4], [c[2] / kx / 1e4, -c[1] / 1e4]];
+};
+const bordeCom = (n) => ({ type: "Feature", properties: {}, geometry: { type: "MultiLineString", coordinates: (formas.find((o) => o.n === n)?.anillos || []).map((a) => [...a, a[0]].map(([x, y]) => [x / kx / 1e4, -y / 1e4])) } });
+function cargarCalles() {
+  return cargando ||= (async () => {
+    await Promise.all([
+      new Promise((ok) => { const l = Object.assign(document.createElement("link"), { rel: "stylesheet", href: "vendor/maplibre-gl.css", onload: ok, onerror: ok }); document.head.prepend(l); }),
+      new Promise((ok, mal) => document.head.append(Object.assign(document.createElement("script"), { src: "vendor/maplibre-gl.js", onload: ok, onerror: () => mal(new Error("no cargó el mapa")) }))),
+    ]);
+    const oscuro = matchMedia("(prefers-color-scheme:dark)").matches;
+    // Sin el fondo de calles (sin conexión o bloqueado) los pines se ven igual sobre el borde de la comuna
+    let estilo = { version: 8, sources: {}, layers: [{ id: "fondo", type: "background", paint: { "background-color": oscuro ? "#18201d" : "#eef1f0" } }] };
+    try {
+      const r = await fetch(`https://tiles.openfreemap.org/styles/${oscuro ? "dark" : "positron"}`, { signal: AbortSignal.timeout(8000) });
+      if (r.ok) estilo = await r.json();
+    } catch (e) { /* queda el fondo liso */ }
+    const m = new maplibregl.Map({ container: "calles", style: estilo, bounds: cajaCom(st.com) || undefined, maxZoom: 18.5, attributionControl: { compact: true }, dragRotate: false, pitchWithRotate: false,
+      locale: { "AttributionControl.ToggleAttribution": "Ver créditos del mapa" } });
+    m.touchZoomRotate.disableRotation();
+    m.on("load", () => {
+      m.addSource("comuna", { type: "geojson", data: bordeCom(st.com || comDibujada) });
+      m.addLayer({ id: "comuna", type: "line", source: "comuna", paint: { "line-color": getComputedStyle(document.documentElement).getPropertyValue("--accent").trim(), "line-width": 2.5, "line-opacity": .75 } });
+    });
+    m.on("move", agendar);
+    m.on("click", (e) => { if (!e.originalEvent.target.closest?.(".pin,.racimo")) cerrarFicha(); });
+    return calles = m;
+  })();
+}
+let cuadro = 0;
+const agendar = () => { cuadro ||= requestAnimationFrame(() => { cuadro = 0; ponerMarcas(); }); };
+// Un punto por lugar, con todos sus descuentos
+function armarPuntos(lista) {
+  const m = new Map();
+  for (const d of lista) for (const [lat, lng, tipo, com, dir] of PINES[d.id] || []) {
+    if (com !== st.com) continue;
+    const k = lat + "," + lng;
+    if (!m.has(k)) m.set(k, { k, lat, lng, tipo, dir, ds: [] });
+    const p = m.get(k); p.ds.push(d);
+    if (tipo === "e" && p.tipo !== "e") { p.tipo = tipo; p.dir = dir; }
+  }
+  puntos = [...m.values()];
+  puntos.forEach((p) => { p.ds.sort(porPct); p.pct = p.ds[0].pct; });
+  puntos.sort((a, b) => (b.pct ?? 0) - (a.pct ?? 0));
+}
+async function abrirCalles() {
+  const c = st.com;
+  $("#calles").hidden = false; $("#volver").hidden = false; $("#lienzo").classList.add("calles");
+  let m;
+  try { m = await cargarCalles(); } catch (e) { cargando = null; mensaje("No se pudo abrir el mapa de calles. La lista de abajo sigue disponible."); cerrarCalles(); return; }
+  if (st.com !== c || comDibujada === c) return ponerMarcas();
+  comDibujada = c; m.resize();
+  m.getSource("comuna")?.setData(bordeCom(c));
+  encuadrarPines(false);
+}
+// Encuadra los pines; las comunas grandes (Las Condes llega a la cordillera) quedarían lejísimos si se usara su borde
+function encuadrarPines(animar) {
+  if (!calles || !st.com) return;
+  let b = cajaCom(st.com);
+  if (puntos.length) {
+    const la = puntos.map((p) => p.lat).sort((x, y) => x - y), lo = puntos.map((p) => p.lng).sort((x, y) => x - y);
+    b = [[lo[0], la[0]], [lo.at(-1), la.at(-1)]];
+  }
+  if (b) calles.fitBounds(b, { padding: { top: 76, bottom: 40, left: 40, right: 66 }, maxZoom: 15.5, animate: animar });
+  ponerMarcas();
+}
+function cerrarCalles() {
+  $("#calles").hidden = true; $("#volver").hidden = true; $("#lienzo").classList.remove("calles");
+  cerrarFicha(); comDibujada = ""; if (base) encuadrar(base);
+}
+const PIN = (t) => `<svg viewBox="0 0 46 54" aria-hidden="true"><path d="M23 52C17 43 3 36 3 21a20 19 0 0 1 40 0C43 36 29 43 23 52Z"/><text x="23" y="26">${t}</text></svg>`;
+// Los pines que se tapan se juntan en un círculo con la cantidad; al tocarlo, el mapa se acerca
+function ponerMarcas() {
+  marcas.forEach((m) => m.remove()); marcas = [];
+  if (!calles || !st.com) return;
+  const grupos = [];
+  const fin = calles.getZoom() >= 18;
+  for (const p of puntos) {
+    const q = calles.project([p.lng, p.lat]);
+    const g = !fin && grupos.find((o) => Math.hypot(o.q.x - q.x, o.q.y - q.y) < 30);
+    if (g) { g.ps.push(p); } else grupos.push({ q, ps: [p] });
+  }
+  for (const { ps } of grupos) {
+    const b = document.createElement("button"), p = ps[0]; b.type = "button";
+    let en = [p.lng, p.lat];
+    if (ps.length === 1) {
+      const n = p.ds.length;
+      b.className = `pin${p.tipo === "e" ? "" : " aprox"}${p.k === abierto ? " sel" : ""}`;
+      b.innerHTML = PIN(p.pct != null ? +p.pct + "%" : "★");
+      b.setAttribute("aria-label", `${p.ds[0].comercio}, ${p.pct != null ? p.pct + "%" : "beneficio"}${n > 1 ? ` y ${n - 1} más` : ""}`);
+      if (n > 1) b.insertAdjacentHTML("beforeend", `<span class="cuantos">${n}</span>`);
+      b.onclick = (e) => { e.stopPropagation(); abrirFicha(p); };
+    } else {
+      const n = new Set(ps.flatMap((x) => x.ds.map((d) => d.id))).size, t = n > 30 ? 52 : n > 9 ? 46 : 40;
+      en = [ps.reduce((a, x) => a + x.lng, 0) / ps.length, ps.reduce((a, x) => a + x.lat, 0) / ps.length];
+      b.className = "racimo"; b.style.width = b.style.height = t + "px"; b.textContent = n;
+      b.setAttribute("aria-label", `${plural(n)} juntos: acercar`);
+      b.onclick = (e) => {
+        e.stopPropagation(); cerrarFicha();
+        const z = calles.getZoom(), cam = calles.cameraForBounds([[Math.min(...ps.map((x) => x.lng)), Math.min(...ps.map((x) => x.lat))], [Math.max(...ps.map((x) => x.lng)), Math.max(...ps.map((x) => x.lat))]], { padding: 70 });
+        calles.easeTo({ center: cam?.center || en, zoom: Math.min(18.5, Math.max(z + 1.2, cam?.zoom || 0)) });
+      };
+    }
+    marcas.push(new maplibregl.Marker({ element: b, anchor: ps.length === 1 ? "bottom" : "center" }).setLngLat(en).addTo(calles));
+  }
+  marcaYo?.remove();
+  if (yo) marcaYo = new maplibregl.Marker({ element: Object.assign(document.createElement("div"), { className: "yo" }) }).setLngLat(yo).addTo(calles);
+}
+const TIPO = { e: "", a: "Ubicación aproximada según la numeración de la calle.", n: "Ubicado por el nombre del local: confirma la dirección." };
+function abrirFicha(p) {
+  abierto = p.k; ponerMarcas();
+  const uno = p.ds.length === 1 || p.ds.every((d) => norm(d.comercio) === norm(p.ds[0].comercio)), dir = p.dir ? `${p.dir}${norm(p.dir).includes(norm(st.com)) ? "" : ", " + st.com}` : st.com;
+  const q = p.tipo === "e" ? `${p.lat},${p.lng}` : `${uno ? p.ds[0].comercio + ", " : ""}${dir}, Chile`;
+  $("#ficha").innerHTML = `<div class="fcab"><p><b>${uno ? esc(p.ds[0].comercio) : plural(p.ds.length) + " en este lugar"}</b>${uno || p.tipo === "e" ? esc(dir) : ""}${TIPO[p.tipo] ? `<br>${TIPO[p.tipo]}` : ""}<br>
+    <a href="https://www.google.com/maps/dir/?api=1&destination=${encodeURIComponent(q)}" target="_blank" rel="noopener">Cómo llegar</a></p><button id="cerrarFicha" aria-label="Cerrar">✕</button></div><ul class="filas">${p.ds.map(fila).join("")}</ul>`;
+  $("#ficha").hidden = false; $("#ficha").scrollTop = 0;
+}
+function cerrarFicha() { if ($("#ficha").hidden) return; $("#ficha").hidden = true; abierto = null; ponerMarcas(); }
+function verEnMapa(id) {
+  const p = puntos.find((x) => x.ds.some((d) => d.id === id)); if (!p || !calles) return;
+  cerrar(); $("#lienzo").scrollIntoView({ block: "center" });
+  calles.jumpTo({ center: [p.lng, p.lat], zoom: Math.max(16, calles.getZoom()) }); abrirFicha(p);
+}
+const norm = (t) => t.normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
 
 // ---------- Lista ----------
 const fmtDias = (ds) => {
@@ -225,9 +355,15 @@ function render() {
   }
   const otros = [["En toda la región", enReg], ["En todo Chile u online", enChile]];
   enCom.sort(porPct);
-  lista.innerHTML = `<div class="lcab"><div><h2>${esc(st.com)}</h2><p>${plural(enCom.length)} ${cuando()}${st.rubro ? " en " + RUBROS[st.rubro].toLowerCase() : ""}</p></div><button class="clear" data-ir="">Ver región</button></div>` +
-    (enCom.length ? `<ul class="filas">${enCom.slice(0, st.n).map(fila).join("")}</ul>` : `<div class="empty">No hay descuentos propios de ${esc(st.com)} con estos filtros. Mira más abajo los que valen en todo Chile.</div>`) +
-    (enCom.length > st.n ? `<button class="vermas" id="vermas">Ver ${Math.min(POR_PAGINA, enCom.length - st.n)} más</button>` : "") + nota +
+  const previos = puntos.map((p) => p.k).join();
+  armarPuntos(enCom); abierto = null; $("#ficha").hidden = true;
+  if (calles && comDibujada === st.com && puntos.map((p) => p.k).join() !== previos) encuadrarPines(true);
+  const conPin = enCom.filter((d) => puntos.some((p) => p.ds.includes(d))), sinPin = enCom.filter((d) => !conPin.includes(d));
+  $("#leyenda").innerHTML = conPin.length ? `<span class="marca">${conPin.length} de ${plural(enCom.length)} con ubicación.</span>${puntos.some((p) => p.tipo !== "e") ? " Borde punteado: ubicación aproximada." : ""}` : enCom.length ? "Los bancos no informan la dirección de estos locales." : "";
+  lista.innerHTML = `<div class="lcab"><div><h2>${esc(st.com)}</h2><p>${plural(enCom.length)} ${cuando()}${st.rubro ? " en " + RUBROS[st.rubro].toLowerCase() : ""}</p></div></div>` +
+    (enCom.length ? (conPin.length ? `<ul class="filas">${conPin.slice(0, st.n).map(fila).join("")}</ul>` : "") : `<div class="empty">No hay descuentos propios de ${esc(st.com)} con estos filtros. Mira más abajo los que valen en todo Chile.</div>`) +
+    (conPin.length > st.n ? `<button class="vermas" id="vermas">Ver ${Math.min(POR_PAGINA, conPin.length - st.n)} más</button>` : "") +
+    (sinPin.length ? `<details${conPin.length ? "" : " open"}><summary class="grupo">Sin ubicación exacta (${sinPin.length})</summary><p class="lnota" style="margin:0 0 8px">Valen en ${esc(st.com)}, pero no encontramos la dirección del local.</p><ul class="filas">${sinPin.map(fila).join("")}</ul></details>` : "") + nota +
     otros.map(([t, l]) => l.length ? `<details><summary class="grupo">${t} (${l.length})</summary><ul class="filas">${l.sort(porPct).slice(0, 60).map(fila).join("")}</ul>${l.length > 60 ? `<p class="lnota">Se muestran los 60 mayores. Filtra por rubro para ver el resto.</p>` : ""}</details>` : "").join("");
 }
 function selectores() {
@@ -242,19 +378,17 @@ function chips() {
   box.scrollLeft = x;
 }
 function elegir(c, mover = true) {
-  st.com = c; st.n = POR_PAGINA; render();
-  const f = formas.find((o) => o.n === c);
-  if (f) {
-    const [w, h] = tam(), x = (f.cx - ver.x) / ver.w, y = (f.cy - ver.y) / (ver.w * h / w);
-    // Solo se mueve el mapa si la comuna no está a la vista
-    if (x < .05 || x > .95 || y < .05 || y > .95) { if (!$("#globos").textContent.includes(c)) encuadrar(f.caja, 2.2); }
-  }
+  const otra = c !== st.com;
+  st.com = c; st.n = POR_PAGINA; mensaje("");
+  if (otra) { puntos = []; comDibujada = ""; }
+  render();
+  if (c) abrirCalles(); else cerrarCalles();
   if (c && mover && matchMedia("(max-width:899px)").matches) {
-    const r = $("#lista").getBoundingClientRect();
-    if (r.top > innerHeight * .6) scrollBy({ top: r.top - innerHeight * .6, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
+    const r = $("#lienzo").getBoundingClientRect();
+    if (r.bottom > innerHeight - 60 || r.top < 0) scrollBy({ top: r.top - 12, behavior: matchMedia("(prefers-reduced-motion:reduce)").matches ? "auto" : "smooth" });
   }
 }
-function cambiarRegion(r) { st.reg = r; st.com = ""; ls.set("mapaReg", r); $("#region").value = r; dibujar(); render(); }
+function cambiarRegion(r) { st.reg = r; st.com = ""; ls.set("mapaReg", r); $("#region").value = r; dibujar(); render(); cerrarCalles(); }
 
 // ---------- Detalle ----------
 const fecha = (s) => { if (!s) return "…"; const [y, m, d] = s.split("-"); return `${+d} de ${MESES[+m - 1]} ${y}`; };
@@ -268,6 +402,7 @@ function detalle(id) {
   dr.innerHTML = `<button class="close" id="cerrar">Cerrar</button><div style="display:flex;gap:10px;align-items:center">${logo(d.banco)}<strong>${esc(nom)}</strong></div>
   <div class="big">${d.pct != null ? +d.pct + "%" : "Beneficio"}</div><h2>${esc(d.comercio)}</h2>${d.titulo && d.titulo !== d.comercio ? `<strong>${esc(d.titulo)}</strong>` : ""}
   ${d.descripcion ? `<p class="desc">${esc(d.descripcion)}</p>` : ""}<dl>${f.map(([a, b]) => `<dt>${a}</dt><dd>${esc(b)}</dd>`).join("")}</dl>
+  ${puntos.some((p) => p.ds.includes(d)) ? `<button class="vermas" data-vermapa="${esc(d.id)}">Ver en el mapa</button>` : ""}
   ${local ? `<a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${d.comercio}, ${st.com}, Chile`)}" target="_blank" rel="noopener">Buscar el local en Google Maps</a>` : ""}
   ${/^https?:/.test(d.url || "") ? `<a href="${esc(d.url)}" target="_blank" rel="noopener">Ver condiciones en el sitio de ${esc(nom)}</a>` : ""}`;
   dr.style.setProperty("--rc", "var(--accent)");
@@ -286,7 +421,7 @@ $("#ubicar").onclick = () => {
     const x = coords.longitude * 1e4, y = coords.latitude * 1e4;
     for (const [rid, comunas] of Object.entries(GEO)) for (const [n, anillos] of Object.entries(comunas)) {
       const abs = anillos.map((a) => { let u = 0, v = 0; const p = []; for (let i = 0; i < a.length; i += 2) p.push([u += a[i], v += a[i + 1]]); return p; });
-      if (dentro(abs, x, y)) { mensaje(""); if (rid !== st.reg) cambiarRegion(rid); elegir(n); return; }
+      if (dentro(abs, x, y)) { yo = [coords.longitude, coords.latitude]; if (rid !== st.reg) cambiarRegion(rid); elegir(n); return; }
     }
     mensaje("Tu ubicación parece estar fuera de Chile. Elige una comuna en la lista.");
   }, falla, { timeout: 10000, maximumAge: 300000 });
@@ -297,6 +432,9 @@ document.addEventListener("click", (e) => {
   const b = e.target.closest("button"); if (!b) return;
   const ds = b.dataset;
   if (ds.id) detalle(ds.id);
+  else if (ds.vermapa) verEnMapa(ds.vermapa);
+  else if (b.id === "volver") elegir("");
+  else if (b.id === "cerrarFicha") cerrarFicha();
   else if (ds.ir !== undefined) elegir(ds.ir);
   else if (ds.dia !== undefined) { st.dia = ds.dia === "" ? null : +ds.dia; st.n = POR_PAGINA; render(); $(`[data-dia="${ds.dia}"]`).focus({ preventScroll: true }); }
   else if (ds.banco) { st.bancos.has(ds.banco) ? st.bancos.delete(ds.banco) : st.bancos.add(ds.banco); st.n = POR_PAGINA; render(); $(`[data-banco="${ds.banco}"]`).focus({ preventScroll: true }); }
@@ -304,7 +442,7 @@ document.addEventListener("click", (e) => {
   else if (b.id === "cerrar") cerrar();
 });
 $("#scrim").onclick = cerrar;
-document.addEventListener("keydown", (e) => { if (e.key === "Escape") cerrar(); });
+document.addEventListener("keydown", (e) => { if (e.key === "Escape") { $("#drawer").hidden ? cerrarFicha() : cerrar(); } });
 $("#region").onchange = (e) => cambiarRegion(e.target.value);
 $("#comuna").onchange = (e) => elegir(e.target.value, false);
 $("#rubro").onchange = (e) => { st.rubro = e.target.value; st.n = POR_PAGINA; render(); };
@@ -312,8 +450,8 @@ $("#rubro").onchange = (e) => { st.rubro = e.target.value; st.n = POR_PAGINA; re
 (async () => {
   try {
     const pedir = (u) => fetch(u).then((r) => { if (!r.ok) throw new Error(`${u}: ${r.status}`); return r.json(); });
-    const [d, r, g, l] = await Promise.all([pedir("data/descuentos.json"), pedir("data/regiones.json"), pedir("data/comunas.json"), pedir("logos/index.json").catch(() => ({}))]);
-    REGIONES = r.regiones; GEO = g; LOGOS = l; BINFO = d.bancos || {};
+    const [d, r, g, l, p] = await Promise.all([pedir("data/descuentos.json"), pedir("data/regiones.json"), pedir("data/comunas.json"), pedir("logos/index.json").catch(() => ({})), pedir("data/locales.json").catch(() => ({}))]);
+    REGIONES = r.regiones; GEO = g; LOGOS = l; PINES = p; BINFO = d.bancos || {};
     DATOS = d.descuentos.filter((x) => !x.vigencia_hasta || x.vigencia_hasta >= FECHA);
     if (!region()) st.reg = "RM";
     const gen = new Date(d.generado);
@@ -324,7 +462,7 @@ $("#rubro").onchange = (e) => { st.rubro = e.target.value; st.n = POR_PAGINA; re
     const usados = new Set(DATOS.map((x) => x.rubro));
     $("#rubro").innerHTML = `<option value="">Todos</option>` + Object.entries(RUBROS).filter(([k]) => usados.has(k)).map(([k, n]) => `<option value="${k}"${k === st.rubro ? " selected" : ""}>${n}</option>`).join("");
     if (!usados.has(st.rubro)) st.rubro = "";
-    $("#pie").innerHTML = `<span>Actualizado el ${esc(gen.toLocaleDateString("es-CL", { dateStyle: "long" }))}, con datos de los sitios públicos de cada institución. No estamos afiliados a ningún banco: revisa siempre las condiciones oficiales.</span><span>Límites comunales: BCN y OCHA vía geoBoundaries (CC BY 3.0 IGO), simplificados.</span>`;
+    $("#pie").innerHTML = `<span>Actualizado el ${esc(gen.toLocaleDateString("es-CL", { dateStyle: "long" }))}, con datos de los sitios públicos de cada institución. No estamos afiliados a ningún banco: revisa siempre las condiciones oficiales.</span><span>Límites comunales: BCN y OCHA vía geoBoundaries (CC BY 3.0 IGO), simplificados. Direcciones de los locales: © colaboradores de OpenStreetMap (ODbL).</span>`;
     dibujar(); render();
   } catch (e) {
     $("#lista").innerHTML = `<div class="empty">No se pudieron cargar los descuentos (${esc(e.message)}). Recarga la página en unos minutos.</div>`;

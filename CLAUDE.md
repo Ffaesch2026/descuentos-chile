@@ -120,14 +120,20 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 
 ## Mapa por comuna (`web/mapa.html`, muestra: sin publicar hasta que el dueño lo apruebe)
 
-- Mapa de la región con el número de descuentos por comuna; al tocar una comuna se listan los suyos. Filtros: día
+- Mapa de la región con el número de descuentos por comuna; al tocar una comuna se abre el mapa de calles con un pin
+  por local (pedido del dueño) y la lista abajo. Los pines que se tapan se juntan en un círculo con la cantidad. Filtros: día
   (parte en hoy), rubro (parte en Restaurantes) e institución. Usa los mismos datos de la web.
 - Solo cuenta en cada comuna los descuentos que el banco ubica ahí; los de toda la región o todo Chile/online van
   aparte, bajo la lista. No se inventan ubicaciones. "Mi ubicación" se calcula en el celular y no se envía a ningún lado.
 - Fuera de Google (`noindex`) y sin link desde la web. No se bloquea a quien no viene de Instagram: se puede saltar y
   deja fuera a seguidores. El link iría solo en la biografía o por mensaje, nunca en las descripciones.
 - Límites comunales: `web/data/comunas.json`, generado una vez con `scripts/generar-comunas.py`.
-- Segunda etapa, si interesa: puntos exactos con las direcciones que publican los bancos.
+- Calles: MapLibre (`web/vendor/`) + OpenFreeMap (gratis, sin clave). Si no carga, los pines se ven sobre el borde.
+- **Pines** (`scraper/locales.py` → `web/data/locales.json`): cada banco guarda las direcciones en `locales`; se buscan en
+  el extracto de Chile de OpenStreetMap, no en Nominatim (corta las búsquedas masivas). El pin debe caer en la comuna
+  informada. La dirección manda sobre las coordenadas del Banco de Chile (más de la mitad caen en otra comuna). Lo
+  aproximado lleva borde punteado; lo que no se encuentra va en "Sin ubicación exacta". Dic-2026: 64% con pin; BCI e
+  Itaú son los más bajos porque solo informan la comuna. `data/ubicaciones.json` recuerda lo ya buscado.
 
 ## Forma de trabajar
 

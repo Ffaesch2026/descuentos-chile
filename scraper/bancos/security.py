@@ -216,5 +216,6 @@ def scrape() -> list[dict]:
             url=c["url"],
             imagen=c["imagen"],
             ubicaciones=_ubicaciones(c["lugar"]),
+            locales=[{"d": x, "c": None} for x in c["lugar"].split("|") if re.search(r"\d", x)] if _ubicaciones(c["lugar"]) else None,
         ))
     return out

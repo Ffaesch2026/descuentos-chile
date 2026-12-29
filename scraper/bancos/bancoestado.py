@@ -297,6 +297,7 @@ def scrape() -> list[dict]:
                 url=SABORES + "#" + (card.get("data-card-id") or ""),
                 imagen=_abs((card.select_one("img") or {}).get("src")),
                 ubicaciones=_ubic_locales(locales),
+                locales=[{"d": x, "c": None} for x in locales if re.search(r"\d|mall|parque|plaza", _norm(x))],
                 regiones=_regiones_zona(sub),
             ))
 

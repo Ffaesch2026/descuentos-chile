@@ -3,3 +3,4 @@ beautifulsoup4>=4.12
 playwright>=1.48
 lxml>=5.0
 pillow>=10.0
+osmium>=4.0

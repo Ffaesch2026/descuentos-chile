@@ -12,6 +12,7 @@ import re
 from datetime import datetime
 
 from scraper import common, geo
+from scraper.locales import direcciones_en_texto
 
 BANCO = {
     "id": "santander",
@@ -192,5 +193,6 @@ def scrape() -> list[dict]:
             imagen=(p.get("covers") or [None])[0],
             ubicaciones=ubic,
             regiones=regs,
+            locales=direcciones_en_texto(desc, geo.ubicar(ubic)[1]),
         ))
     return out

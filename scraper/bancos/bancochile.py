@@ -150,6 +150,23 @@ def _ubicacion(sucursales: str | None, tags: list[str], modalidad: str | None) -
     return ubic, regs
 
 
+def _locales(sucursales: str | None) -> list[dict]:
+    """Dirección de cada local (mismo formato que en _ubicacion) para los pines del mapa."""
+    comunas, out = _comunas_exactas(), []
+    for li in re.findall(r"<li[^>]*>(.*?)</li>", sucursales or "", re.S):
+        p = [common.limpiar(html.unescape(re.sub(r"<[^>]+>", " ", x))) for x in li.split(";")]
+        if len(p) < 4:
+            continue
+        dire = ", ".join(x for x in (p[1], p[0]) if x and x.upper() not in ("VACIO", "#N/D"))
+        l = {"d": dire, "c": comunas.get(common.sin_tildes(p[3]).lower())}
+        try:
+            l.update(lat=float(p[5]), lng=float(p[6]))
+        except (IndexError, ValueError):
+            pass
+        out.append(l)
+    return out
+
+
 def scrape() -> list[dict]:
     s = common.sesion()
     entradas, page, total = [], 1, 1
@@ -200,5 +217,6 @@ def scrape() -> list[dict]:
             imagen=(f.get("Logo") or {}).get("url"),
             ubicaciones=ubic,
             regiones=regs,
+            locales=_locales(f.get("Sucursales")) if modalidad != "Online" else None,
         ))
     return out

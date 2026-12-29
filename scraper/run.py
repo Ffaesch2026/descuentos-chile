@@ -125,8 +125,10 @@ def main(argv: list[str]) -> int:
 
     agregar_manuales(bancos, descuentos, ahora)
     out = {"generado": ahora, "bancos": bancos, "descuentos": descuentos}
-    txt = json.dumps(out, ensure_ascii=False, indent=1)
     for p in salidas:
+        # La web no necesita las direcciones: usa los pines ya ubicados (scraper/locales.py)
+        o = out if p != WEB_DATA else {**out, "descuentos": [{k: v for k, v in d.items() if k != "locales"} for d in descuentos]}
+        txt = json.dumps(o, ensure_ascii=False, indent=1)
         p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(txt, "utf-8")
     if salidas[0] == SALIDA:

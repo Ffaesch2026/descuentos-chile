@@ -39,6 +39,10 @@ jobs:
       - name: Actualizar logos
         run: python -m scraper.logos
         continue-on-error: true
+      - name: Ubicar los locales en el mapa
+        # Pines de web/mapa.html. Si falla, quedan los de la ejecución anterior
+        run: python -m scraper.locales
+        continue-on-error: true
       - name: Guardar datos en el repositorio
         run: |
           git config user.name "github-actions[bot]"

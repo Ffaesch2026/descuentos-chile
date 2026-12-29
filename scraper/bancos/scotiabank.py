@@ -293,6 +293,7 @@ def scrape() -> list[dict]:
                 url=url,
                 imagen=_imagen(d["imagen"]),
                 ubicaciones=_lineas_direccion(d["direcciones"]),
+                locales=[{"d": x, "c": None} for x in _lineas_direccion(d["direcciones"]) if re.search(r"\d", x)],
             ))
         for x in _sitios_js(h):
             key = ("sitio", x.get("id_sitio") or x.get("nombre"))
@@ -323,6 +324,7 @@ def scrape() -> list[dict]:
                 url=url,
                 imagen=_imagen(x.get("imagen")),
                 ubicaciones=_ubic_sitio(x.get("direccion")),
+                locales=[{"d": y, "c": None} for y in (x.get("direccion") or "").split("|")],
                 # id_region es el número de región chileno solo en la Ruta Gourmet
                 # (en la ruta internacional identifica otra cosa: Lima y Las Condes comparten 1).
                 regiones=[_REGION_NUM[x["id_region"]]] if pagina.endswith("rutagourmet")

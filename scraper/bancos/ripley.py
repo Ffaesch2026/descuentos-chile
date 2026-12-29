@@ -218,5 +218,6 @@ def scrape() -> list[dict]:
                 url=link if link.startswith("http") else f"{SITIO}#nav-{route}",
                 imagen=_v(p, "imgLogo") or _v(p, "imgBackground") or None,
                 ubicaciones=_ubicaciones(direcciones, _lista(det, "arrCobertura")),
+                locales=[{"d": x, "c": None} for x in direcciones],
             ))
     return items
