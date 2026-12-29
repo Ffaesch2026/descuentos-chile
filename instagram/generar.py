@@ -765,6 +765,8 @@ def html_cierre(mes_txt, fecha_txt):
 </div>""")
 
 
+# Meta Business Suite responde con el link del mapa a quien comente o escriba "mapa" (el link nunca va aquí)
+LLAMADO_MAPA = "📍 Comenta MAPA y te enviamos por mensaje el mapa con los descuentos de tu comuna."
 LIMITE_TEXTO = 2200   # máximo de caracteres de una descripción de Instagram
 DIAS_LARGOS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
@@ -861,6 +863,8 @@ def descripcion(sel, data, a, rubro_txt, region_txt, mes_txt, gen) -> str:
     cab = (f"{EMOJI[a.rubro]} {rubro_txt} {a.region_en} · {mes_txt}\n\n"
            f"{total} descuentos con tarjeta de {len(sel)} bancos y tarjetas{'' if seleccionar.recortado else ' (todos los del mes)'}, ordenados por día de la semana. "
            f"👉 Desliza para verlos todos y guarda el post para usarlo durante el mes.")
+    if a.rubro != "delivery":  # delivery no tiene locales en el mapa
+        cab += "\n\n" + LLAMADO_MAPA
     destacados = []
     for bid, filas in sel.items():
         d = max(filas, key=lambda x: (x["_orden"], -len(x["dias"])))
@@ -1180,7 +1184,7 @@ def armar_regiones(data, a, rubro_txt, mes_txt, gen):
              if data["bancos"].get(b, {}).get("sitio")]
     cab = (f"{EMOJI[a.rubro]} {rubro_txt} en regiones · {mes_txt}\n\n"
            f"{len(filas)} descuentos con tarjeta en {len({c for c, *_ in comunas})} comunas, de Arica a Punta Arenas, "
-           f"ordenados por comuna y día. 👉 Desliza, busca tu comuna y guarda el post.")
+           f"ordenados por comuna y día. 👉 Desliza, busca tu comuna y guarda el post.\n\n{LLAMADO_MAPA}")
     aviso = (f"⚠️ Información de los sitios oficiales de cada banco al {gen:%d-%m-%Y}. Revisa qué locales aplican, "
              f"topes y condiciones antes de ir. Cuenta no afiliada a ningún banco.")
     # Marca + rubro de todo Chile + #regiones; luego la cadena más repetida y los bancos con más descuentos
