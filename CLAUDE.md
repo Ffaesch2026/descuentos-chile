@@ -134,8 +134,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   Chromium `--blink-settings=forceDarkModeEnabled=true`.
 - **"Comenta MAPA"** (dic-2026): dos automatizaciones de Meta Business Suite (Mensajes → Automatizaciones; gratis), "Respuesta a
   comentario - mapa" y "Palabras clave personalizadas - Mapa", envían el link a quien comente o escriba "mapa". No comprueban
-  si sigue la cuenta, solo lo piden (ManyChat lo hace, pero de pago). Las descripciones de los carruseles invitan a
-  comentar MAPA (`LLAMADO_MAPA` en `instagram/generar.py`, menos Delivery), sin el link. Si se apagan, quitar esa frase.
+  si sigue la cuenta, solo lo piden (ManyChat lo hace, pero de pago). Las descripciones de los carruseles piden seguir la
+  cuenta y comentar MAPA (`LLAMADO_MAPA` en `instagram/generar.py`, menos Delivery), sin el link. Si se apagan, quitar esa frase.
 - Límites comunales: `web/data/comunas.json`, generado una vez con `scripts/generar-comunas.py`.
 - Calles: MapLibre (`web/vendor/`) + OpenFreeMap (gratis, sin clave). Si no carga, los pines se ven sobre el borde.
 - **Pines** (`scraper/locales.py` → `web/data/locales.json`): cada banco guarda las direcciones en `locales`; se buscan en

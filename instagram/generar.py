@@ -766,7 +766,7 @@ def html_cierre(mes_txt, fecha_txt):
 
 
 # Meta Business Suite responde con el link del mapa a quien comente o escriba "mapa" (el link nunca va aquí)
-LLAMADO_MAPA = "📍 Comenta MAPA y te enviamos por mensaje el mapa con los descuentos de tu comuna."
+LLAMADO_MAPA = "📍 Síguenos y comenta MAPA: te enviamos por mensaje el mapa con los descuentos de tu comuna."
 LIMITE_TEXTO = 2200   # máximo de caracteres de una descripción de Instagram
 DIAS_LARGOS = ["lunes", "martes", "miércoles", "jueves", "viernes", "sábado", "domingo"]
 
