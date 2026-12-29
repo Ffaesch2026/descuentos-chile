@@ -127,13 +127,41 @@ function pintar() {
   }).join("") : "Ninguna comuna de esta región tiene descuentos con estos filtros.";
   globos();
 }
-// Número (y nombre, si cabe) sobre cada comuna; si dos se tapan, queda la que tiene más descuentos
+// Ancho en pantalla de cada nombre; los largos van en dos líneas
+const medidor = document.createElement("canvas").getContext("2d");
+const nombres = new Map();
+const CORRER = [[0, 0], ...[8, 16, 24].flatMap((d) => [[0, d], [0, -d], [d, 0], [-d, 0], [d, d], [-d, d], [d, -d], [-d, -d]])];
+function nombre(n) {
+  if (nombres.has(n)) return nombres.get(n);
+  medidor.font = '600 13px "Instrument Sans", "Segoe UI", system-ui, sans-serif';
+  let ls = [n]; const p = n.split(" ");
+  if (n.length > 11 && p.length > 1) {
+    const cortes = p.slice(1).map((_, i) => [p.slice(0, i + 1).join(" "), p.slice(i + 1).join(" ")]);
+    ls = cortes.reduce((a, b) => Math.max(...b.map((x) => x.length)) < Math.max(...a.map((x) => x.length)) ? b : a);
+  }
+  const r = { html: ls.map(esc).join("<br>"), w: Math.max(...ls.map((l) => medidor.measureText(l).width)) + 12, h: ls.length * 15 + 2 };
+  nombres.set(n, r); return r;
+}
+document.fonts?.ready.then(() => { nombres.clear(); if (base) globos(); });
+// Las comunas con más descuentos van primero, con su nombre; luego los demás números (corridos dentro de su
+// comuna si hace falta) y al final los nombres que quepan sin tapar nada
 function globos() {
-  const [w, h] = tam(), k = ver.w / w, alto = k * h, puestos = [[w - 60, 0, w, 110]]; // los botones de zoom
+  const [w, h] = tam(), k = ver.w / w, alto = k * h, puestos = [[w - 60, 0, w, 110]], numeros = [], pendientes = []; // los botones de zoom
   const libre = (b) => !puestos.some((o) => b[0] < o[2] && b[2] > o[0] && b[1] < o[3] && b[3] > o[1]);
   const orden = formas.map((f) => ({ f, n: cuenta.get(f.n) || 0 })).filter((o) => o.n || o.f.n === st.com)
     .sort((a, b) => (b.f.n === st.com) - (a.f.n === st.com) || b.n - a.n);
   let out = "";
+  const rotular = ({ f, sx, sy }) => {
+    const t = nombre(f.n), x = Math.max(t.w / 2 + 3, Math.min(w - t.w / 2 - 3, sx)); // sin cortarse en el borde
+    if (Math.abs(x - sx) > 24) return;
+    for (const y of [sy + 13 + t.h / 2, sy - 13 - t.h / 2]) {
+      const caja = [x - t.w / 2, y - t.h / 2, x + t.w / 2, y + t.h / 2];
+      if (caja[1] < 2 || caja[3] > h - 2 || !libre(caja)) continue;
+      puestos.push(caja);
+      out += `<span${f.n === st.com ? ' class="sel"' : ""} style="left:${x.toFixed(1)}px;top:${y.toFixed(1)}px">${t.html}</span>`;
+      return;
+    }
+  };
   for (const { f, n } of orden) {
     const c = f.caja;
     if (c[2] < ver.x || c[0] > ver.x + ver.w || c[3] < ver.y || c[1] > ver.y + alto) continue;
@@ -149,14 +177,18 @@ function globos() {
       const mx = v.reduce((a, q) => a + q[0], 0) / v.length, my = v.reduce((a, q) => a + q[1], 0) / v.length;
       [x, y] = v.reduce((a, q) => Math.hypot(q[0] - mx, q[1] - my) < Math.hypot(a[0] - mx, a[1] - my) ? q : a);
     }
-    const sx = (x - ver.x) / k, sy = (y - ver.y) / k, r = n > 99 ? 15 : 12, an = f.n.length * 3.4 + 3;
-    const conNombre = [sx - Math.max(r, an), sy - r, sx + Math.max(r, an), sy + r + 16], solo = [sx - r, sy - r, sx + r, sy + r];
-    const cabe = conNombre[0] > 0 && conNombre[2] < w && ((f.caja[2] - f.caja[0]) / k > an * 1.5 || f.n === st.com);
-    const caja = cabe && libre(conNombre) ? conNombre : libre(solo) ? solo : null;
-    if (!caja) continue;
-    puestos.push(caja);
-    out += `<g transform="translate(${x} ${y}) scale(${k})"><circle r="${r}"/><text y="4">${n}</text>${caja === conNombre ? `<text class="nom" y="${r + 12}">${esc(f.n)}</text>` : ""}</g>`;
+    const ox = (x - ver.x) / k, oy = (y - ver.y) / k, r = n > 99 ? 17 : 12;
+    for (const [dx, dy] of CORRER) {
+      const sx = ox + dx, sy = oy + dy, caja = [sx - r, sy - 12, sx + r, sy + 12];
+      if (!libre(caja) || ((dx || dy) && !dentro(f.anillos, x + dx * k, y + dy * k))) continue;
+      puestos.push(caja);
+      out += `<b style="left:${sx.toFixed(1)}px;top:${sy.toFixed(1)}px;width:${r * 2}px">${n}</b>`;
+      numeros.length < 4 ? rotular({ f, sx, sy }) : pendientes.push({ f, sx, sy });
+      numeros.push(f.n);
+      break;
+    }
   }
+  pendientes.forEach(rotular);
   $("#globos").innerHTML = out;
 }
 

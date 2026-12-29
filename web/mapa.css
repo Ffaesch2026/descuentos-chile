@@ -24,10 +24,13 @@
 .com:not(.n0){fill:color-mix(in srgb,var(--accent) var(--t),var(--surface))}
 .com:hover{filter:brightness(.94)}
 .com.sel{stroke:var(--ink);stroke-width:3}
-#globos{pointer-events:none}
-#globos circle{fill:var(--ink)}
-#globos text{text-anchor:middle;font-family:var(--body);font-weight:600;font-size:12px;fill:var(--bg);font-variant-numeric:tabular-nums}
-#globos .nom{fill:var(--ink);font-size:12px;paint-order:stroke;stroke:var(--surface);stroke-width:3.5px;stroke-linejoin:round}
+/* Texto HTML y no SVG: en iPhone el texto SVG muy escalado se ve borroso o deformado */
+#globos{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.lienzo.calles #globos{display:none}
+#globos b,#globos span{position:absolute;transform:translate(-50%,-50%);white-space:nowrap}
+#globos b{display:grid;place-items:center;height:24px;border-radius:12px;background:var(--ink);color:var(--bg);font:700 13px/1 var(--body);font-variant-numeric:tabular-nums}
+#globos span{background:var(--surface);color:var(--ink);font:600 13px/15px var(--body);padding:1px 5px;border-radius:6px;text-align:center;box-shadow:0 1px 2px rgb(0 0 0 / .25)}
+#globos span.sel{background:var(--ink);color:var(--bg)}
 .mzoom{z-index:2;position:absolute;right:10px;top:10px;display:grid;gap:6px}
 .mzoom button,.ubicar{border:1px solid var(--line);background:var(--surface);border-radius:10px;min-height:44px;min-width:44px;font-size:1.3rem;line-height:1}
 .bajomapa{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:8px}
