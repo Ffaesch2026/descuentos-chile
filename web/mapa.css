@@ -78,6 +78,7 @@
 .fila small{display:block;color:var(--muted);font-size:.83rem}
 .grupo{margin:20px 0 8px;font-weight:600;font-size:1rem}
 .vermas{width:100%;min-height:48px;margin-top:8px;border:1px solid var(--line);background:var(--surface);border-radius:12px;font-weight:600}
+.descargo{margin:0 0 8px;padding:12px 14px;border:1px solid var(--line);border-radius:12px;background:var(--surface);color:var(--ink);font-size:.9rem;line-height:1.45}
 .lnota{color:var(--muted);font-size:.86rem;margin:10px 0 0}
 .mapa .drawer .close{min-height:44px;padding-inline:16px}
 @media (min-width:900px){

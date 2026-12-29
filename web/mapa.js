@@ -494,7 +494,7 @@ $("#rubro").onchange = (e) => { st.rubro = e.target.value; st.n = POR_PAGINA; re
     const usados = new Set(DATOS.map((x) => x.rubro));
     $("#rubro").innerHTML = `<option value="">Todos</option>` + Object.entries(RUBROS).filter(([k]) => usados.has(k)).map(([k, n]) => `<option value="${k}"${k === st.rubro ? " selected" : ""}>${n}</option>`).join("");
     if (!usados.has(st.rubro)) st.rubro = "";
-    $("#pie").innerHTML = `<span>Actualizado el ${esc(gen.toLocaleDateString("es-CL", { dateStyle: "long" }))}, con datos de los sitios públicos de cada institución. No estamos afiliados a ningún banco: revisa siempre las condiciones oficiales.</span><span>Límites comunales: BCN y OCHA vía geoBoundaries (CC BY 3.0 IGO), simplificados. Direcciones de los locales: © colaboradores de OpenStreetMap (ODbL).</span>`;
+    $("#pie").innerHTML = `<p class="descargo"><b>Importante:</b> en el mapa solo se muestran con un pin los descuentos publicados con una dirección exacta, con comuna y región, o cuyo local pudimos identificar (borde punteado: ubicación aproximada). Los demás aparecen en la lista de cada comuna, como “Sin ubicación exacta”, “En toda la región” o “En todo Chile u online”.</p><span>Actualizado el ${esc(gen.toLocaleDateString("es-CL", { dateStyle: "long" }))}, con datos de los sitios públicos de cada institución. No estamos afiliados a ningún banco: revisa siempre las condiciones oficiales.</span><span>Límites comunales: BCN y OCHA vía geoBoundaries (CC BY 3.0 IGO), simplificados. Direcciones de los locales: © colaboradores de OpenStreetMap (ODbL).</span>`;
     dibujar(); render();
   } catch (e) {
     $("#lista").innerHTML = `<div class="empty">No se pudieron cargar los descuentos (${esc(e.message)}). Recarga la página en unos minutos.</div>`;
