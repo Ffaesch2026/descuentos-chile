@@ -1,0 +1,63 @@
+/* Mapa por comuna (mapa.html). Usa las variables y componentes de styles.css */
+.mapa{font-size:15px}
+.mtop{background:var(--surface)}
+.mtop .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px 6px}
+.mtop h1{font-size:clamp(1.3rem,4.6vw,2rem)}
+.mtop h1 small{text-transform:none;letter-spacing:0;margin:4px 0 0;font-size:.85rem}
+.seguir{flex:none;background:var(--accent);color:var(--accent-ink);text-decoration:none;font-weight:600;border-radius:999px;padding:11px 16px;font-size:.88rem;line-height:1.2;text-align:center}
+.mfiltros{background:var(--surface);border-bottom:1px solid var(--line)}
+.mfiltros .wrap{display:grid;gap:8px;padding-block:8px 12px;grid-template-columns:minmax(0,1fr)}
+.msels{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mapa .msel{display:flex;flex-direction:column;gap:2px;font-size:.78rem;color:var(--muted);min-width:0}
+.mapa .msel select{width:100%;height:44px;font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:0 6px;text-overflow:ellipsis}
+.tira{display:flex;gap:6px;overflow-x:auto;scrollbar-width:none;margin-inline:-16px;padding:2px 16px}
+.tira::-webkit-scrollbar{display:none}
+.tira .chip{flex:none;min-height:40px;font-size:.88rem;white-space:nowrap}
+.tira .logo.sm{width:24px;height:24px}
+.mcuerpo{display:grid;grid-template-columns:minmax(0,1fr);gap:16px;padding-block:12px 32px}
+.lienzo{position:relative;height:min(50vh,460px);min-height:300px;border-radius:14px;overflow:hidden;background:color-mix(in srgb,var(--line) 45%,var(--bg));border:1px solid var(--line)}
+.lienzo svg{display:block;width:100%;height:100%;touch-action:pan-y;user-select:none;-webkit-user-select:none}
+.lienzo.cerca svg{touch-action:none}
+.com{stroke:var(--surface);stroke-width:1;vector-effect:non-scaling-stroke;cursor:pointer;fill:var(--surface)}
+.com.n0{stroke:var(--line)}
+.com.n1,.sw.n1{--t:18%}.com.n2,.sw.n2{--t:38%}.com.n3,.sw.n3{--t:62%}.com.n4,.sw.n4{--t:88%}
+.com:not(.n0){fill:color-mix(in srgb,var(--accent) var(--t),var(--surface))}
+.com:hover{filter:brightness(.94)}
+.com.sel{stroke:var(--ink);stroke-width:3}
+#globos{pointer-events:none}
+#globos circle{fill:var(--ink)}
+#globos text{text-anchor:middle;font-family:var(--body);font-weight:600;font-size:12px;fill:var(--bg);font-variant-numeric:tabular-nums}
+#globos .nom{fill:var(--ink);font-size:12px;paint-order:stroke;stroke:var(--surface);stroke-width:3.5px;stroke-linejoin:round}
+.mzoom{position:absolute;right:10px;top:10px;display:grid;gap:6px}
+.mzoom button,.ubicar{border:1px solid var(--line);background:var(--surface);border-radius:10px;min-height:44px;min-width:44px;font-size:1.3rem;line-height:1}
+.bajomapa{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-top:8px}
+.ubicar{flex:none;font-size:.88rem;font-weight:600;padding:0 14px}
+.leyenda{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;color:var(--muted)}
+.leyenda span{display:inline-flex;align-items:center;gap:5px;font-variant-numeric:tabular-nums}
+.sw{width:14px;height:14px;border-radius:4px;background:color-mix(in srgb,var(--accent) var(--t),var(--surface))}
+.maviso{margin:8px 0 0;font-size:.88rem;color:var(--warn)}
+.mlista{min-width:0;scroll-margin-top:12px}
+.lcab{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:10px}
+.lcab h2{font-family:var(--display);font-size:1.5rem;line-height:1.1;margin:0;letter-spacing:-.01em}
+.lcab p{margin:4px 0 0;color:var(--muted)}
+.lcab .clear{flex:none;min-height:40px}
+.filas{list-style:none;margin:0;padding:0;background:var(--surface);border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.filas li+li{border-top:1px solid var(--line)}
+.fila{display:grid;grid-template-columns:62px minmax(0,1fr) auto;align-items:center;gap:10px;width:100%;min-height:58px;border:0;background:none;text-align:left;padding:9px 14px}
+.fila:hover{background:var(--bg)}
+.fila .p{font-family:var(--display);font-weight:800;font-size:1.35rem;font-variant-numeric:tabular-nums;line-height:1}
+.fila .p.sin{font-size:.8rem;font-weight:700}
+.fila b{display:block;font-weight:600;line-height:1.25;overflow-wrap:anywhere}
+.fila small{display:block;color:var(--muted);font-size:.83rem}
+.grupo{margin:20px 0 8px;font-weight:600;font-size:1rem}
+.vermas{width:100%;min-height:48px;margin-top:8px;border:1px solid var(--line);background:var(--surface);border-radius:12px;font-weight:600}
+.lnota{color:var(--muted);font-size:.86rem;margin:10px 0 0}
+.mapa .drawer .close{min-height:44px;padding-inline:16px}
+@media (min-width:900px){
+  .mfiltros .wrap{grid-template-columns:minmax(0,460px) minmax(0,1fr)}
+  #bancos{grid-column:1/-1;flex-wrap:wrap}
+  #dias{align-self:end}
+  .mcuerpo{grid-template-columns:minmax(0,1.25fr) minmax(340px,1fr);gap:24px;align-items:start}
+  .mmapa{position:sticky;top:12px}
+  .lienzo{height:calc(100vh - 100px);max-height:760px}
+}

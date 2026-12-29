@@ -118,6 +118,17 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   Color propio: degradado con los colores de las 4 cajas (azul, azul marino, verde azulado, naranjo), con los dibujos
   del mes encima; portada con los logos oficiales (`instagram/logos/`). Publicar con rubro `Cajas`.
 
+## Mapa por comuna (`web/mapa.html`, muestra: sin publicar hasta que el dueño lo apruebe)
+
+- Mapa de la región con el número de descuentos por comuna; al tocar una comuna se listan los suyos. Filtros: día
+  (parte en hoy), rubro (parte en Restaurantes) e institución. Usa los mismos datos de la web.
+- Solo cuenta en cada comuna los descuentos que el banco ubica ahí; los de toda la región o todo Chile/online van
+  aparte, bajo la lista. No se inventan ubicaciones. "Mi ubicación" se calcula en el celular y no se envía a ningún lado.
+- Fuera de Google (`noindex`) y sin link desde la web. No se bloquea a quien no viene de Instagram: se puede saltar y
+  deja fuera a seguidores. El link iría solo en la biografía o por mensaje, nunca en las descripciones.
+- Límites comunales: `web/data/comunas.json`, generado una vez con `scripts/generar-comunas.py`.
+- Segunda etapa, si interesa: puntos exactos con las direcciones que publican los bancos.
+
 ## Forma de trabajar
 
 - Mostrar una muestra de las imágenes antes de publicar algo nuevo; publicar solo cuando el dueño lo pida.

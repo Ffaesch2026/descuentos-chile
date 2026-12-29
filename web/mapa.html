@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Mapa de descuentos por comuna</title>
+<meta name="description" content="Toca tu comuna y mira los descuentos con tarjeta que puedes usar hoy.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="mapa.css">
+</head>
+<body class="mapa">
+<header class="mtop"><div class="wrap">
+  <h1>Descuentos por comuna <small id="mes"></small></h1>
+  <a class="seguir" href="https://www.instagram.com/descuentosalmes/" target="_blank" rel="noopener">Seguir en Instagram</a>
+</div></header>
+<div class="notice" id="aviso" hidden><div class="wrap" id="avisoTexto"></div></div>
+
+<section class="mfiltros" aria-label="Filtros"><div class="wrap">
+  <div class="msels">
+    <label class="msel"><span>Región</span><select id="region"></select></label>
+    <label class="msel"><span>Comuna</span><select id="comuna"></select></label>
+    <label class="msel"><span>Rubro</span><select id="rubro"></select></label>
+  </div>
+  <div class="tira" id="dias" role="group" aria-label="Día de la semana"></div>
+  <div class="tira" id="bancos" role="group" aria-label="Instituciones"></div>
+</div></section>
+
+<main class="wrap mcuerpo">
+  <section class="mmapa" aria-label="Mapa de comunas">
+    <div class="lienzo" id="lienzo">
+      <svg id="svg" role="img" aria-label="Mapa de la región. También puedes elegir la comuna en la lista de arriba."><g id="formas"></g><g id="globos"></g></svg>
+      <div class="mzoom"><button id="mas" aria-label="Acercar">+</button><button id="menos" aria-label="Alejar">−</button></div>
+    </div>
+    <div class="bajomapa"><div class="leyenda" id="leyenda"></div><button class="ubicar" id="ubicar">Mi ubicación</button></div>
+    <p class="maviso" id="ubicMsg" role="status" hidden></p>
+  </section>
+  <section class="mlista" id="lista" aria-live="polite"><div class="empty">Cargando descuentos…</div></section>
+</main>
+<footer class="wrap foot" id="pie"></footer>
+<div class="scrim" id="scrim" hidden></div>
+<aside class="drawer" id="drawer" hidden role="dialog" aria-label="Detalle del descuento"></aside>
+<script src="mapa.js"></script>
+</body>
+</html>
