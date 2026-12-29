@@ -1,4 +1,6 @@
 /* Mapa por comuna (mapa.html). Usa las variables y componentes de styles.css */
+/* "only": pide al navegador no recolorear la página por su cuenta en modo oscuro (el oscuro propio está en styles.css) */
+:root{color-scheme:only light}
 .mapa{font-size:15px}
 .mtop{background:var(--surface)}
 .mtop .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;padding-block:14px 6px}

@@ -127,6 +127,9 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
   aparte, bajo la lista. No se inventan ubicaciones. "Mi ubicación" se calcula en el celular y no se envía a ningún lado.
 - Fuera de Google (`noindex`) y sin link desde la web. No se bloquea a quien no viene de Instagram: se puede saltar y
   deja fuera a seguidores. El link iría solo en la biografía o por mensaje, nunca en las descripciones.
+- Los nombres de comunas son HTML con fondo propio, no texto SVG: el celular del dueño (Android, modo oscuro forzado por
+  el navegador) recolorea la página y el texto SVG quedaba blanco sobre blanco. Probar cambios visuales también con
+  Chromium `--blink-settings=forceDarkModeEnabled=true`.
 - Límites comunales: `web/data/comunas.json`, generado una vez con `scripts/generar-comunas.py`.
 - Calles: MapLibre (`web/vendor/`) + OpenFreeMap (gratis, sin clave). Si no carga, los pines se ven sobre el borde.
 - **Pines** (`scraper/locales.py` → `web/data/locales.json`): cada banco guarda las direcciones en `locales`; se buscan en
