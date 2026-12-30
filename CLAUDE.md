@@ -55,8 +55,10 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 - **Días**: los que el banco escribe en el título de la oferta mandan sobre sus etiquetas o campos internos
   (Santander y Banco de Chile a veces los tienen desactualizados: "La Pescá" decía jueves y la etiqueta lunes).
 - **Tarjetas de farmacias** (desde ene-2027, pedido del dueño): cuentan como una institución más y salen en
-  Salud y farmacias (y en el rubro que corresponda). Tarjeta Spin de Cruz Verde (`scraper/bancos/spin.py`, API
-  pública `cms.tarjetaspin.cl/benefits`). SBPay de Salcobrand pendiente: sbpay.cl bloquea la nube (Cloudflare).
+  Salud y farmacias (y en el rubro que corresponda). Tarjeta Spin de Cruz Verde (`scraper/bancos/spin.py`): se lee
+  de `tarjetaspin.cl/beneficios/`, una ficha por beneficio (el sitio se renovó en dic-2026 y la API antigua `cms.` quedó
+  cerrada). Es lento: leer de a una página. No envía el certificado intermedio; está en `scraper/certs/` (vence jun-2029).
+  SBPay de Salcobrand pendiente: sbpay.cl bloquea la nube (Cloudflare).
 - **Ubicación**: región y comuna se deducen de direcciones (`scraper/geo.py`); sin ubicación = todo Chile u online.
 - **BICE**: su sitio bloquea la nube. Restaurantes vía tarjetiando.cl (se guarda el link oficial de BICE);
   el resto, desde el computador local (`data/bice_sitio.json`) o a mano en `data/manuales.json` (con fuente
