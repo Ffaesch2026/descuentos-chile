@@ -12294,7 +12294,6 @@
 "n|almapiel|Las Condes": null,
 "n|amai clinica dental|Concón": null,
 "n|amalfi trattoria bar|Arica": null,
-"n|amar chicureo|Colina": null,
 "n|amares|Antofagasta": [
 -23.6625,
 -70.40037,
@@ -17794,5 +17793,6 @@
 "n|zoo york|La Florida": null,
 "n|zoo york|Maipú": null,
 "n|zoo york|Providencia": null,
-"n|zulu bar|Vitacura": null
+"n|zulu bar|Vitacura": null,
+"n|zulu|Vitacura": null
 }

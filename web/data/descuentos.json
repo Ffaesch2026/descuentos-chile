@@ -1,13 +1,13 @@
 {
- "generado": "2026-12-28T20:53:58+00:00",
+ "generado": "2026-12-30T15:01:42+00:00",
  "bancos": {
   "bancochile": {
    "id": "bancochile",
    "nombre": "Banco de Chile",
    "sitio": "https://sitiospublicos.bancochile.cl/personas/beneficios",
    "estado": "ok",
-   "cantidad": 820,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "cantidad": 822,
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "falabella": {
@@ -15,8 +15,8 @@
    "nombre": "Banco Falabella / CMR",
    "sitio": "https://www.bancofalabella.cl/descuentos",
    "estado": "ok",
-   "cantidad": 240,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "cantidad": 245,
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "ripley": {
@@ -25,7 +25,7 @@
    "sitio": "https://www.bancoripley.cl/beneficios-y-promociones",
    "estado": "ok",
    "cantidad": 166,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "santander": {
@@ -43,7 +43,7 @@
    "sitio": "https://www.tarjetacencosud.cl/publico/beneficios/landing/inicio",
    "estado": "ok",
    "cantidad": 40,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "tenpo": {
@@ -52,7 +52,7 @@
    "sitio": "https://www.tenpo.cl/beneficios",
    "estado": "ok",
    "cantidad": 38,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "mach": {
@@ -61,7 +61,7 @@
    "sitio": "https://www.machbank.cl/beneficios",
    "estado": "ok",
    "cantidad": 20,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "security": {
@@ -69,8 +69,8 @@
    "nombre": "Banco Security",
    "sitio": "https://personas.bancosecurity.cl/beneficios",
    "estado": "ok",
-   "cantidad": 163,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "cantidad": 161,
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "bancoestado": {
@@ -88,7 +88,7 @@
    "sitio": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "estado": "ok",
    "cantidad": 231,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "itau": {
@@ -97,7 +97,7 @@
    "sitio": "https://itaubeneficios.cl/beneficios/",
    "estado": "ok",
    "cantidad": 183,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "bci": {
@@ -105,8 +105,8 @@
    "nombre": "BCI",
    "sitio": "https://www.bci.cl/beneficios/beneficios-bci",
    "estado": "ok",
-   "cantidad": 298,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "cantidad": 299,
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "bice": {
@@ -115,17 +115,17 @@
    "sitio": "https://banco.bice.cl/personas/beneficios",
    "estado": "ok",
    "cantidad": 163,
-   "actualizado": "2026-12-28T20:53:58+00:00",
+   "actualizado": "2026-12-30T15:01:42+00:00",
    "error": null
   },
   "spin": {
    "id": "spin",
    "nombre": "Tarjeta Spin",
-   "sitio": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "estado": "error",
-   "cantidad": 15,
-   "actualizado": "2026-12-21T11:06:03+00:00",
-   "error": "HTTPError: 403 Client Error: Forbidden for url: https://cms.tarjetaspin.cl/benefits"
+   "sitio": "https://www.tarjetaspin.cl/beneficios/",
+   "estado": "ok",
+   "cantidad": 10,
+   "actualizado": "2026-12-30T15:01:42+00:00",
+   "error": null
   }
  },
  "descuentos": [
@@ -15101,50 +15101,6 @@
    ]
   },
   {
-   "id": "bancochile-c501815c3390",
-   "banco": "bancochile",
-   "comercio": "EL ARABITO",
-   "titulo": "30% dto. miércoles y jueves",
-   "descripcion": "Restaurant de comida Arabe. Especialistas en Rellenos, Shawarmas y Dulces Árabes. . 30% dto miércoles y jueves pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni la ulterior ate",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
-   "dias": [
-    2,
-    3
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/el-arabito",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/664/0ff18fc7-7aff-46ee-a314-8e080ba0d99e/original/logo-web-ARABITO.jpg",
-   "regiones": [
-    "AR"
-   ],
-   "comunas": [
-    "Temuco"
-   ]
-  },
-  {
    "id": "bancochile-26be1d398461",
    "banco": "bancochile",
    "comercio": "Emporio San Marco",
@@ -15188,189 +15144,6 @@
     "Vitacura",
     "Viña del Mar"
    ]
-  },
-  {
-   "id": "bancochile-c1a8d3c513ce",
-   "banco": "bancochile",
-   "comercio": "Club de San Miguel",
-   "titulo": "20% dto. lunes a miércoles",
-   "descripcion": "Club de San Miguel es un Restaurant que ofrece una variada oferta gastronómica y de sabrosos cocktails junto al mejor ambiente; te invitamos a degustar nuestras propuestas de autor que sorprenderán a tu paladar. . 20% dto los lunes, martes y miércoles pagando con tus tarjetas del Chile. . No acumulable con otras promociones, menú ni happy hour. . Descuento exclusivo para consumo en terraza. No aplica a Stand up. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/club-de-san-miguel",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/609/7a946109-65a5-4f9c-8a8c-6ef83d5e1b3e/original/logo-web-Club-de-San-Miguel.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "San Miguel"
-   ]
-  },
-  {
-   "id": "bancochile-b11acb5a79c6",
-   "banco": "bancochile",
-   "comercio": "Club 2D",
-   "titulo": "20% dto. lunes a viernes",
-   "descripcion": "Para momentos especiales, lugares especiales. Frente al Casino de Viña una experiencia en 2 Dimensiones. . 20% de descuento de lunes a viernes pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad al",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/club-2d",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/764/4cd88a2a-5c05-4fd5-b0f4-5efbecc2898a/original/logo-web-Club-2D.jpg",
-   "regiones": [
-    "VS"
-   ],
-   "comunas": [
-    "Viña del Mar"
-   ]
-  },
-  {
-   "id": "bancochile-dd8b7e02826c",
-   "banco": "bancochile",
-   "comercio": "BURGER BAR",
-   "titulo": "20% dto. lunes a miércoles",
-   "descripcion": "BURGER BAR . 20% de descuento los lunes, martes y miércoles pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni la ulterior atención que ello demande. Infórmese sobre la garantía",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/burger-bar",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/760/a69390ca-099b-4901-ba44-8f6c14b79fc1/original/logo-web-burguerbar.jpg",
-   "regiones": [
-    "BI"
-   ],
-   "comunas": [
-    "Concepción",
-    "San Pedro de la Paz"
-   ]
-  },
-  {
-   "id": "bancochile-4758a04ba84d",
-   "banco": "bancochile",
-   "comercio": "Boru Gohan",
-   "titulo": "20% dto. todos los días en delivery",
-   "descripcion": "Gohans and Bowls: tu destino para gohans deliciosos y convenientes. Ofrecemos una variedad de sabrosos platos basados en arroz gohan. Desde clásicos hasta creaciones únicas, disfruta de auténtica comida japonesa sin salir de casa. ¡Una experiencia culinaria increíble a solo un pedido de distancia! . 20% dto todos los días en delivery pagando con tus tarjetas del Chile. . Para compras online ingresa los 6 primeros dígitos de tus Tarjetas del Chile como cupón de descuento . No acumulable con otras promociones. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que pague",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/boru-gohan",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/632/ec5b27f2-1818-487e-a0ce-f4ed8bb30bc1/original/logo-web-BORU-GOHAN.jpg",
-   "regiones": [],
-   "comunas": []
   },
   {
    "id": "bancochile-3d293cb12586",
@@ -15553,137 +15326,6 @@
    ],
    "comunas": [
     "Vitacura"
-   ]
-  },
-  {
-   "id": "bancochile-4bdfaf0ff671",
-   "banco": "bancochile",
-   "comercio": "Caipulli Riomar",
-   "titulo": "20% dto. todos los miércoles",
-   "descripcion": "Riomar es un restaurante ubicado en Caipulli, Ancud, que ofrece una experiencia gastronómica única al fusionar la cocina peruana con un impresionante paisaje natural. Situado frente al río Pudeto, el restaurante cuenta con terrazas con vista al río y amplias áreas verdes. . Su menú incluye platos como ceviches frescos y lomo saltado, todos preparados con ingredientes de calidad y el toque especial de la cocina peruana. Riomar es ideal para almuerzos relajados, cenas especiales o simplemente disfrutar de un pisco sour con una vista espectacular. Es una parada obligatoria en Ancud para quienes b",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/caipulli-riomar",
-   "imagen": "https://assets.bancochile.cl/uploads/000/057/724/0dc2964d-fa56-47d0-8312-cb17e7ea2ba6/original/logo-web-Caipulli-Riomar.jpg",
-   "regiones": [
-    "LL"
-   ],
-   "comunas": [
-    "Ancud"
-   ]
-  },
-  {
-   "id": "bancochile-9817ecaa9669",
-   "banco": "bancochile",
-   "comercio": "Don Talo",
-   "titulo": "30% dto todos los martes y miércoles.",
-   "descripcion": "Somos un negocio familiar, que nació en septiembre del 2002, partiendo con parrilladas y carnes en Baquedano. Gracias a la buena aprobación de nuestro público penquista, el año 2007 inauguramos nuestro local de San Pedro, incorporando a la carta, pescados y mariscos. . Ahora, ofrecemos una amplia carta, cortes a la parrilla con una selección de carne de los mejores criaderos, y además de pescados y mariscos de la zona, posicionándose como una de las mejores y más conocidas parrilladas del Gran Concepción. . . 30% dto los días martes y miércoles pagando con tus Tarjetas del Chile. . No acumulab",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
-   "dias": [
-    1,
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/don-talo",
-   "imagen": "https://assets.bancochile.cl/uploads/000/055/700/daf00dca-5ec0-4d7a-939a-bc28519dbb62/original/logo-web-Don-Talo.jpg",
-   "regiones": [
-    "BI"
-   ],
-   "comunas": [
-    "Concepción",
-    "San Pedro de la Paz"
-   ]
-  },
-  {
-   "id": "bancochile-d90fbf4cafdc",
-   "banco": "bancochile",
-   "comercio": "Don Pedro",
-   "titulo": "20% dto. todos los miércoles",
-   "descripcion": "Restaurant Don Pedro te invita a disfrutar de una exquisita cena con ingredientes tradicionales típicos chilenos. Además, encontrarás platos de todos los gustos, ya que, junto con nuestras variadas carnes, tenemos pescados y distintos tipos de pastas. Te invitamos a sentir los más exquisitos sabores, entregados por los vinos más finos de Chile, o, simplemente, a que vengas a compartir un trago acompañado de una excelente música ambiental. . . 20% dto los días miércoles pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 31 de",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/don-pedro-restaurant",
-   "imagen": "https://assets.bancochile.cl/uploads/000/056/239/2dca5a51-5b3e-4228-af14-87aa1348afef/original/logo-web-Don-Pedro.jpg",
-   "regiones": [
-    "AR"
-   ],
-   "comunas": [
-    "Temuco"
    ]
   },
   {
@@ -16157,53 +15799,6 @@
    ]
   },
   {
-   "id": "bancochile-581b0387d78e",
-   "banco": "bancochile",
-   "comercio": "El Nuevo Arriero",
-   "titulo": "20% dto. lunes a viernes horario almuerzo",
-   "descripcion": "Desde 1989 conocido por sus exquisitas parrilladas y auténticos platos peruanos, este lugar ofrece un ambiente cálido y familiar en Iquique. Cada plato está preparado con ingredientes frescos, resaltando sabores tradicionales. Es perfecto para disfrutar en familia o con amigos, donde la calidad y tradición se unen en cada comida. . Descuento valido en horario de almuerzo: 13:00 A 16:00 HORAS. . 20% dto de martes a domingo pagando con tus Tarjetas del Chile. . No acumulable con otras promociones, menús ni happy hour. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes q",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/el-nuevo-arriero",
-   "imagen": "https://assets.bancochile.cl/uploads/000/042/389/bdd3af4d-158c-4ba0-90ee-2a1e9cd7c157/original/logo-web-Nuevo-Arriero.jpg",
-   "regiones": [
-    "TA"
-   ],
-   "comunas": [
-    "Iquique"
-   ]
-  },
-  {
    "id": "bancochile-6a407452f7d3",
    "banco": "bancochile",
    "comercio": "Maurice",
@@ -16514,49 +16109,6 @@
    ],
    "comunas": [
     "Concepción"
-   ]
-  },
-  {
-   "id": "bancochile-9a3a15c73c34",
-   "banco": "bancochile",
-   "comercio": "Donde Naresh",
-   "titulo": "20% dto. los martes.",
-   "descripcion": "Disfruta en Restaurante Donde Naresh exquisita gastronomía del sur de India. Haz tu reserva al telefóno 223498281 o a través del Instagram @donde_naresh_ . 20% de descuento los martes pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabié",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "restaurantes",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/donde-naresh",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/975/340a939c-d534-4044-ab74-edbf900035e6/original/logo_web_donde_naresh.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Santiago"
    ]
   },
   {
@@ -17684,88 +17236,6 @@
    ]
   },
   {
-   "id": "bancochile-197d9e5ac49e",
-   "banco": "bancochile",
-   "comercio": "Wendy´s",
-   "titulo": "30% dto. lunes en compras presenciales.",
-   "descripcion": "Lunes Wendy´s . 30% dto. lunes en compras presenciales. . Solicita tu dto. al momento de pagar con tus Tarjetas del Chile y presenta tu código descargado. . No acumulable con otras promociones. . Promoción no válida para autoservicio. . Promoción válida hasta el 31 de diciembre de 2026. Para clientes que paguen en tiendas físicas con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards) y que presenten su cupón al momento de pagar. La entrega de los beneficios se realiza en el punto de venta y es de exclusiva responsabilidad de Degasa Holding SPA., no cabiéndole a Banco de Chile ",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/wendy-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/057/925/d2c0342e-bcff-490d-b072-58b70fadad70/original/logo-web-wendys.jpg",
-   "regiones": [
-    "AP",
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "ML",
-    "BI",
-    "AR",
-    "LL",
-    "MA"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Arica",
-    "Calama",
-    "Cerrillos",
-    "Concepción",
-    "Copiapó",
-    "Curicó",
-    "Estación Central",
-    "Huechuraba",
-    "Independencia",
-    "Iquique",
-    "La Cisterna",
-    "La Florida",
-    "La Reina",
-    "La Serena",
-    "Las Condes",
-    "Maipú",
-    "Osorno",
-    "Peñalolén",
-    "Providencia",
-    "Puente Alto",
-    "Punta Arenas",
-    "San Bernardo",
-    "San Miguel",
-    "Santiago",
-    "Temuco",
-    "Valparaíso",
-    "Vitacura",
-    "Viña del Mar"
-   ]
-  },
-  {
    "id": "bancochile-f68b598c9b81",
    "banco": "bancochile",
    "comercio": "Mamut",
@@ -18406,6 +17876,51 @@
    ]
   },
   {
+   "id": "bancochile-332093f5bc43",
+   "banco": "bancochile",
+   "comercio": "La Biferia",
+   "titulo": "30% dto. lunes a miércoles presencial",
+   "descripcion": "La Bifería se especializa en cortes de carne a la parrilla, acompañados de una selección de vinos y coctelería. Desde 2010, destaca por su excelente servicio y ambiente acogedor, ideal para compartir y disfrutar de distintas ocasiones. . . 30% dto. lunes a miércoles en compra presencial. . Solicita tu descuento al momento de pagar. . Tope dto. $40.000 por mesa. . No acumulable con otras promociones. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida hasta el 30 de abril de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edward",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope dto. $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-04-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/la-biferia",
+   "imagen": "https://assets.bancochile.cl/uploads/000/127/133/f6fa6820-87b1-4ca6-b712-b414448b86b8/original/logo-web-Biferi_a.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Providencia"
+   ]
+  },
+  {
    "id": "bancochile-9c3ef595518a",
    "banco": "bancochile",
    "comercio": "SABOR Y AROMA",
@@ -18807,49 +18322,6 @@
    ],
    "comunas": [
     "Puerto Varas"
-   ]
-  },
-  {
-   "id": "bancochile-c1131a98f307",
-   "banco": "bancochile",
-   "comercio": "Cafetería Le Grand de La Fete",
-   "titulo": "20% dto. lunes",
-   "descripcion": "Una exclusiva cafetería con el cacao como protagonista. . . Solicita tu descuento e indica los 6 primeros dígitos de tu Tarjeta del Chile al momento de pagar. . Tope de descuento 20.000 por compra. . No acumulable con otras promociones. . Promoción válida hasta el 31 de diciembre 2026. Hasta agotar stock de códigos disponibles. Condiciones de uso de los productos, vigencias y restricciones en duty‎.travel‎.cl. Gift Cards no son canjeables por dinero en efectivo ni acumulables con otras en una misma compra. El robo, pérdida o extravío es de responsabilidad exclusiva del portador. El canje de Dó",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "cafeterias",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Tope de descuento 20",
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cafeteria-le-grand-de-la-fete",
-   "imagen": "https://assets.bancochile.cl/uploads/000/083/190/f457f47e-c2c3-43f9-82b9-d805f3c0ae8c/original/logo-web-cafeterialafete.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Lo Barnechea"
    ]
   },
   {
@@ -20141,54 +19613,6 @@
    "regiones": [
     "RM"
    ],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-618257625ab4",
-   "banco": "bancochile",
-   "comercio": "Farmex",
-   "titulo": "Hasta 15% dto. todos los días online",
-   "descripcion": ". 15% dto. en vitaminas, minerales y suplementos ingresando el código CHILE15 como cupón de dto. . 10% dto. en toda la web ingresando el código CHILE10 como cupón de dto. . No acumulable con otras promociones. . Beneficio exclusivo en compra online en farmex.cl . Beneficio exclusivo pagando con tus Tarjetas del Chile. . Descuento no aplica en el valor del despacho. . Promoción válida hasta el 28 de febrero de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile, Banco Edwards y que soliciten el descuento al momento de pagar en compra online o presencial. No acumula",
-   "codigos": [
-    "CHILE15",
-    "CHILE10"
-   ],
-   "pct": 15,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-02-28",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/farmex-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/058/121/ceb3838e-0da8-484b-a7fe-3d4c93e4057b/original/Logo.jpg",
-   "regiones": [],
    "comunas": []
   },
   {
@@ -23764,48 +23188,6 @@
    "comunas": [
     "Vitacura"
    ]
-  },
-  {
-   "id": "bancochile-adc65fa3dc53",
-   "banco": "bancochile",
-   "comercio": "ESTACIONAMIENTO AUTOPARK",
-   "titulo": "15% dto. todos los días online",
-   "descripcion": "Servicio de estacionamientos techados y traslados para clientes que requieren viajar desde el Aeropuerto Arturo Merino Benítez (SCL) Atención 24 horas. . . 15% dto en reservas de 3 o más días de duración (49 o más horas) . No acumulable con otras promociones. . Para acceder al beneficio ingresa los 6 primeros dígitos de tus Tarjetas del Chile como cupón de descuento al momento de reservar en www.autopark.cl . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al mome",
-   "codigos": [],
-   "pct": 15,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/estacionamiento-autopark",
-   "imagen": "https://assets.bancochile.cl/uploads/000/035/623/59b16ab9-8d09-4ee0-9e2c-93b4db91b82c/original/logo-web-autopark.jpg",
-   "regiones": [],
-   "comunas": []
   },
   {
    "id": "bancochile-bf5958d974e2",
@@ -27946,47 +27328,6 @@
    ]
   },
   {
-   "id": "bancochile-10aec42b442c",
-   "banco": "bancochile",
-   "comercio": "Zapatos.cl",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% dto con un tope de $50.000 en zapatos.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Excluye VANS. . Promoción válida hasta el 31 de diciembre de 2026.. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabi",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/zapatos-cl-2",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/872/af23069a-4ca2-4b6f-a3ca-ab444d5782b9/original/logo-zapatos.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-7375c4684cb5",
    "banco": "bancochile",
    "comercio": "Mountain House",
@@ -28526,65 +27867,6 @@
    ]
   },
   {
-   "id": "bancochile-5cb0eec851da",
-   "banco": "bancochile",
-   "comercio": "China Wok",
-   "titulo": "30% dto. viernes presencial",
-   "descripcion": "Viernes China Wok . 30% dto. en compras presenciales. . Solicita tu dto. al momento de pagar con tus Tarjetas del Chile y presenta tu código descargado. . No acumulable con otras promociones. . Promoción válida hasta el 31 de diciembre de 2026. Para clientes que paguen en tiendas físicas con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards) y que presenten su cupón al momento de pagar. La entrega de los beneficios se realiza en el punto de venta y es de exclusiva responsabilidad de Degasa Holding SPA., no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni en la ul",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "restaurantes",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/china-wok",
-   "imagen": "https://assets.bancochile.cl/uploads/000/057/922/86321c54-65ed-49ef-b8bd-845753022241/original/logo_china.jpg",
-   "regiones": [
-    "CO",
-    "VS",
-    "RM",
-    "BI"
-   ],
-   "comunas": [
-    "Cerrillos",
-    "Concepción",
-    "Estación Central",
-    "Independencia",
-    "La Florida",
-    "Los Ángeles",
-    "Maipú",
-    "Providencia",
-    "Recoleta",
-    "San Antonio",
-    "San Bernardo",
-    "San Joaquín",
-    "Valparaíso",
-    "Vitacura"
-   ]
-  },
-  {
    "id": "bancochile-b5cb427fd080",
    "banco": "bancochile",
    "comercio": "Dagán",
@@ -28615,99 +27897,6 @@
    ],
    "comunas": [
     "Vitacura"
-   ]
-  },
-  {
-   "id": "bancochile-b3672ae778d2",
-   "banco": "bancochile",
-   "comercio": "Domino’s Pizza",
-   "titulo": "40% dto. martes online y presencial",
-   "descripcion": "40% dto. martes en compras en locales, App Domino’s Pizza y dominospizza.cl . . Para compra presencial y telefónica solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. . Beneficio no aplica sobre otras promociones, combos y/o otros códigos de dto. . Descuento no válido en el valor del despacho. . Beneficio exclusivo pagando con tus Tarjetas del Chile. . El despacho a domicilio en pedidos sobre $10.000 (costo adicional $1.900). Punta Arenas no tiene monto mínimo pedido para despacho a domicilio y es gratis en pedidos s",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/dominos-pizza",
-   "imagen": "https://assets.bancochile.cl/uploads/000/059/646/b9041115-7bdf-4a3c-a50f-243abad67d71/original/logo-web-domino.jpg",
-   "regiones": [
-    "AP",
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "LI",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LL",
-    "MA"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Arica",
-    "Buin",
-    "Calama",
-    "Chiguayante",
-    "Chillán",
-    "Colina",
-    "Concepción",
-    "Copiapó",
-    "Curicó",
-    "Estación Central",
-    "Hualpén",
-    "Huechuraba",
-    "Iquique",
-    "La Florida",
-    "La Serena",
-    "Las Condes",
-    "Lautaro",
-    "Machalí",
-    "Macul",
-    "Maipú",
-    "Osorno",
-    "Peñalolén",
-    "Providencia",
-    "Puente Alto",
-    "Puerto Montt",
-    "Punta Arenas",
-    "Quilicura",
-    "Quilpué",
-    "Recoleta",
-    "San Miguel",
-    "San Pedro de la Paz",
-    "Santiago",
-    "Talca",
-    "Temuco",
-    "Vitacura",
-    "Viña del Mar",
-    "Ñuñoa"
    ]
   },
   {
@@ -28858,211 +28047,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/salones-vip-nacionales",
    "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-b32aa65658a4",
-   "banco": "bancochile",
-   "comercio": "Mountain Hardwear",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en mountainhardwear.cl . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabié",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/mountain-hardwear-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/108/764/4949a1f7-8ab1-402f-a999-6b7767988fd1/original/logo-web-Mountain-Hardwear.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-71119fe66dcb",
-   "banco": "bancochile",
-   "comercio": "Rockford",
-   "titulo": "20% dto. miércoles, jueves y viernes compra online.",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en rkflife.com . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Descuento válido sólo para clientes que paguen con Tarjetas de Crédito y Débito del Banco de Chile (Incluye Banco Edwards y Banco Credichile). Presentando su código de descuento previamente descargado en bancochile.cl o bancoedwards.cl o bancocredichile.cl o App Mi Be",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/041/653/6e1ad0cf-3dac-4db4-b4db-cc18b737d1f9/original/logo-web-Rockford.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-dce7e55e75de",
-   "banco": "bancochile",
-   "comercio": "Merrell",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en merrell.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a B",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/merrell-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/906/c81aba55-3ae9-44cd-82dd-2e9c35b795b7/original/logo-web-merrel.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-4038375b61b3",
-   "banco": "bancochile",
-   "comercio": "Jansport",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en jansport.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a ",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/jansport-20",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/427/70cfd8cb-10aa-4092-b7d1-7f2b887cf365/original/logo-Jansport.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-1f1d920d41c7",
-   "banco": "bancochile",
-   "comercio": "Under Armour",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% dto con un tope de $50.000 en underarmour.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banc",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/under-armour-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/860/a25062a7-6b1f-4460-a6a2-aca375f6f1c2/original/logo-web-UNDER-ARMOUR.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -29997,7 +28981,7 @@
    "banco": "bancochile",
    "comercio": "KFC",
    "titulo": "30% dto. jueves presencial",
-   "descripcion": "Jueves KFC . 30% dto. en compras presenciales. . Solicita tu dto. al momento de pagar con tus Tarjetas del Chile y presenta tu código descargado. . No acumulable con otras promociones. . Promoción no válida para autoservicio. . Promoción válida hasta el 31 de diciembre de 2026. Para clientes que paguen en tiendas físicas con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards) y que presenten su cupón al momento de pagar. La entrega de los beneficios se realiza en el punto de venta y es de exclusiva responsabilidad de Degasa Holding SPA., no cabiéndole a Banco de Chile responsab",
+   "descripcion": "Jueves KFC . 30% dto. en compras presenciales. . Solicita tu dto. al momento de pagar con tus Tarjetas del Chile y presenta tu código descargado. . No acumulable con otras promociones. . Promoción no válida para autoservicio. . Promoción válida hasta el 31 de diciembre de 2027. Para clientes que paguen en tiendas físicas con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards) y que presenten su cupón al momento de pagar. La entrega de los beneficios se realiza en el punto de venta y es de exclusiva responsabilidad de Degasa Holding SPA., no cabiéndole a Banco de Chile responsab",
    "codigos": [],
    "pct": 30,
    "rubro": "restaurantes",
@@ -30025,7 +29009,7 @@
    "tope": null,
    "modalidad": "Presencial",
    "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/kfc",
    "imagen": "https://assets.bancochile.cl/uploads/000/047/214/2cd9deaa-dadc-4a22-8325-dbdb1ea820bc/original/logo-web-KFC.jpg",
    "regiones": [
@@ -30107,55 +29091,6 @@
     "Valparaíso",
     "Viña del Mar",
     "Ñuñoa"
-   ]
-  },
-  {
-   "id": "bancochile-298745a2dd30",
-   "banco": "bancochile",
-   "comercio": "Bioparque Buinzoo",
-   "titulo": "20% dto. todos los días en entradas presencial y online.",
-   "descripcion": "Bioparque Buinzoo es el principal Bioparque de Sudamérica. Cuenta con más de 2.500 animales de 250 especies, sumado a diversas experiencias educativas que lo hacen ser el mayor centro de eduentretención del país. Tiene los más altos estándares de seguridad, bienestar animal, educación y sostenibilidad del continente. . Esto ha permitido que Buinzoo sea acreedor de diversas certificaciones como ALPZA y Sistema B, entre otras. Anualmente recibe más de 1.000.000 de visitantes que validan su compromiso con la conservación y destacan a este lugar como un referente continental. . . 20% dto. en entra",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "entretencion",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bioparque-buinzoo",
-   "imagen": "https://assets.bancochile.cl/uploads/000/075/251/821e1884-44c7-4dc8-9cb9-5dccd99033ab/original/logo-web-buinzoo.jpg",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Buin"
    ]
   },
   {
@@ -31045,102 +29980,6 @@
    "imagen": "https://assets.bancochile.cl/uploads/000/042/585/6b3a74c2-9f32-4344-8e98-efb67340d4e7/original/logo-we-filadd.jpg",
    "regiones": [],
    "comunas": []
-  },
-  {
-   "id": "bancochile-8b8c825081fb",
-   "banco": "bancochile",
-   "comercio": "Dunkin’",
-   "titulo": "30% dto. lunes y miércoles presencial y online",
-   "descripcion": "Presencial . 30% dto. lunes y miércoles presencial. . Para compra presencial, solicita en caja tu descuento al momento de pagar con tu Tarjeta Banco de Chile. . Online . 30% dto. lunes y miércoles online. . Para compra online ingresa los primeros 6 dígitos de tu tarjeta como código de descuento en dunkin.cl o en la app seleccionando como medio de pago “Tarjeta de Crédito o Débito” y pagando con tu Tarjeta del Chile. . Condiciones Generales . No acumulable con otros descuentos, Caja de 24 Donuts, Merchandising ni Café de Grano envasado. . Promoción válida hasta el 31 de diciembre de 2026. Exclu",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "cafeterias",
-   "dias": [
-    0,
-    2
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/dunkin-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/049/392/85866756-8621-409e-af04-cd5be7de27d5/original/logo-web-DUNKIN.jpg",
-   "regiones": [
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "LI",
-    "NB",
-    "BI",
-    "AR",
-    "LR",
-    "LL",
-    "MA"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Cerrillos",
-    "Chillán",
-    "Colina",
-    "Concepción",
-    "Concón",
-    "Copiapó",
-    "Coquimbo",
-    "Coronel",
-    "Estación Central",
-    "Huechuraba",
-    "Independencia",
-    "Iquique",
-    "La Florida",
-    "La Serena",
-    "Lampa",
-    "Las Condes",
-    "Lo Barnechea",
-    "Lo Prado",
-    "Los Ángeles",
-    "Maipú",
-    "Osorno",
-    "Peñalolén",
-    "Providencia",
-    "Puchuncaví",
-    "Puente Alto",
-    "Puerto Montt",
-    "Punta Arenas",
-    "Quilicura",
-    "Quilpué",
-    "Rancagua",
-    "Recoleta",
-    "San Antonio",
-    "San Bernardo",
-    "San Miguel",
-    "Santiago",
-    "Temuco",
-    "Valdivia",
-    "Vitacura",
-    "Viña del Mar",
-    "Ñuñoa"
-   ]
   },
   {
    "id": "bancochile-8e2ccbf4288d",
@@ -34696,32 +33535,6 @@
    ]
   },
   {
-   "id": "bancochile-33e535231884",
-   "banco": "bancochile",
-   "comercio": "El nuevo iPhone 18 Pro",
-   "titulo": "Puede ser tuyo con el programa iPhone for life",
-   "descripcion": "Renueva, ahorra, repite . Cambia tu iPhone cada 2 años y ahorra hasta un 30% del costo total de tu iPhone . Entrega tu iPhone en óptimas condiciones en parte de pago. . ¡Desde los 24 meses podrás volver a renovarlo! . Desde $40.278 al mes sin interés. . CAE de 0,52%, Calculado por un monto referencial de compra de $1.449.990 en 36 cuotas. Costo Total del Crédito: $1.461.590. Operación afecta a impuesto al crédito. . Recuerda: . Exclusivo en www.maconline.com pagando con tus Tarjetas de Crédito de Banco de Chile. . Los modelos de iPhone que podrás suscribir al programa iPhone for Life son: iPh",
-   "codigos": [],
-   "pct": 52,
-   "rubro": "otros",
-   "dias": [],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/iphone-for-life",
-   "imagen": "https://assets.bancochile.cl/uploads/000/089/028/c56deb34-f00e-4b62-b49f-969bb381d07e/original/logoapple.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-ca5bb3d07068",
    "banco": "bancochile",
    "comercio": "AKALI",
@@ -36166,252 +34979,6 @@
    ]
   },
   {
-   "id": "bancochile-2f2a1d7832e2",
-   "banco": "bancochile",
-   "comercio": "Bsoul",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en bsoul.com . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026.. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a B",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bsoul-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/992/55541b15-4ced-494c-b84a-5c85d3c9cb78/original/logo-Bsoul.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-2be9318ddacc",
-   "banco": "bancochile",
-   "comercio": "Calpany",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% dto con un tope de $50.000 en calpany.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/calpany-20",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/429/65190e81-3bb0-42f1-b7a7-8113654813ac/original/logo-web-calpany.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-acec8b691213",
-   "banco": "bancochile",
-   "comercio": "7Veinte",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% dto con un tope de $50.000 en 7veinte.cl . . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Excluye VANS. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabién",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/7veinte-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/433/55347e78-3f3a-4754-bd9d-63956ac32a06/original/logo-web-7VEINTE.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-82fd227c05a1",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies Kids",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en hushpuppieskids.cl . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabién",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/026/697/25816de8-ddfe-4e5c-9bc3-7c9323181b46/original/logo-web-HUSH-PUPPIES-KIDS.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-e17e6a0895ad",
-   "banco": "bancochile",
-   "comercio": "Hush Puppies",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en hushpuppies.cl . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-40c2ec00dd2e",
-   "banco": "bancochile",
-   "comercio": "Columbia",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% dto con un tope de $50.000 en columbiachile.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Ba",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/columbia-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/041/636/fba2996a-0307-4e7f-9ca4-0fdd833abfc7/original/logo-web-columbia.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-45f1f6bbbea3",
    "banco": "bancochile",
    "comercio": "Columbia",
@@ -37246,47 +35813,6 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/crocs-dto-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/055/606/102e4ee7-8420-4d46-aeee-2a4cee932f40/original/logo-web-Crocs.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "bancochile-bb8c75bb9c73",
-   "banco": "bancochile",
-   "comercio": "CAT",
-   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en shopcaterpillar.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabién",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "tope de $50.000",
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cat-online",
-   "imagen": "https://assets.bancochile.cl/uploads/000/027/435/491be80f-a1c9-4284-b860-1ddf6aadb5ab/original/logo-web-CAT.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -38679,49 +37205,6 @@
    "comunas": []
   },
   {
-   "id": "bancochile-a64515b68b8b",
-   "banco": "bancochile",
-   "comercio": "Eshopex",
-   "titulo": "20% dto. todos los días online",
-   "descripcion": "Eshopex, 20% dto. en flete internacional. . Promoción válida hasta el 31 de diciembre 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar a través de Puntoticket.cl y seleccionen el dcto Banco de Chile. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni la ulterior atención que ello demande.",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "entretencion",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/beneficios-eshopex",
-   "imagen": "https://assets.bancochile.cl/uploads/000/058/814/7dfd4430-5e91-4712-a0f0-13be0ae9f6d1/original/logo-web-ESHOPEX.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-fda9dfd9cdc7",
    "banco": "bancochile",
    "comercio": "Blumen Haus",
@@ -39535,6 +38018,102 @@
    ]
   },
   {
+   "id": "bancochile-8b8c825081fb",
+   "banco": "bancochile",
+   "comercio": "Dunkin’",
+   "titulo": "30% dto. lunes y miércoles presencial y online",
+   "descripcion": "Presencial . 30% dto. lunes y miércoles presencial. . Para compra presencial, solicita en caja tu descuento al momento de pagar con tu Tarjeta Banco de Chile. . Online . 30% dto. lunes y miércoles online. . Para compra online ingresa los primeros 6 dígitos de tu tarjeta como código de descuento en dunkin.cl o en la app seleccionando como medio de pago “Tarjeta de Crédito o Débito” y pagando con tu Tarjeta del Chile. . Condiciones Generales . No acumulable con otros descuentos, Caja de 24 Donuts, Merchandising ni Café de Grano envasado. . Promoción válida hasta el 28 de febrero de 2027. Exclusi",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "cafeterias",
+   "dias": [
+    0,
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/dunkin-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/049/392/85866756-8621-409e-af04-cd5be7de27d5/original/logo-web-DUNKIN.jpg",
+   "regiones": [
+    "TA",
+    "AN",
+    "AT",
+    "CO",
+    "VS",
+    "RM",
+    "LI",
+    "NB",
+    "BI",
+    "AR",
+    "LR",
+    "LL",
+    "MA"
+   ],
+   "comunas": [
+    "Antofagasta",
+    "Cerrillos",
+    "Chillán",
+    "Colina",
+    "Concepción",
+    "Concón",
+    "Copiapó",
+    "Coquimbo",
+    "Coronel",
+    "Estación Central",
+    "Huechuraba",
+    "Independencia",
+    "Iquique",
+    "La Florida",
+    "La Serena",
+    "Lampa",
+    "Las Condes",
+    "Lo Barnechea",
+    "Lo Prado",
+    "Los Ángeles",
+    "Maipú",
+    "Osorno",
+    "Peñalolén",
+    "Providencia",
+    "Puchuncaví",
+    "Puente Alto",
+    "Puerto Montt",
+    "Punta Arenas",
+    "Quilicura",
+    "Quilpué",
+    "Rancagua",
+    "Recoleta",
+    "San Antonio",
+    "San Bernardo",
+    "San Miguel",
+    "Santiago",
+    "Temuco",
+    "Valdivia",
+    "Vitacura",
+    "Viña del Mar",
+    "Ñuñoa"
+   ]
+  },
+  {
    "id": "bancochile-5e5a8c89e2b9",
    "banco": "bancochile",
    "comercio": "Heladerías Savory",
@@ -39568,7 +38147,7 @@
    "tope": null,
    "modalidad": "Presencial",
    "vigencia_desde": null,
-   "vigencia_hasta": "2027-07-31",
+   "vigencia_hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/heladerias-savory",
    "imagen": "https://assets.bancochile.cl/uploads/000/116/425/f5f3f111-41b1-4ade-adca-191a73cdf770/original/logo-web-Savory.jpg",
    "regiones": [
@@ -39834,6 +38413,211 @@
    ]
   },
   {
+   "id": "bancochile-1f1d920d41c7",
+   "banco": "bancochile",
+   "comercio": "Under Armour",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% dto con un tope de $50.000 en underarmour.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Ch",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/under-armour-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/860/a25062a7-6b1f-4460-a6a2-aca375f6f1c2/original/logo-web-UNDER-ARMOUR.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-4038375b61b3",
+   "banco": "bancochile",
+   "comercio": "Jansport",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en jansport.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco d",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/jansport-20",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/427/70cfd8cb-10aa-4092-b7d1-7f2b887cf365/original/logo-Jansport.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-dce7e55e75de",
+   "banco": "bancochile",
+   "comercio": "Merrell",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en merrell.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/merrell-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/906/c81aba55-3ae9-44cd-82dd-2e9c35b795b7/original/logo-web-merrel.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-71119fe66dcb",
+   "banco": "bancochile",
+   "comercio": "Rockford",
+   "titulo": "20% dto. miércoles, jueves y viernes compra online.",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en rkflife.com . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Descuento válido sólo para clientes que paguen con Tarjetas de Crédito y Débito del Banco de Chile (Incluye Banco Edwards y Banco Credichile). Presentando su código de descuento previamente descargado en bancochile.cl o bancoedwards.cl o bancocredichile.cl o App Mi Beneficio",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rockford-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/041/653/6e1ad0cf-3dac-4db4-b4db-cc18b737d1f9/original/logo-web-Rockford.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-b32aa65658a4",
+   "banco": "bancochile",
+   "comercio": "Mountain Hardwear",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en mountainhardwear.cl . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/mountain-hardwear-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/108/764/4949a1f7-8ab1-402f-a999-6b7767988fd1/original/logo-web-Mountain-Hardwear.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "bancochile-0b4b06c49dd4",
    "banco": "bancochile",
    "comercio": "Under Armour",
@@ -40059,6 +38843,158 @@
     "RM"
    ],
    "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "bancochile-b3672ae778d2",
+   "banco": "bancochile",
+   "comercio": "Domino’s Pizza",
+   "titulo": "40% dto. martes online y presencial",
+   "descripcion": "40% dto. martes en compras en locales, App Domino’s Pizza y dominospizza.cl . . Para compra presencial y telefónica solicita tu descuento al momento de pagar. . Para compra online ingresa los 6 primeros dígitos de tu Tarjeta como código de dto. . Beneficio no aplica sobre otras promociones, combos y/o otros códigos de dto. . Descuento no válido en el valor del despacho. . Beneficio exclusivo pagando con tus Tarjetas del Chile. . El despacho a domicilio en pedidos sobre $10.000 (costo adicional $1.900). Punta Arenas no tiene monto mínimo pedido para despacho a domicilio y es gratis en pedidos s",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "restaurantes",
+   "dias": [
+    1
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/dominos-pizza",
+   "imagen": "https://assets.bancochile.cl/uploads/000/059/646/b9041115-7bdf-4a3c-a50f-243abad67d71/original/logo-web-domino.jpg",
+   "regiones": [
+    "AP",
+    "TA",
+    "AN",
+    "AT",
+    "CO",
+    "VS",
+    "RM",
+    "LI",
+    "ML",
+    "NB",
+    "BI",
+    "AR",
+    "LL",
+    "MA"
+   ],
+   "comunas": [
+    "Antofagasta",
+    "Arica",
+    "Buin",
+    "Calama",
+    "Chiguayante",
+    "Chillán",
+    "Colina",
+    "Concepción",
+    "Copiapó",
+    "Curicó",
+    "Estación Central",
+    "Hualpén",
+    "Huechuraba",
+    "Iquique",
+    "La Florida",
+    "La Serena",
+    "Las Condes",
+    "Lautaro",
+    "Machalí",
+    "Macul",
+    "Maipú",
+    "Osorno",
+    "Peñalolén",
+    "Providencia",
+    "Puente Alto",
+    "Puerto Montt",
+    "Punta Arenas",
+    "Quilicura",
+    "Quilpué",
+    "Recoleta",
+    "San Miguel",
+    "San Pedro de la Paz",
+    "Santiago",
+    "Talca",
+    "Temuco",
+    "Vitacura",
+    "Viña del Mar",
+    "Ñuñoa"
+   ]
+  },
+  {
+   "id": "bancochile-5cb0eec851da",
+   "banco": "bancochile",
+   "comercio": "China Wok",
+   "titulo": "30% dto. viernes presencial",
+   "descripcion": "Viernes China Wok . 30% dto. en compras presenciales. . Solicita tu dto. al momento de pagar con tus Tarjetas del Chile y presenta tu código descargado. . No acumulable con otras promociones. . Promoción válida hasta el 31 de diciembre de 2027. Para clientes que paguen en tiendas físicas con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards) y que presenten su cupón al momento de pagar. La entrega de los beneficios se realiza en el punto de venta y es de exclusiva responsabilidad de Degasa Holding SPA., no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni en la ul",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/china-wok",
+   "imagen": "https://assets.bancochile.cl/uploads/000/057/922/86321c54-65ed-49ef-b8bd-845753022241/original/logo_china.jpg",
+   "regiones": [
+    "CO",
+    "VS",
+    "RM",
+    "BI"
+   ],
+   "comunas": [
+    "Cerrillos",
+    "Concepción",
+    "Estación Central",
+    "Independencia",
+    "La Florida",
+    "Los Ángeles",
+    "Maipú",
+    "Providencia",
+    "Recoleta",
+    "San Antonio",
+    "San Bernardo",
+    "San Joaquín",
+    "Valparaíso",
     "Vitacura"
    ]
   },
@@ -40297,6 +39233,47 @@
    "comunas": [
     "Concepción"
    ]
+  },
+  {
+   "id": "bancochile-10aec42b442c",
+   "banco": "bancochile",
+   "comercio": "Zapatos.cl",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% dto con un tope de $50.000 en zapatos.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Excluye VANS. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/zapatos-cl-2",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/872/af23069a-4ca2-4b6f-a3ca-ab444d5782b9/original/logo-zapatos.jpg",
+   "regiones": [],
+   "comunas": []
   },
   {
    "id": "bancochile-2cfd01d4d4d1",
@@ -40890,93 +39867,6 @@
    ],
    "comunas": [
     "Las Condes"
-   ]
-  },
-  {
-   "id": "bancochile-1d3a0e7d8449",
-   "banco": "bancochile",
-   "comercio": "Starbucks",
-   "titulo": "30% dto. viernes presencial",
-   "descripcion": ". 30% dto. viernes en bebidas preparadas en barra en tiendas Starbucks . Solicita tu descuento al momento de pagar con tus Tarjetas de Débito o Crédito del Chile. . No válido en café en granos, alimentos y productos retail. . No acumulable con otras promociones. . Promoción válida hasta el 31 de diciembre de 2026. Beneficio es válido en locales que se encuentren en Chile, para clientes que paguen en tiendas Starbucks con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards). Descuento no aplica a extras agregados a las bebidas. No válido en aeropuerto. La entrega de los beneficio",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "cafeterias",
-   "dias": [
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/starbucks",
-   "imagen": "https://assets.bancochile.cl/uploads/000/097/273/11de5601-b93c-472f-8c17-ade7ffb01f6a/original/logo-web-Starbucks.jpg",
-   "regiones": [
-    "AN",
-    "CO",
-    "VS",
-    "RM",
-    "LI",
-    "ML",
-    "NB",
-    "BI",
-    "AR"
-   ],
-   "comunas": [
-    "Antofagasta",
-    "Cerrillos",
-    "Chillán",
-    "Colina",
-    "Concepción",
-    "Coquimbo",
-    "Curicó",
-    "Estación Central",
-    "Huechuraba",
-    "Independencia",
-    "La Florida",
-    "La Reina",
-    "La Serena",
-    "Las Condes",
-    "Lo Barnechea",
-    "Machalí",
-    "Maipú",
-    "Paine",
-    "Peñalolén",
-    "Providencia",
-    "Pudahuel",
-    "Puente Alto",
-    "Quilicura",
-    "Quillota",
-    "Quilpué",
-    "Rancagua",
-    "San Bernardo",
-    "San Joaquín",
-    "San Miguel",
-    "Santiago",
-    "Talca",
-    "Talcahuano",
-    "Temuco",
-    "Valparaíso",
-    "Vitacura",
-    "Viña del Mar",
-    "Ñuñoa"
    ]
   },
   {
@@ -41583,6 +40473,131 @@
    ]
   },
   {
+   "id": "bancochile-c1131a98f307",
+   "banco": "bancochile",
+   "comercio": "Cafetería Le Grand de La Fete",
+   "titulo": "20% dto. lunes",
+   "descripcion": "Una exclusiva cafetería con el cacao como protagonista. . . Solicita tu descuento e indica los 6 primeros dígitos de tu Tarjeta del Chile al momento de pagar. . Tope de descuento 20.000 por compra. . No acumulable con otras promociones. . Promoción válida hasta el 30 de junio de 2027. Hasta agotar stock de códigos disponibles. Condiciones de uso de los productos, vigencias y restricciones en duty‎.travel‎.cl. Gift Cards no son canjeables por dinero en efectivo ni acumulables con otras en una misma compra. El robo, pérdida o extravío es de responsabilidad exclusiva del portador. El canje de Dól",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "cafeterias",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Tope de descuento 20",
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cafeteria-le-grand-de-la-fete",
+   "imagen": "https://assets.bancochile.cl/uploads/000/083/190/f457f47e-c2c3-43f9-82b9-d805f3c0ae8c/original/logo-web-cafeterialafete.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Lo Barnechea"
+   ]
+  },
+  {
+   "id": "bancochile-197d9e5ac49e",
+   "banco": "bancochile",
+   "comercio": "Wendy´s",
+   "titulo": "30% dto. lunes en compras presenciales.",
+   "descripcion": "Lunes Wendy´s . 30% dto. lunes en compras presenciales. . Solicita tu dto. al momento de pagar con tus Tarjetas del Chile y presenta tu código descargado. . No acumulable con otras promociones. . Promoción no válida para autoservicio. . Promoción válida hasta el 31 de diciembre de 2027. Para clientes que paguen en tiendas físicas con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards) y que presenten su cupón al momento de pagar. La entrega de los beneficios se realiza en el punto de venta y es de exclusiva responsabilidad de Degasa Holding SPA., no cabiéndole a Banco de Chile ",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/wendy-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/057/925/d2c0342e-bcff-490d-b072-58b70fadad70/original/logo-web-wendys.jpg",
+   "regiones": [
+    "AP",
+    "TA",
+    "AN",
+    "AT",
+    "CO",
+    "VS",
+    "RM",
+    "ML",
+    "BI",
+    "AR",
+    "LL",
+    "MA"
+   ],
+   "comunas": [
+    "Antofagasta",
+    "Arica",
+    "Calama",
+    "Cerrillos",
+    "Concepción",
+    "Copiapó",
+    "Curicó",
+    "Estación Central",
+    "Huechuraba",
+    "Independencia",
+    "Iquique",
+    "La Cisterna",
+    "La Florida",
+    "La Reina",
+    "La Serena",
+    "Las Condes",
+    "Maipú",
+    "Osorno",
+    "Peñalolén",
+    "Providencia",
+    "Puente Alto",
+    "Punta Arenas",
+    "San Bernardo",
+    "San Miguel",
+    "Santiago",
+    "Temuco",
+    "Valparaíso",
+    "Vitacura",
+    "Viña del Mar"
+   ]
+  },
+  {
    "id": "bancochile-8fccb83cdadc",
    "banco": "bancochile",
    "comercio": "Zona Verde",
@@ -41629,6 +40644,49 @@
    ],
    "comunas": [
     "Providencia"
+   ]
+  },
+  {
+   "id": "bancochile-9a3a15c73c34",
+   "banco": "bancochile",
+   "comercio": "Donde Naresh",
+   "titulo": "20% dto. los martes.",
+   "descripcion": "Disfruta en Restaurante Donde Naresh exquisita gastronomía del sur de India. Haz tu reserva al telefóno 223498281 o a través del Instagram @donde_naresh_ . 20% de descuento los martes pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndol",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    1
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/donde-naresh",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/975/340a939c-d534-4044-ab74-edbf900035e6/original/logo_web_donde_naresh.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Santiago"
    ]
   },
   {
@@ -41720,6 +40778,53 @@
    ],
    "comunas": [
     "Maipú"
+   ]
+  },
+  {
+   "id": "bancochile-581b0387d78e",
+   "banco": "bancochile",
+   "comercio": "El Nuevo Arriero",
+   "titulo": "20% dto. lunes a viernes horario almuerzo",
+   "descripcion": "Desde 1989 conocido por sus exquisitas parrilladas y auténticos platos peruanos, este lugar ofrece un ambiente cálido y familiar en Iquique. Cada plato está preparado con ingredientes frescos, resaltando sabores tradicionales. Es perfecto para disfrutar en familia o con amigos, donde la calidad y tradición se unen en cada comida. . Descuento valido en horario de almuerzo: 13:00 A 16:00 HORAS. . 20% dto de martes a domingo pagando con tus Tarjetas del Chile. . No acumulable con otras promociones, menús ni happy hour. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que p",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/el-nuevo-arriero",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/389/bdd3af4d-158c-4ba0-90ee-2a1e9cd7c157/original/logo-web-Nuevo-Arriero.jpg",
+   "regiones": [
+    "TA"
+   ],
+   "comunas": [
+    "Iquique"
    ]
   },
   {
@@ -41853,6 +40958,137 @@
    "comunas": []
   },
   {
+   "id": "bancochile-9817ecaa9669",
+   "banco": "bancochile",
+   "comercio": "Don Talo",
+   "titulo": "30% dto todos los martes y miércoles.",
+   "descripcion": "Somos un negocio familiar, que nació en septiembre del 2002, partiendo con parrilladas y carnes en Baquedano. Gracias a la buena aprobación de nuestro público penquista, el año 2007 inauguramos nuestro local de San Pedro, incorporando a la carta, pescados y mariscos. . Ahora, ofrecemos una amplia carta, cortes a la parrilla con una selección de carne de los mejores criaderos, y además de pescados y mariscos de la zona, posicionándose como una de las mejores y más conocidas parrilladas del Gran Concepción. . . 30% dto los días martes y miércoles pagando con tus Tarjetas del Chile. . No acumulab",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    1,
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/don-talo",
+   "imagen": "https://assets.bancochile.cl/uploads/000/055/700/daf00dca-5ec0-4d7a-939a-bc28519dbb62/original/logo-web-Don-Talo.jpg",
+   "regiones": [
+    "BI"
+   ],
+   "comunas": [
+    "Concepción",
+    "San Pedro de la Paz"
+   ]
+  },
+  {
+   "id": "bancochile-d90fbf4cafdc",
+   "banco": "bancochile",
+   "comercio": "Don Pedro",
+   "titulo": "20% dto. todos los miércoles",
+   "descripcion": "Restaurant Don Pedro te invita a disfrutar de una exquisita cena con ingredientes tradicionales típicos chilenos. Además, encontrarás platos de todos los gustos, ya que, junto con nuestras variadas carnes, tenemos pescados y distintos tipos de pastas. Te invitamos a sentir los más exquisitos sabores, entregados por los vinos más finos de Chile, o, simplemente, a que vengas a compartir un trago acompañado de una excelente música ambiental. . . 20% dto los días miércoles pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 30 de",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/don-pedro-restaurant",
+   "imagen": "https://assets.bancochile.cl/uploads/000/056/239/2dca5a51-5b3e-4228-af14-87aa1348afef/original/logo-web-Don-Pedro.jpg",
+   "regiones": [
+    "AR"
+   ],
+   "comunas": [
+    "Temuco"
+   ]
+  },
+  {
+   "id": "bancochile-4bdfaf0ff671",
+   "banco": "bancochile",
+   "comercio": "Caipulli Riomar",
+   "titulo": "20% dto. todos los miércoles",
+   "descripcion": "Riomar es un restaurante ubicado en Caipulli, Ancud, que ofrece una experiencia gastronómica única al fusionar la cocina peruana con un impresionante paisaje natural. Situado frente al río Pudeto, el restaurante cuenta con terrazas con vista al río y amplias áreas verdes. . Su menú incluye platos como ceviches frescos y lomo saltado, todos preparados con ingredientes de calidad y el toque especial de la cocina peruana. Riomar es ideal para almuerzos relajados, cenas especiales o simplemente disfrutar de un pisco sour con una vista espectacular. Es una parada obligatoria en Ancud para quienes b",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/caipulli-riomar",
+   "imagen": "https://assets.bancochile.cl/uploads/000/057/724/0dc2964d-fa56-47d0-8312-cb17e7ea2ba6/original/logo-web-Caipulli-Riomar.jpg",
+   "regiones": [
+    "LL"
+   ],
+   "comunas": [
+    "Ancud"
+   ]
+  },
+  {
    "id": "bancochile-ace9d40ce173",
    "banco": "bancochile",
    "comercio": "Bar 21",
@@ -41944,6 +41180,52 @@
    ]
   },
   {
+   "id": "bancochile-dd8b7e02826c",
+   "banco": "bancochile",
+   "comercio": "BURGER BAR",
+   "titulo": "20% dto. lunes a miércoles",
+   "descripcion": "BURGER BAR . 20% de descuento los lunes, martes y miércoles pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni la ulterior atención que ello demande. Infórmese sobre la garantía est",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/burger-bar",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/760/a69390ca-099b-4901-ba44-8f6c14b79fc1/original/logo-web-burguerbar.jpg",
+   "regiones": [
+    "BI"
+   ],
+   "comunas": [
+    "Concepción",
+    "San Pedro de la Paz"
+   ]
+  },
+  {
    "id": "bancochile-b265616bef8b",
    "banco": "bancochile",
    "comercio": "Alebrijes",
@@ -41985,6 +41267,53 @@
    ],
    "comunas": [
     "Iquique"
+   ]
+  },
+  {
+   "id": "bancochile-b11acb5a79c6",
+   "banco": "bancochile",
+   "comercio": "Club 2D",
+   "titulo": "20% dto. lunes a viernes",
+   "descripcion": "Para momentos especiales, lugares especiales. Frente al Casino de Viña una experiencia en 2 Dimensiones. . 20% de descuento de lunes a viernes pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/club-2d",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/764/4cd88a2a-5c05-4fd5-b0f4-5efbecc2898a/original/logo-web-Club-2D.jpg",
+   "regiones": [
+    "VS"
+   ],
+   "comunas": [
+    "Viña del Mar"
    ]
   },
   {
@@ -42033,6 +41362,51 @@
    ]
   },
   {
+   "id": "bancochile-c1a8d3c513ce",
+   "banco": "bancochile",
+   "comercio": "Club de San Miguel",
+   "titulo": "20% dto. lunes a miércoles",
+   "descripcion": "Club de San Miguel es un Restaurant que ofrece una variada oferta gastronómica y de sabrosos cocktails junto al mejor ambiente; te invitamos a degustar nuestras propuestas de autor que sorprenderán a tu paladar. . 20% dto los lunes, martes y miércoles pagando con tus tarjetas del Chile. . No acumulable con otras promociones, menú ni happy hour. . Descuento exclusivo para consumo en terraza. No aplica a Stand up. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al mom",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/club-de-san-miguel",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/609/7a946109-65a5-4f9c-8a8c-6ef83d5e1b3e/original/logo-web-Club-de-San-Miguel.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "San Miguel"
+   ]
+  },
+  {
    "id": "bancochile-76f1c9022f8b",
    "banco": "bancochile",
    "comercio": "B-BAR",
@@ -42074,6 +41448,95 @@
    ],
    "comunas": [
     "Maipú"
+   ]
+  },
+  {
+   "id": "bancochile-4758a04ba84d",
+   "banco": "bancochile",
+   "comercio": "Boru Gohan",
+   "titulo": "20% dto. todos los días en delivery",
+   "descripcion": "Gohans and Bowls: tu destino para gohans deliciosos y convenientes. Ofrecemos una variedad de sabrosos platos basados en arroz gohan. Desde clásicos hasta creaciones únicas, disfruta de auténtica comida japonesa sin salir de casa. ¡Una experiencia culinaria increíble a solo un pedido de distancia! . 20% dto todos los días en delivery pagando con tus tarjetas del Chile. . Para compras online ingresa los 6 primeros dígitos de tus Tarjetas del Chile como cupón de descuento . No acumulable con otras promociones. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen co",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/boru-gohan",
+   "imagen": "https://assets.bancochile.cl/uploads/000/042/632/ec5b27f2-1818-487e-a0ce-f4ed8bb30bc1/original/logo-web-BORU-GOHAN.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-c501815c3390",
+   "banco": "bancochile",
+   "comercio": "EL ARABITO",
+   "titulo": "30% dto. miércoles y jueves",
+   "descripcion": "Restaurant de comida Arabe. Especialistas en Rellenos, Shawarmas y Dulces Árabes. . 30% dto miércoles y jueves pagando con tus tarjetas del Chile. . No acumulable con otras ofertas, menú y/o promociones. . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar en forma presencial. No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni la ulterior atenció",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    2,
+    3
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/el-arabito",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/664/0ff18fc7-7aff-46ee-a314-8e080ba0d99e/original/logo-web-ARABITO.jpg",
+   "regiones": [
+    "AR"
+   ],
+   "comunas": [
+    "Temuco"
    ]
   },
   {
@@ -44490,6 +43953,134 @@
    ]
   },
   {
+   "id": "bancochile-1d3a0e7d8449",
+   "banco": "bancochile",
+   "comercio": "Starbucks",
+   "titulo": "30% dto. viernes presencial",
+   "descripcion": ". 30% dto. viernes en bebidas preparadas en barra en tiendas Starbucks . Solicita tu descuento al momento de pagar con tus Tarjetas de Débito o Crédito del Chile. . No válido en café en granos, alimentos y productos retail. . No acumulable con otras promociones. . Promoción válida hasta el 28 de febrero de 2027. Beneficio es válido en locales que se encuentren en Chile, para clientes que paguen en tiendas Starbucks con Tarjetas de Débito o Crédito Banco de Chile (incluye Banco Edwards). Descuento no aplica a extras agregados a las bebidas. No válido en aeropuerto. La entrega de los beneficios ",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "cafeterias",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-02-28",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/starbucks",
+   "imagen": "https://assets.bancochile.cl/uploads/000/097/273/11de5601-b93c-472f-8c17-ade7ffb01f6a/original/logo-web-Starbucks.jpg",
+   "regiones": [
+    "AN",
+    "CO",
+    "VS",
+    "RM",
+    "LI",
+    "ML",
+    "NB",
+    "BI",
+    "AR"
+   ],
+   "comunas": [
+    "Antofagasta",
+    "Cerrillos",
+    "Chillán",
+    "Colina",
+    "Concepción",
+    "Coquimbo",
+    "Curicó",
+    "Estación Central",
+    "Huechuraba",
+    "Independencia",
+    "La Florida",
+    "La Reina",
+    "La Serena",
+    "Las Condes",
+    "Lo Barnechea",
+    "Machalí",
+    "Maipú",
+    "Paine",
+    "Peñalolén",
+    "Providencia",
+    "Pudahuel",
+    "Puente Alto",
+    "Quilicura",
+    "Quillota",
+    "Quilpué",
+    "Rancagua",
+    "San Bernardo",
+    "San Joaquín",
+    "San Miguel",
+    "Santiago",
+    "Talca",
+    "Talcahuano",
+    "Temuco",
+    "Valparaíso",
+    "Vitacura",
+    "Viña del Mar",
+    "Ñuñoa"
+   ]
+  },
+  {
+   "id": "bancochile-acec8b691213",
+   "banco": "bancochile",
+   "comercio": "7Veinte",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% dto con un tope de $50.000 en 7veinte.cl . . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Excluye VANS. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a ",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/7veinte-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/433/55347e78-3f3a-4754-bd9d-63956ac32a06/original/logo-web-7VEINTE.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "bancochile-f02c3a3a696b",
    "banco": "bancochile",
    "comercio": "ASH",
@@ -44645,6 +44236,49 @@
    ]
   },
   {
+   "id": "bancochile-a64515b68b8b",
+   "banco": "bancochile",
+   "comercio": "Eshopex",
+   "titulo": "20% dto. todos los días online",
+   "descripcion": "Eshopex, 20% dto. en flete internacional. . Promoción válida hasta el 31 de diciembre de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento de pagar a través de Puntoticket.cl y seleccionen el dcto Banco de Chile. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile responsabilidad alguna en ello, ni la ulterior atención que ello demande.",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/beneficios-eshopex",
+   "imagen": "https://assets.bancochile.cl/uploads/000/058/814/7dfd4430-5e91-4712-a0f0-13be0ae9f6d1/original/logo-web-ESHOPEX.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "bancochile-b97ddda66223",
    "banco": "bancochile",
    "comercio": "Blokids",
@@ -44756,6 +44390,47 @@
    ]
   },
   {
+   "id": "bancochile-2f2a1d7832e2",
+   "banco": "bancochile",
+   "comercio": "Bsoul",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en bsoul.com . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de ",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bsoul-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/992/55541b15-4ced-494c-b84a-5c85d3c9cb78/original/logo-Bsoul.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "bancochile-ac6900e265c4",
    "banco": "bancochile",
    "comercio": "Calcetines Bacanes",
@@ -44797,6 +44472,47 @@
    "vigencia_hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/calcetines-bacanes",
    "imagen": "https://assets.bancochile.cl/uploads/000/042/689/6329a2f1-cf56-43fe-a6bb-b7b04e87a001/original/logo-web-Calcetines-Bacanes.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-2be9318ddacc",
+   "banco": "bancochile",
+   "comercio": "Calpany",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% dto con un tope de $50.000 en calpany.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de Chile ",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/calpany-20",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/429/65190e81-3bb0-42f1-b7a7-8113654813ac/original/logo-web-calpany.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -44850,6 +44566,88 @@
    "comunas": [
     "Providencia"
    ]
+  },
+  {
+   "id": "bancochile-40c2ec00dd2e",
+   "banco": "bancochile",
+   "comercio": "Columbia",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% dto con un tope de $50.000 en columbiachile.cl . . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus Tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banco de ",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/columbia-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/041/636/fba2996a-0307-4e7f-9ca4-0fdd833abfc7/original/logo-web-columbia.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-bb8c75bb9c73",
+   "banco": "bancochile",
+   "comercio": "CAT",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en shopcaterpillar.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a ",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/cat-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/435/491be80f-a1c9-4284-b860-1ddf6aadb5ab/original/logo-web-CAT.jpg",
+   "regiones": [],
+   "comunas": []
   },
   {
    "id": "bancochile-6ba40a27ad9c",
@@ -45131,6 +44929,88 @@
    "vigencia_hasta": "2027-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/head",
    "imagen": "https://assets.bancochile.cl/uploads/000/096/083/2b900863-62d1-4c23-91fe-dd3c294b5a4c/original/logo-web-HEAD.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-e17e6a0895ad",
+   "banco": "bancochile",
+   "comercio": "Hush Puppies",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en hushpuppies.cl . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a Banc",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/027/439/24674c00-148d-43ad-b811-5fa67aab90b4/original/logo-web-HUSH-PUPPIES-v2.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-82fd227c05a1",
+   "banco": "bancochile",
+   "comercio": "Hush Puppies Kids",
+   "titulo": "20% dto. miércoles, jueves y viernes en compra online",
+   "descripcion": "Obtén 20% de descuento con un tope de $50.000 en hushpuppieskids.cl . Descarga tu código de descuento e ingresalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exclusiva responsabilidad del comercio no cabiéndole a ",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $50.000",
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/hush-puppies-kids-online",
+   "imagen": "https://assets.bancochile.cl/uploads/000/026/697/25816de8-ddfe-4e5c-9bc3-7c9323181b46/original/logo-web-HUSH-PUPPIES-KIDS.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -45960,47 +45840,6 @@
    ]
   },
   {
-   "id": "bancochile-ac48e6ea5e08",
-   "banco": "bancochile",
-   "comercio": "Adidas",
-   "titulo": "30% dto. adicional miércoles a viernes en adidas.cl/alianza",
-   "descripcion": "Corre por este beneficio único, miércoles a viernes con tus Tarjetas del Chile.. . 30% dto. adicional miércoles a viernes en adidas.cl/alianza. . ¿Cómo obtener tu descuento? . Descarga tu código de descuento en bancochile.cl o App Mi Banco. . Ingresa el código al momento de finalizar la compra en adidas.cl/alianza . Máximo 2 descargas de cupón diarias por cliente. . Descuento no aplica para valor del despacho. . Revisa cobertura de despacho en adidas.cl . Beneficio excluye eventos masivos como Cyber y Black Friday. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida ha",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "vestuario",
-   "dias": [
-    2,
-    3,
-    4
-   ],
-   "tarjetas": [
-    "Visa Infinite crédito",
-    "Visa Signature crédito",
-    "Visa Platinum crédito",
-    "Visa FAN crédito",
-    "Mastercard Black crédito",
-    "Mastercard Platinum crédito",
-    "Visa Infinite débito",
-    "Visa Signature débito",
-    "Visa débito Banco de Chile",
-    "Visa Cuenta FAN débito",
-    "Visa Gold crédito",
-    "Mastercard Dorada crédito"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/adidas-dto",
-   "imagen": "https://assets.bancochile.cl/uploads/000/047/148/d43f8b1b-d493-4266-94d9-cd6c6ec82bd6/original/logo-web.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "bancochile-d096849bec1b",
    "banco": "bancochile",
    "comercio": "PedidosYA",
@@ -46136,6 +45975,32 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/rappi-dto-mcdonalds",
    "imagen": "https://assets.bancochile.cl/uploads/000/040/218/29565290-7ce1-488d-9337-682ee6a63047/original/logo-web-rappi.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-33e535231884",
+   "banco": "bancochile",
+   "comercio": "El nuevo iPhone 18 Pro",
+   "titulo": "Puede ser tuyo con el programa iPhone for life",
+   "descripcion": "Renueva, ahorra, repite . Cambia tu iPhone cada 2 años y ahorra hasta un 30% del costo total de tu iPhone . Entrega tu iPhone en óptimas condiciones en parte de pago. . ¡Desde los 24 meses podrás volver a renovarlo! . Desde $40.278 al mes sin interés. . CAE de 0,52%, Calculado por un monto referencial de compra de $1.449.990 en 36 cuotas. Costo Total del Crédito: $1.461.590. Operación afecta a impuesto al crédito. . Recuerda: . Exclusivo en www.maconline.com pagando con tus Tarjetas de Crédito de Banco de Chile. . Los modelos de iPhone que podrás suscribir al programa iPhone for Life son: iPh",
+   "codigos": [],
+   "pct": 52,
+   "rubro": "otros",
+   "dias": [],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/iphone-for-life",
+   "imagen": "https://assets.bancochile.cl/uploads/000/089/028/c56deb34-f00e-4b62-b49f-969bb381d07e/original/logoapple.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -46342,6 +46207,55 @@
    ],
    "comunas": [
     "Temuco"
+   ]
+  },
+  {
+   "id": "bancochile-298745a2dd30",
+   "banco": "bancochile",
+   "comercio": "Bioparque Buinzoo",
+   "titulo": "20% dto. todos los días en entradas presencial y online.",
+   "descripcion": "Bioparque Buinzoo es el principal Bioparque de Sudamérica. Cuenta con más de 2.500 animales de 250 especies, sumado a diversas experiencias educativas que lo hacen ser el mayor centro de eduentretención del país. Tiene los más altos estándares de seguridad, bienestar animal, educación y sostenibilidad del continente. . Esto ha permitido que Buinzoo sea acreedor de diversas certificaciones como ALPZA y Sistema B, entre otras. Anualmente recibe más de 1.000.000 de visitantes que validan su compromiso con la conservación y destacan a este lugar como un referente continental. . . 20% dto. en entra",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "entretencion",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-20",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/bioparque-buinzoo",
+   "imagen": "https://assets.bancochile.cl/uploads/000/075/251/821e1884-44c7-4dc8-9cb9-5dccd99033ab/original/logo-web-buinzoo.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Buin"
    ]
   },
   {
@@ -46896,7 +46810,7 @@
    "banco": "bancochile",
    "comercio": "Farmacias Cruz Verde",
    "titulo": "Hasta 40% dto. lunes presencial y online",
-   "descripcion": ". 25% dto. en medicamentos y vitaminas todos los lunes. . Todos los lunes de diciembre adicionalmente tienes: . Hasta 40% dto. en Anticonceptivos, Menopausia, Obesidad y suplementos en productos seleccionados. . Hasta 30% dto. en Veterinaria en productos seleccionados. . Beneficio válido para clientes inscritos en Club Cruz Verde. Puedes inscríbete en cruzverde.cl , App Cruz Verde o en cajas. . Válido para compra presencial, en cruzverde.cl y App Cruz Verde. El descuento se verá reflejado directamente al momento de pagar con tus Tarjetas de Chile. . No acumulable con otras promociones. . Descu",
+   "descripcion": ". 25% dto. en medicamentos y vitaminas todos los lunes. . Todos los lunes de enero adicionalmente tienes: . Hasta 40% dto. en Anticonceptivos, Menopausia, Obesidad y suplementos en productos seleccionados. . Hasta 25% dto. en Veterinaria en productos seleccionados. . 45% dto. en Diabetes, colesterol, tiroides y gota en productos seleccionados. . Beneficio válido para clientes inscritos en Club Cruz Verde. Puedes inscríbete en cruzverde.cl , App Cruz Verde o en cajas. . Válido para compra presencial, en cruzverde.cl y App Cruz Verde. El descuento se verá reflejado directamente al momento de pag",
    "codigos": [],
    "pct": 40,
    "rubro": "farmacias",
@@ -47250,7 +47164,7 @@
    "banco": "bancochile",
    "comercio": "Azaleia",
    "titulo": "20% dto. miércoles, jueves y viernes en compra online",
-   "descripcion": "Descarga de códigos no se encuentra disponible por Cyber. . Obtén 20% de descuento con un tope de $50.000 en azaleia.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de diciembre de 2026. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es",
+   "descripcion": "Descarga de códigos no se encuentra disponible por Cyber. . Obtén 20% de descuento con un tope de $50.000 en azaleia.cl . Descarga tu código de descuento e ingrésalo como cupón de descuento al momento de pagar con tus tarjetas del Banco. . No acumulable con otras promociones. . Descuento no aplica para compras con factura y en cambios. . Promoción válida hasta el 31 de enero 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Edwards y que soliciten el descuento al momento de pagar en compra online . No acumulable con otras promociones. Descuento es de exc",
    "codigos": [],
    "pct": 20,
    "rubro": "vestuario",
@@ -47280,7 +47194,7 @@
    "tope": "tope de $50.000",
    "modalidad": "Online",
    "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-01-31",
    "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/azaleia-online",
    "imagen": "https://assets.bancochile.cl/uploads/000/125/634/279984a5-bdcd-45aa-82fb-fbcc5aa94bd0/original/logo-web-Azaleia-v2.jpg",
    "regiones": [],
@@ -48297,6 +48211,47 @@
    "comunas": [
     "Concepción"
    ]
+  },
+  {
+   "id": "bancochile-ac48e6ea5e08",
+   "banco": "bancochile",
+   "comercio": "Adidas",
+   "titulo": "30% dto. adicional miércoles a viernes en adidas.cl/alianza",
+   "descripcion": "Corre por este beneficio único, miércoles a viernes con tus Tarjetas del Chile.. . 30% dto. adicional miércoles a viernes en adidas.cl/alianza. . ¿Cómo obtener tu descuento? . Descarga tu código de descuento en bancochile.cl o App Mi Banco. . Ingresa el código al momento de finalizar la compra en adidas.cl/alianza . Máximo 2 descargas de cupón diarias por cliente. . Descuento no aplica para valor del despacho. . Revisa cobertura de despacho en adidas.cl . Beneficio excluye eventos masivos como Cyber y Black Friday. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida ha",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "vestuario",
+   "dias": [
+    2,
+    3,
+    4
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/adidas-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/047/148/d43f8b1b-d493-4266-94d9-cd6c6ec82bd6/original/logo-web.jpg",
+   "regiones": [],
+   "comunas": []
   },
   {
    "id": "bancochile-b6b2e33b71f6",
@@ -49494,6 +49449,140 @@
    "comunas": [
     "Concón"
    ]
+  },
+  {
+   "id": "bancochile-221d8cdce8af",
+   "banco": "bancochile",
+   "comercio": "Zúlu",
+   "titulo": "30% dto. jueves y domingo presencial",
+   "descripcion": "Zúlu Kitchen & Bar ofrece una propuesta gastronómica para compartir, con una variada carta que incluye pescados, mariscos y carnes, acompañada de coctelería de autor. Su ambiente tropical en pleno Vitacura es ideal para almorzar, disfrutar y celebrar distintas ocasiones. . . 30% dto. jueves y domingo en compra presencial. . Solicita tu descuento al momento de pagar. . No acumulable con otras promociones. . Descuento exclusivo pagando con tus Tarjetas del Chile. . Promoción válida hasta el 1 de enero de 2028. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile y Banco Ed",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "restaurantes",
+   "dias": [
+    3,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2028-01-01",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/zulu",
+   "imagen": "https://assets.bancochile.cl/uploads/000/127/181/1a75d9fd-368c-4038-a604-b1c31c497bac/original/logo-web-Zu_lu.jpg",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": [
+    "Vitacura"
+   ]
+  },
+  {
+   "id": "bancochile-adc65fa3dc53",
+   "banco": "bancochile",
+   "comercio": "ESTACIONAMIENTO AUTOPARK",
+   "titulo": "15% dto. todos los días online",
+   "descripcion": "Servicio de estacionamientos techados y traslados para clientes que requieren viajar desde el Aeropuerto Arturo Merino Benítez (SCL) Atención 24 horas. . . 15% dto en reservas de 3 o más días de duración (49 o más horas) . No acumulable con otras promociones. . Para acceder al beneficio ingresa los 6 primeros dígitos de tus Tarjetas del Chile como cupón de descuento al momento de reservar en www.autopark.cl . Promoción válida hasta el 30 de junio de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile (incluye Banco Edwards) y que soliciten el descuento al momento ",
+   "codigos": [],
+   "pct": 15,
+   "rubro": "viajes",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-06-30",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/estacionamiento-autopark",
+   "imagen": "https://assets.bancochile.cl/uploads/000/035/623/59b16ab9-8d09-4ee0-9e2c-93b4db91b82c/original/logo-web-autopark.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "bancochile-618257625ab4",
+   "banco": "bancochile",
+   "comercio": "Farmex",
+   "titulo": "Hasta 15% dto. todos los días online",
+   "descripcion": ". 15% dto. en vitaminas, minerales y suplementos ingresando el código CHILE15 como cupón de dto. . 10% dto. en toda la web ingresando el código CHILE10 como cupón de dto. . No acumulable con otras promociones. . Beneficio exclusivo en compra online en farmex.cl . Beneficio exclusivo pagando con tus Tarjetas del Chile. . Descuento no aplica en el valor del despacho. . Promoción válida hasta el 31 de diciembre de 2027. Exclusivo para clientes que paguen con Tarjetas emitidas por Banco de Chile, Banco Edwards y que soliciten el descuento al momento de pagar en compra online o presencial. No acumu",
+   "codigos": [
+    "CHILE15",
+    "CHILE10"
+   ],
+   "pct": 15,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Visa Infinite crédito",
+    "Visa Signature crédito",
+    "Visa Platinum crédito",
+    "Visa FAN crédito",
+    "Mastercard Black crédito",
+    "Mastercard Platinum crédito",
+    "Visa Infinite débito",
+    "Visa Signature débito",
+    "Visa débito Banco de Chile",
+    "Visa Cuenta FAN débito",
+    "Visa Gold crédito",
+    "Mastercard Dorada crédito"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-12-31",
+   "url": "https://sitiospublicos.bancochile.cl/personas/beneficios/detalle/farmex-dto",
+   "imagen": "https://assets.bancochile.cl/uploads/000/058/121/ceb3838e-0da8-484b-a7fe-3d4c93e4057b/original/Logo.jpg",
+   "regiones": [],
+   "comunas": []
   },
   {
    "id": "bci-5deffe0175cd",
@@ -51030,6 +51119,39 @@
    "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Lipigas_f1dae504_16-59_1.png",
    "regiones": [],
    "comunas": []
+  },
+  {
+   "id": "bci-191a92bf63c0",
+   "banco": "bci",
+   "comercio": "Hotel Antofagasta",
+   "titulo": "Viernes - Antofagasta Todos los viernes",
+   "descripcion": "Exclusivo con tus tarjetas de crédito o débito Bci. 20% de descuento con tope de $40.000 por cliente al día. Para hacer efectivo el descuento Bci, debes solicitarlo en el restaurante antes de realizar la compra. Descuento no aplica sobre el costo de propina. No acumulable con otras promociones y/o descuentos. Se excluyen de este beneficio Tarjetas de Crédito Corporate, tarjetas emitidas por filiales y sociedades de apoyo al giro de Bci, como Tarjeta Líder Bci.",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "restaurantes",
+   "dias": [
+    4
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Bci",
+    "Tarjetas de Débito Bci"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "tope de $40.000",
+   "modalidad": "Presencial",
+   "vigencia_desde": "206-12-31",
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://www.bci.cl/beneficios/beneficios-bci/detalle/viernes-antofagasta-sejbwfp",
+   "imagen": "https://www.bciplus.cl/storages/loyalty/campaigns-images/Hotel-Antofagasta_35f68072_12-21_1.png",
+   "regiones": [
+    "AN"
+   ],
+   "comunas": [
+    "Antofagasta"
+   ]
   },
   {
    "id": "bci-9c00afd18d5f",
@@ -59159,8 +59281,8 @@
    ],
    "tope": null,
    "modalidad": "Online",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/KIDZANIA3SPOT261785248792.jpg",
    "regiones": [],
@@ -59192,7 +59314,7 @@
    "tope": "Tope de descuento es de $50.000 por cliente titular",
    "modalidad": "Online",
    "vigencia_desde": null,
-   "vigencia_hasta": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/KIDZANIASPOT261778101421.jpg",
    "regiones": [],
@@ -59203,7 +59325,7 @@
    "banco": "scotiabank",
    "comercio": "Cabify",
    "titulo": "30% Dcto. en Cabify — Todos los días",
-   "descripcion": "Disfruta un 30% de descuento en servicio de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días de diciembre 2026. Descuento se hará efectivo ingresando como código de descuento SCOTIARW12 a través de la App Cabify. Tope de descuento es de $7.000 por cliente titular. Válido únicamente para la categoría Van exclusiva y Cabify Airport. Aplica en servicios de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días de noviembre 2026. No es acumulable con otras promociones. Beneficio disponible para 2 usos mensuales por cliente tit",
+   "descripcion": "Disfruta un 30% de descuento en servicio de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días hasta el 31 de enero 2027. Descuento se hará efectivo ingresando como código de descuento SCOTIARW12 a través de la App Cabify. Tope de descuento es de $7.000 por cliente titular. Válido únicamente para la categoría Van exclusiva y Cabify Airport. Aplica en servicios de traslado de pasajeros desde y/o hacia aeropuerto en Región Metropolitana todos los días de noviembre 2026. No es acumulable con otras promociones. Beneficio disponible para 2 usos mensuales por cli",
    "codigos": [
     "SCOTIARW12"
    ],
@@ -59226,24 +59348,24 @@
    ],
    "tope": "Tope de descuento es de $7.000 por cliente titular",
    "modalidad": null,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CABIFY3SPOT261778103592.jpg",
    "regiones": [],
    "comunas": []
   },
   {
-   "id": "scotiabank-fd012d74a73c",
+   "id": "scotiabank-e1df959f110d",
    "banco": "scotiabank",
-   "comercio": "Gasco",
-   "titulo": "40% Dcto. en Gasco — Todos los viernes",
-   "descripcion": "Disfruta de un 40% de descuento todos los viernes de diciembre de 2026 en Gasco . Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Las cargas no son acumulativas, se debe seleccionar solo una opción. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Tope de descuento $30.000 por cliente titular. Máximo 1 uso de cupón por cliente.",
+   "comercio": "Maitencillo Surf Camp",
+   "titulo": "20% Dcto. en Maitencillo Surf Camp — Todos los martes",
+   "descripcion": "Nuevo Beneficio . ¡Disfruta del verano con Scotiabank! . Obtén un 20% de descuento todos los martes en clases de surf, arriendo de equipos y reposeras en Maitencillo Surf Camp, pagando con tus Tarjetas Scotiabank. Accede al beneficio mostrando y pagando en caja con Tarjeta de Crédito y/o Débito Scotiabank. Promoción válida para clases de surf, arriendo de equipos y arriendo de reposeras. Tope descuento de $50.000 por cliente titular. No acumulable con otras promociones y/o descuentos. Dirección: @maitencillosurfcamp .",
    "codigos": [],
-   "pct": 40,
+   "pct": 20,
    "rubro": "otros",
    "dias": [
-    4
+    1
    ],
    "tarjetas": [
     "Tarjetas de Crédito Scotiabank",
@@ -59253,12 +59375,12 @@
     "credito",
     "debito"
    ],
-   "tope": "Tope de descuento $30.000 por cliente titular",
-   "modalidad": null,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "tope": "Tope descuento de $50.000 por cliente titular",
+   "modalidad": "Presencial",
+   "vigencia_desde": null,
+   "vigencia_hasta": null,
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/SURFCAMP (1)1797861099.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -59293,23 +59415,23 @@
    "tope": null,
    "modalidad": "Online",
    "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_hasta": "2027-03-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CONSTRUYENDOMOV1796059125.jpg",
    "regiones": [],
    "comunas": []
   },
   {
-   "id": "scotiabank-e1df959f110d",
+   "id": "scotiabank-fd012d74a73c",
    "banco": "scotiabank",
-   "comercio": "Maitencillo Surf Camp",
-   "titulo": "20% Dcto. en Maitencillo Surf Camp — Todos los martes",
-   "descripcion": "Nuevo Beneficio . ¡Disfruta del verano con Scotiabank! . Obtén un 20% de descuento todos los martes en clases de surf, arriendo de equipos y reposeras en Maitencillo Surf Camp, pagando con tus Tarjetas Scotiabank. Accede al beneficio mostrando y pagando en caja con Tarjeta de Crédito y/o Débito Scotiabank. Promoción válida para clases de surf, arriendo de equipos y arriendo de reposeras. Tope descuento de $50.000 por cliente titular. No acumulable con otras promociones y/o descuentos. Dirección: @maitencillosurfcamp .",
+   "comercio": "Gasco",
+   "titulo": "40% Dcto. en Gasco — Todos los viernes",
+   "descripcion": "Disfruta de un 40% de descuento todos los viernes hasta el 31 de enero de 2027 en Gasco . Accede a un 40% Dcto. en Gasco válido para compras en carga de gas de 5, 11, 15 y 45 KG a través de la App Gasco. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Las cargas no son acumulativas, se debe seleccionar solo una opción. El descuento se hará efectivo al momento del pago enrolando tu Tarjeta Scotiabank a través de OneClick dentro de la App Gasco. Tope de descuento $30.000 por cliente titular. Máximo 1 uso de cupón por ",
    "codigos": [],
-   "pct": 20,
+   "pct": 40,
    "rubro": "otros",
    "dias": [
-    1
+    4
    ],
    "tarjetas": [
     "Tarjetas de Crédito Scotiabank",
@@ -59319,47 +59441,12 @@
     "credito",
     "debito"
    ],
-   "tope": "Tope descuento de $50.000 por cliente titular",
-   "modalidad": "Presencial",
+   "tope": "Tope de descuento $30.000 por cliente titular",
+   "modalidad": null,
    "vigencia_desde": null,
-   "vigencia_hasta": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/SURFCAMP (1)1797861099.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "scotiabank-8172bec9f67b",
-   "banco": "scotiabank",
-   "comercio": "OKAMI",
-   "titulo": "25% Dcto. en OKAMI — Todos los días",
-   "descripcion": "¡Nuevo beneficio! . Disfruta de un 25% de descuento en toda la línea de productos de skincare y haircare comprando únicamente en www.okamiskincare.com . Descuento se hará efectivo ingresando como código de descuento los 6 primeros dígitos de tu Tarjeta Scotiabank a través de www.okamiskincare.com. Descuento de uso personal e intransferible. Excluye rituales, pack, set, etc. Los descuentos no son acumulables ni combinables con otras ofertas, promociones, códigos, bonos de descuento, cupones ni promociones. No aplica costo de despacho. Dirección: A través de www.okamiskincare.com .",
-   "codigos": [],
-   "pct": 25,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjetas de Crédito Scotiabank",
-    "Tarjeta de Débito Scotiabank"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/OKAMI1791893859.jpg",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/GASCOSPOT261792619817.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -59393,8 +59480,8 @@
    ],
    "tope": null,
    "modalidad": "Online",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/CASANATIVASPOT261792684642.jpg",
    "regiones": [],
@@ -59428,8 +59515,8 @@
    ],
    "tope": "Tope de descuento de $150.000 por compra",
    "modalidad": "Presencial",
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PLANTMESPOT261792684760.jpg",
    "regiones": [
@@ -59469,8 +59556,8 @@
    ],
    "tope": null,
    "modalidad": null,
-   "vigencia_desde": "2026-12-01",
-   "vigencia_hasta": "2026-12-31",
+   "vigencia_desde": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/PAQUINSPOT261792686264.jpg",
    "regiones": [
@@ -59479,6 +59566,41 @@
    "comunas": [
     "Las Condes"
    ]
+  },
+  {
+   "id": "scotiabank-8172bec9f67b",
+   "banco": "scotiabank",
+   "comercio": "OKAMI",
+   "titulo": "25% Dcto. en OKAMI — Todos los días",
+   "descripcion": "¡Nuevo beneficio! . Disfruta de un 25% de descuento en toda la línea de productos de skincare y haircare comprando únicamente en www.okamiskincare.com . Descuento se hará efectivo ingresando como código de descuento los 6 primeros dígitos de tu Tarjeta Scotiabank a través de www.okamiskincare.com. Descuento de uso personal e intransferible. Excluye rituales, pack, set, etc. Los descuentos no son acumulables ni combinables con otras ofertas, promociones, códigos, bonos de descuento, cupones ni promociones. No aplica costo de despacho. Dirección: A través de www.okamiskincare.com .",
+   "codigos": [],
+   "pct": 25,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Scotiabank",
+    "Tarjeta de Débito Scotiabank"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/OKAMI1791893859.jpg",
+   "regiones": [],
+   "comunas": []
   },
   {
    "id": "scotiabank-4309732ffa21",
@@ -60175,46 +60297,11 @@
    ]
   },
   {
-   "id": "scotiabank-8cd5f20deb4f",
-   "banco": "scotiabank",
-   "comercio": "Coderhouse",
-   "titulo": "20% Dcto. adicional en Coderhouse — Todos los días",
-   "descripcion": "Lleva tu carrera al siguiente nivel: Obtén un 20% de descuento adicional en cursos, carreras y suscripción anual a CoderPro a través de www.coderhouse.com/alianzas/scotiabank . Promoción se hará efectivo ingresando como cupón de descuento SCOTIAREWARDS. Ingresa a través de www.coderhouse.com/alianzas/scotiabank . Pagando con tu Tarjeta Débito o Crédito Scotiabank. Válido para todas las carreras, cursos, diplomaturas y plan anual de suscripción a CoderPro, excepto Servicios de Desarrollo Profesional y plan mensual de CoderPro. La promoción consiste en una bonificación del 20% sobre el precio de",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "otros",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjetas de Crédito Scotiabank",
-    "Tarjeta de Débito Scotiabank"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
-   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Coderhouse (1)1772800096.jpg",
-   "regiones": [],
-   "comunas": []
-  },
-  {
    "id": "scotiabank-cb56e49eedaf",
    "banco": "scotiabank",
    "comercio": "Fundación Julieta",
    "titulo": "Hasta 20% Dcto. en Fundación Julieta — De lunes a viernes",
-   "descripcion": "Disfruta de hasta un 20% Dcto. de lunes a viernes hasta diciembre de 2026 en servicios de Centro Veterinario. Accede a un 20% Dcto. en consulta general de 30 minutos. Accede a un 10% Dcto. en cirugía de esterilización, castración y detartraje con anestesia inhalatoria. Accede a un 10% Dcto. en peluquería (el servicio incluye baño, corte de pelo, corte de uñas y limpieza de orejas). Promoción válido solo de lunes a viernes. Descuento no aplica en vacunas, chip, exámenes, especialidades ni medicamentos. Descuento se hace efectivo en tiendas físicas anunciando medio de pago Scotiabank antes de pa",
+   "descripcion": "Disfruta de hasta un 20% Dcto. de lunes a viernes hasta el 31 de enero de 2027 en servicios de Centro Veterinario. Accede a un 20% Dcto. en consulta general de 30 minutos. Accede a un 10% Dcto. en cirugía de esterilización, castración y detartraje con anestesia inhalatoria. Accede a un 10% Dcto. en peluquería (el servicio incluye baño, corte de pelo, corte de uñas y limpieza de orejas). Promoción válido solo de lunes a viernes. Descuento no aplica en vacunas, chip, exámenes, especialidades ni medicamentos. Descuento se hace efectivo en tiendas físicas anunciando medio de pago Scotiabank antes ",
    "codigos": [],
    "pct": 20,
    "rubro": "vestuario",
@@ -60236,7 +60323,7 @@
    "tope": null,
    "modalidad": "Presencial",
    "vigencia_desde": null,
-   "vigencia_hasta": null,
+   "vigencia_hasta": "2027-01-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/FUNDACIONJULIETASPOT261784321178.jpg",
    "regiones": [],
@@ -60626,6 +60713,41 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
    "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Wyndham-Antofagasta2-Caluga1744745850.jpg",
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "scotiabank-8cd5f20deb4f",
+   "banco": "scotiabank",
+   "comercio": "Coderhouse",
+   "titulo": "20% Dcto. adicional en Coderhouse — Todos los días",
+   "descripcion": "Lleva tu carrera al siguiente nivel: Obtén un 20% de descuento adicional para todas las carreras, cursos, diplomaturas y plan anual de suscripción a CoderPro ingresando como cupón de descuento SCOTIAREWARDS a través de https://www.coderhouse.com/cl/alianzas/scotiabank?utm_source=alianzas&utm_medium=scotiabank . Promoción se hará efectivo ingresando como cupón de descuento SCOTIAREWARDS. Ingresa a través de https://www.coderhouse.com/cl/alianzas/scotiabank?utm_source=alianzas&utm_medium=scotiabank . Pagando con tu Tarjeta Débito o Crédito Scotiabank. Válido para todas las carreras, cursos, dipl",
+   "codigos": [],
+   "pct": 20,
+   "rubro": "otros",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjetas de Crédito Scotiabank",
+    "Tarjeta de Débito Scotiabank"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2027-01-01",
+   "vigencia_hasta": "2027-01-31",
+   "url": "https://www.scotiarewards.cl/scclubfront/categoria/mundos/descuentos",
+   "imagen": "https://www.scotiarewards.cl/scclubfront/resource/banner/Coderhouse (1)1772800096.jpg",
    "regiones": [],
    "comunas": []
   },
@@ -72160,6 +72282,40 @@
    "comunas": []
   },
   {
+   "id": "falabella-04baaa26785a",
+   "banco": "falabella",
+   "comercio": "Venta Especial CMR",
+   "titulo": "Venta Especial CMR: HASTA 50% DE AHORRO",
+   "descripcion": "Vestuario y Calzado.",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": null,
+   "vigencia_desde": "2026-12-30",
+   "vigencia_hasta": "2027-01-04",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/venta-especial-cmr",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1MUgzQZeb6ipJORbspE5gN/5ab3333046428e7c0c3a53cfce960c01/Logo_falabella.webp",
+   "regiones": [],
+   "comunas": []
+  },
+  {
    "id": "falabella-d7a1e079d76d",
    "banco": "falabella",
    "comercio": "Beneficios Viajeros Mastercard",
@@ -76242,50 +76398,6 @@
     "ML",
     "BI",
     "AR"
-   ],
-   "comunas": []
-  },
-  {
-   "id": "falabella-46fd9cafaf56",
-   "banco": "falabella",
-   "comercio": "Doggis",
-   "titulo": "Dcto en Doggis: 40% Sin Tope",
-   "descripcion": "Presencial en totem y por la app.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "CMR Mastercard",
-    "CMR Mastercard Premium",
-    "CMR Mastercard Elite",
-    "Tarjeta Débito Banco Falabella"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": "Sin tope",
-   "modalidad": "Presencial / App",
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2027-01-01",
-   "url": "https://www.bancofalabella.cl/descuentos/detalle/doggis",
-   "imagen": "https://images.ctfassets.net/p6eyia4djstu/5DJ9itdQJ2lYou1YU1QCbI/a89c78510f9a87c2bdf92e8dd6cef95f/Logos_Cards_Sitio_Beneficios_Doggis.png",
-   "regiones": [
-    "AP",
-    "TA",
-    "AN",
-    "AT",
-    "CO",
-    "VS",
-    "RM",
-    "ML",
-    "NB",
-    "BI",
-    "AR",
-    "LL"
    ],
    "comunas": []
   },
@@ -80726,6 +80838,171 @@
    "vigencia_hasta": "2026-12-31",
    "url": "https://www.bancofalabella.cl/descuentos/detalle/tera",
    "imagen": "https://images.ctfassets.net/p6eyia4djstu/63ImxrGHLchwxCWDPrsQ8v/67687b0140d5a6d06635d6863b77dabd/__tera-logo-web.webp",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-5187b914010d",
+   "banco": "falabella",
+   "comercio": "Canchas Euforia Lampa",
+   "titulo": "Dcto en Canchas Euforia Lampa: 30% Sin Tope",
+   "descripcion": "Exclusivo App easycancha. Regiones: Región Metropolitana de Santiago.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Sin tope",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/canchas-euforia-lampa",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/6QjpVo7p6UJPt6xsM5fqx7/8599b359c46b883bc17ae8146e76d938/Cards_-_Ene_euforia_norte_lampa-logo-web.webp",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-fe2237a824e5",
+   "banco": "falabella",
+   "comercio": "Canchas Euforia Santiago",
+   "titulo": "Dcto en Canchas Euforia Santiago: 30% Sin Tope",
+   "descripcion": "Exclusivo App easycancha. Regiones: Región Metropolitana de Santiago.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Sin tope",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/canchas-euforia-santiago",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/3kornmnswt7XmHHAi7Wnqs/eb26b7e956f129445ab98a11840cdd6e/Cards_-_Ene_euforia_santiago-logo-web.webp",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-96b007220e9f",
+   "banco": "falabella",
+   "comercio": "Club Asturias Maipu",
+   "titulo": "Dcto en Club Asturias Maipu: 30% Sin Tope",
+   "descripcion": "Exclusivo App easycancha. Regiones: Región Metropolitana de Santiago.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Sin tope",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-maipu",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/Lc6xybAx2hLtxV9D1PmUJ/fd82f7691138c4808ce0ae92b551f7aa/Cards_-_Ene_club_asturias-logo-web.webp",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-8a33f46a32bd",
+   "banco": "falabella",
+   "comercio": "Club Asturias La Granja",
+   "titulo": "Dcto en Club Asturias La Granja: 30% Sin Tope",
+   "descripcion": "Exclusivo App easycancha. Regiones: Región Metropolitana de Santiago.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Sin tope",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-la-granja",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/1jFaRegJj4OOhQ2nkjUERc/0746b0a4c62e7a14eb2e8395f9091b27/Cards_-_Ene_club_asturias_la_granja-logo-web.webp",
+   "regiones": [
+    "RM"
+   ],
+   "comunas": []
+  },
+  {
+   "id": "falabella-f7ca2d1ac875",
+   "banco": "falabella",
+   "comercio": "Club Asturias Padel Maipu",
+   "titulo": "Dcto en Club Asturias Padel Maipu: 30% Sin Tope",
+   "descripcion": "Exclusivo App easycancha. Regiones: Región Metropolitana de Santiago.",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "farmacias",
+   "dias": [
+    0
+   ],
+   "tarjetas": [
+    "CMR Mastercard",
+    "CMR Mastercard Premium",
+    "Tarjeta Débito Banco Falabella",
+    "CMR Mastercard Elite"
+   ],
+   "tipos": [
+    "credito",
+    "debito"
+   ],
+   "tope": "Sin tope",
+   "modalidad": "App",
+   "vigencia_desde": "2026-12-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.bancofalabella.cl/descuentos/detalle/club-asturias-padel-maipu",
+   "imagen": "https://images.ctfassets.net/p6eyia4djstu/SdaB7KOJkO8DGxxOvXjMa/222fe016c6494d1f26e1e45073d757c9/Cards_-_Ene_club_asturias_padel-logo-web.webp",
    "regiones": [
     "RM"
    ],
@@ -88903,38 +89180,6 @@
    ]
   },
   {
-   "id": "security-d1697fbeb5f4",
-   "banco": "security",
-   "comercio": "Amar Chicureo",
-   "titulo": "40% de descuento en Amar Chicureo",
-   "descripcion": "Los lunes, exclusivo en tienda física con tu Tarjeta One. Chicureo. 40% de dcto. los lunes, con tu Tarjeta One en tienda física. Pide tu descuento y paga con tu Tarjeta One. Solicita tu descuento al momento de pagar la cuenta. No acumulable con otras promociones y sujeto a disponibilidad. Tope de descuento: $40.000 por cuenta. Se excluyen propinas. No todos los comercios aceptan pagar con billeteras digitales, por lo tanto, recomendamos siempre llevar la tarjeta de crédito de manera física. AMAR Chicureo es un restaurante pensado para disfrutar buenos momentos en un ambiente cálido y acogedor.",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "restaurantes",
-   "dias": [
-    0
-   ],
-   "tarjetas": [
-    "Security Tarjeta de Crédito One",
-    "Security Tarjeta de Crédito Black One"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento: $40.000 por cuenta",
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://personas.bancosecurity.cl/beneficios/gourmet/amar-chicureo",
-   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-06/Imagen%20%28100%29.png.webp?itok=xFO5E9Nq",
-   "regiones": [
-    "RM"
-   ],
-   "comunas": [
-    "Colina"
-   ]
-  },
-  {
    "id": "security-bbad1125c0a5",
    "banco": "security",
    "comercio": "Bassotto Café",
@@ -90892,44 +91137,6 @@
     "Las Condes",
     "Vitacura"
    ]
-  },
-  {
-   "id": "security-6a2a14a89894",
-   "banco": "security",
-   "comercio": "Huilo Huilo",
-   "titulo": "Hasta 20% de descuento en Huilo Huilo",
-   "descripcion": "Exclusivo en página web, teléfono o mail de reservas con tus tarjetas y cupón \"BSHUILOHUILO\". Carretera Internacional CH 203, km 55 s/n, Los Ríos. Hasta 20% de dcto. todos los días, con tu tarjeta de crédito y débito en tienda online. Para realizar tu reserva debes escribir al mail de contacto e indicar tu código de descuento BSHUILOHUILO. Beneficio válido para alojamientos desde marzo 2026 hasta el 29 de diciembre de 2026. 20% de descuento sobre tarifa Bed & Breakfast en temporada baja (domingo a jueves) en Selva Patagónica Lodge (Hoteles Nothofagus, Reino Fungi , Montaña Mágica). 15% de desc",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "viajes",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Security Tarjeta de Crédito One",
-    "Security Tarjeta de Crédito Black One",
-    "Security Tarjeta de Débito Debit"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": "2026-12-29",
-   "url": "https://personas.bancosecurity.cl/beneficios/viajes/huilo-huilo",
-   "imagen": "https://personas.bancosecurity.cl/sites/bancopersonas/files/styles/small_beneficios_listado/public/2026-03/Image_Huilo-Huilo.jpg.webp?itok=Pg8Y0Xtq",
-   "regiones": [
-    "LR"
-   ],
-   "comunas": []
   },
   {
    "id": "security-cca476862a9d",
@@ -97362,197 +97569,11 @@
    ]
   },
   {
-   "id": "spin-1f3edf488b30",
-   "banco": "spin",
-   "comercio": "Cruz Verde",
-   "titulo": "7% de descuento adicional",
-   "descripcion": "En todos los productos, todos los días en compras presenciales en Farmacias Cruz Verde. Desde el 18 de junio de 2024 *Válido desde el 18 de junio de 2024 en compras presenciales",
-   "codigos": [],
-   "pct": 7,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa",
-    "Tarjeta Spin (Cruz Verde y Maicao)"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-18614b58af27",
-   "banco": "spin",
-   "comercio": "Maicao",
-   "titulo": "7% DCTO. Adicional en Maicao",
-   "descripcion": "En todos los productos, todos los días en compras presenciales en Maicao. Válido desde el 18 de junio de 2024 .",
-   "codigos": [],
-   "pct": 7,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa",
-    "Tarjeta Spin (Cruz Verde y Maicao)"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-d25c0f4a9eda",
-   "banco": "spin",
-   "comercio": "Cruz Verde Club",
-   "titulo": "Productos Más + 7% adicional con Spin",
-   "descripcion": "A tus descuentos de Productos Más, sumale un 7% adicional en el total de tu compra. 35% dcto. en la primera unidad, 50% dcto. en la segunda y tercera y unidad. Se renueva cada 3 unidades. Regístrate en el Club Cruz Verde de manera online o en nuestras farmacias y comienza a inscribir tus productos. Válido para compras presenciales y online Se establecen las siguientes restricciones: 1. Máximo 6 unidades del mismo producto por compra. 2. Máximo 6 unidades del mismo producto por mes. El descuento progresivo se renueva si pasan 12 meses móviles desde la inscripción del producto o si acumula 12 un",
-   "codigos": [],
-   "pct": 7,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-a5322268a6b1",
-   "banco": "spin",
-   "comercio": "Cruz Verde remedios",
-   "titulo": "20% dcto en Medicamentos y Vitaminas + 7% adicional con Spin",
-   "descripcion": "A tus descuentos del 20% en medicamentos y vitaminas, súmales un 7% dcto adicional en el total de tu compra, todos los lunes y jueves Válido para tus compras presenciales y online Exclusivo con tarjeta Spin y Spin Visa",
-   "codigos": [],
-   "pct": 20,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-7d6cec39fddc",
-   "banco": "spin",
-   "comercio": "Cruz Verde dermo",
-   "titulo": "7% adicional en dermocosmética",
-   "descripcion": "40% de descuento en la segunda unidad de dermocosmética todos los Lunes, Jueves y Sábados + un 7% de dcto. adicional. sólo válido para compras presenciales Compras presenciales en tu Farmacia Cruz Verde",
-   "codigos": [],
-   "pct": 7,
-   "rubro": "farmacias",
-   "dias": [
-    0,
-    3,
-    5
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa",
-    "Tarjeta Spin (Cruz Verde y Maicao)"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Presencial",
-   "vigencia_desde": null,
-   "vigencia_hasta": null,
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-2a80aefa590b",
-   "banco": "spin",
-   "comercio": "Petrobras y Aramco",
-   "titulo": "$150 de descuento por litro de combustible",
-   "descripcion": "Válido todos los domingos al pagar con Tarjeta Spin Visa Válido entre el 01/01/2026 hasta el 31/12/2026 Válido todos los domingos al pagar con tarjeta de crédito SPIN Visa en todas las Estaciones de Servicio Petrobras y Aramco adheridas. Tope de devolución mensual por cliente de $10.000. Descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Revisa condiciones en: https://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales.",
-   "codigos": [],
-   "pct": null,
-   "rubro": "combustible",
-   "dias": [
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de devolución mensual por cliente de $10.000.",
-   "modalidad": null,
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-cd5ed4e4dd63",
+   "id": "spin-dd8fe3b19ec5",
    "banco": "spin",
    "comercio": "Cruz Verde web/app",
-   "titulo": "7% de Descuento Adicional en Cruzverde.com y App",
-   "descripcion": "Adicional en todos los productos, todos los días en compras en cruzverde.com y App. Válido entre el 01/01/2026 hasta el 31/12/2026 Aplica sobre el monto que se cargue en la tarjeta. Vigente todos los días. Por compras personas naturales consumidores finales. El Tope del beneficio mensual corresponde al 7% del Monto de la línea de crédito vigente. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones enhttps://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
+   "titulo": "7% de descuento adicional en cruzverde.com o App",
+   "descripcion": "Disfruta este beneficio en todas tus compras en cruzverde.cl y App Cruz Verde pagando con tu Tarjeta Spin Aplica sobre el monto que se cargue en la tarjeta. Vigente todos los días. Por compras personas naturales consumidores finales. El Tope del beneficio mensual corresponde al 7% del Monto de la línea de crédito vigente. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
    "codigos": [],
    "pct": 7,
    "rubro": "farmacias",
@@ -97575,204 +97596,17 @@
    "modalidad": "Online",
    "vigencia_desde": "2026-01-01",
    "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-adicional-cruzverde-app/",
    "imagen": null,
    "regiones": [],
    "comunas": []
   },
   {
-   "id": "spin-1df383ab732c",
-   "banco": "spin",
-   "comercio": "Netflix, Disney+, Max y Spotify",
-   "titulo": "50% de descuento en plataformas Streaming",
-   "descripcion": "Exclusivo para nuevos usarios que suscriban su Tarjeta Spin Visa para el pago de Netflix, Disney Plus, Max y Spotify. Válido entre el 01/01/2026 hasta el 31/12/2026 50% de Descuento exclusivo para usuarios nuevos que suscriban su Tarjeta Spin Visa para el pago de servicios en plataformas de entretenimiento Netflix, Disney Plus, Max y Spotify. Tope de devolución mensual por plataforma de $6,000. Válido solo el primer mes por usuario. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones en tarjetaspin.cl, en bases legales: https://www.tarjetaspin.cl/se",
-   "codigos": [],
-   "pct": 50,
-   "rubro": "entretencion",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": null,
-   "modalidad": "Online",
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-1a891c1e663e",
-   "banco": "spin",
-   "comercio": "Rappi",
-   "titulo": "40% Descuento en todas las categorías",
-   "descripcion": "Exclusivo para clientes que realicen compras a través de la plataforma de Rappi pagando con su tarjeta de Spin Visa. Válido entre el 01/01/2026 hasta el 31/12/2026 Aplica al momento de la compra y sobre monto total de la boleta con tope mensual $10.000 por cliente. Descuento aplica solo días jueves. Promoción , ambos días inclusive.. Revisa condiciones en tarjetaspin.cl, en bases legales enhttps://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
-   "codigos": [],
-   "pct": 40,
-   "rubro": "delivery",
-   "dias": [
-    3
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "tope mensual $10.000 por cliente",
-   "modalidad": "Online",
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-a8468f706f58",
-   "banco": "spin",
-   "comercio": "OXXO",
-   "titulo": "30% de descuento en Oxxo",
-   "descripcion": "Tope de devolución mensual por cliente de $5.000. Descuento reflejado en el siguiente o subsiguiente estado de cuenta. Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de devolución mensual por cliente de $5.000. Revisa condiciones en https://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
-   "codigos": [],
-   "pct": 30,
-   "rubro": "supermercados",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de devolución mensual por cliente de $5.000.",
-   "modalidad": null,
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-0f53d5e1f3d0",
-   "banco": "spin",
-   "comercio": "Mi Mascota",
-   "titulo": "15% de descuento adicional en todo Mi Mascota",
-   "descripcion": "Al momento de realizar la compra en Locales adheridos Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de descuento por transacción $5.000. Acumulable con otras promociones vigentes, salvo que expresamente se indique lo contrario",
-   "codigos": [],
-   "pct": 15,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa",
-    "Tarjeta Spin (Cruz Verde y Maicao)"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento por transacción $5.000.",
-   "modalidad": null,
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-61c34688fdcb",
-   "banco": "spin",
-   "comercio": "Mi Mascota web/app",
-   "titulo": "15% de Descuento en Todo Mi Mascota",
-   "descripcion": "15% de cashback por compras realizadas en www.cruzverde.com y/o App de Farmacias Cruz Verde. Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de descuento por transacción $5.000. Acumulable con otras promociones vigentes, salvo que expresamente se indique lo contrario. El beneficio indicado se verá reflejado en el siguiente o subsiguiente estado de cuenta.",
-   "codigos": [],
-   "pct": 15,
-   "rubro": "vestuario",
-   "dias": [
-    0,
-    1,
-    2,
-    3,
-    4,
-    5,
-    6
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de descuento por transacción $5.000.",
-   "modalidad": "Online",
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-0f5ebec01448",
-   "banco": "spin",
-   "comercio": "Supermercados",
-   "titulo": "$5.000 de Cashback en supermercados",
-   "descripcion": "Todos los días martes obtén un descuento de $5.000 en compras superiores a $30.000 en supermercados presencial y online. Válido entre el 01/01/2026 hasta el 31/12/2026 Tope de devolución mensual por cliente de $5.000. El descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Beneficio exclusivo en supermercados afiliados a redes adquirencias nacionales (Multicaja/Klap,Transbank,Getnet,Red Global (Banco Estado),BCI Pagos,Kushki,Mercado Pago,Baaskit Pagos S.A.",
-   "codigos": [],
-   "pct": null,
-   "rubro": "supermercados",
-   "dias": [
-    1
-   ],
-   "tarjetas": [
-    "Tarjeta Spin Visa"
-   ],
-   "tipos": [
-    "credito"
-   ],
-   "tope": "Tope de devolución mensual por cliente de $5.000.",
-   "modalidad": "Presencial y Online",
-   "vigencia_desde": "2026-01-01",
-   "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
-   "imagen": null,
-   "regiones": [],
-   "comunas": []
-  },
-  {
-   "id": "spin-1273acb34371",
+   "id": "spin-5ac9ba9a6f67",
    "banco": "spin",
    "comercio": "Burger King",
-   "titulo": "40% de Descuento en Burger King",
-   "descripcion": "En tu compra presencial (locales y AutoKing). Se deberá solicitar la aplicación del descuento en caja antes de la realización del pago. Válido entre el 01/01/2026 hasta el 31/12/2026 40% de descuento los días miércoles en locales Burger King adheridos pagando con Tarjeta Spin Visa, en compras superiores a $3.000, con un tope de $15.000 por compra. Se deberá solicitar la aplicación del descuento en caja antes de la realización del pago. Válido únicamente en Chile.",
+   "titulo": "Aprovecha ahora un 40% de descuento en Burger King",
+   "descripcion": "Usa este beneficio pagando con tu Tarjeta Spin de manera presencial en locales Burger King, exclusivamente los días miércoles. 40% de descuento los días miércoles en locales Burger King adheridos pagando con Tarjeta Spin Visa, en compras superiores a $3.000, con un tope de $15.000 por compra. Se deberá solicitar la aplicación del descuento en caja antes de la realización del pago. Válido únicamente en Chile. Válido desde el 01/01/2026 al hasta el 31/12/2026",
    "codigos": [],
    "pct": 40,
    "rubro": "restaurantes",
@@ -97789,17 +97623,189 @@
    "modalidad": "Presencial",
    "vigencia_desde": "2026-01-01",
    "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-burger-king/",
    "imagen": null,
    "regiones": [],
    "comunas": []
   },
   {
-   "id": "spin-dec387af458a",
+   "id": "spin-b5ae9d3e7aa2",
+   "banco": "spin",
+   "comercio": "Aramco",
+   "titulo": "$150 de descuento por litro de combustible pagando con tu Tarjeta Spin Visa",
+   "descripcion": "Disfruta de este beneficio pagando con tu Tarjeta Spin Visa todos los domingos en estaciones Aramco. Descuento de $150 por litro de combustible, válido todos los domingos al pagar con tarjeta de crédito SPIN Visa en todas las Estaciones de Servicio Aramco adheridas. Tope de devolución mensual por cliente de $10.000. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
+   "codigos": [],
+   "pct": null,
+   "rubro": "combustible",
+   "dias": [
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por cliente de $10.000",
+   "modalidad": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-combustible-aramco/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-1f1957517273",
+   "banco": "spin",
+   "comercio": "Netflix, Disney+, Max y Spotify",
+   "titulo": "Aprovecha 50% de descuento en plataformas streaming con tu Tarjeta Spin Visa",
+   "descripcion": "Exclusivo para el primer mes de suscripción para las plataformas de Netflix, Disney Plus, HBO Max y Spotify, pagando co Tarjeta Spin Visa. 50% de Descuento exclusivo para usuarios nuevos que suscriban su Tarjeta Spin Visa para el pago de servicios en plataformas de entretenimiento Netflix, Disney Plus, HBO Max y Spotify. Tope de devolución mensual por plataforma de $6,000. Válido solo el primer mes de suscripción. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones en tarjetaspin.cl, en las Beses Legales . Válido desde el 01/01/2026 al hasta el 31/1",
+   "codigos": [],
+   "pct": 50,
+   "rubro": "entretencion",
+   "dias": [],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por plataforma de $6,000",
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-plataformas-streaming/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-2fc2ef547ef9",
+   "banco": "spin",
+   "comercio": "Rappi",
+   "titulo": "Aprovecha ahora un 40% de descuento en Rappi",
+   "descripcion": "Disfruta un 40% de descuento en tus compras en Rappi pagando con tu Tarjeta Spin Visa. Aplica al momento de la compra y sobre monto total de la boleta con tope mensual $10.000 por cliente. Descuento aplica solo días jueves. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
+   "codigos": [],
+   "pct": 40,
+   "rubro": "delivery",
+   "dias": [
+    3
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "tope mensual $10.000 por cliente",
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-rappi/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-913dae3e2351",
+   "banco": "spin",
+   "comercio": "Maicao web",
+   "titulo": "7% de descuento adicional en Maicao.cl",
+   "descripcion": "Disfruta este beneficio todos los días en tus compras en Maicao.cl pagando con tu Tarjeta Spin. El tope del beneficio mensual corresponde al 7% del Monto de la línea de crédito vigente. Descuento se verá reflejado en el siguiente o sub siguiente estado de cuenta. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
+   "codigos": [],
+   "pct": 7,
+   "rubro": "farmacias",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": null,
+   "modalidad": "Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-adicional-maicao/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-955328a46bb1",
+   "banco": "spin",
+   "comercio": "Mi Mascota web/app",
+   "titulo": "Aprovecha ahora el 15% de descuento en Mi Mascota",
+   "descripcion": "Disfruta este beneficio pagando los productos Mi Mascota con tu Tarjeta Spin Visa en cruzverde.com y App Cruz Verde. Tope de descuento por transacción $5.000. Acumulable con otras promociones vigentes, salvo que expresamente se indique lo contrario. El beneficio indicado se verá reflejado en el siguiente o subsiguiente estado de cuenta. Productos seleccionados. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
+   "codigos": [],
+   "pct": 15,
+   "rubro": "vestuario",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de descuento por transacción $5.000",
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-mimascota-online/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-f340027e4370",
+   "banco": "spin",
+   "comercio": "Supermercados",
+   "titulo": "$5.000 de cashback en Supermercados, sólo con tu Tarjeta Spin Visa",
+   "descripcion": "Compra en supermercados con tu Tarjeta Spin Visa y recibe $5.000 de vuelta por compras sobre $30.000. Tope de devolución mensual por cliente de $5.000. El descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Beneficio exclusivo en supermercados afiliados a redes adquirencias nacionales Multicaja/Klap, Transbank, Getnet, Red Global (Banco Estado), BCI Pagos, Kushki, Mercado Pago, Baaskit Pagos S.A. Válido desde el 01/01/2026 al hasta el 31/12/2026",
+   "codigos": [],
+   "pct": null,
+   "rubro": "supermercados",
+   "dias": [
+    1
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por cliente de $5.000",
+   "modalidad": "Presencial y Online",
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/cashback-supermercados/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-c279d6e34977",
    "banco": "spin",
    "comercio": "Recarga Bip! (Movired)",
-   "titulo": "50% de descuento en tu recarga BIP! Y BIP!QR",
-   "descripcion": "Válido todos los días al pagar con Tarjeta Spin Visa en movired.cl Válido entre el 01/01/2026 hasta el 31/12/2026 Beneficio exclusivo para clientes que carguen su Tarjeta Bip! O Bip QR con Tarjeta Spin Visa en Movired.cl, recibirán un 50% de devolución en sus recargas (Tope dscto.mensual por cliente $10.000). El descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Revisa condiciones en https://www.tarjetaspin.cl/seccion/atencion-al-cliente/bases-legales",
+   "titulo": "Aprovecha este descuento cargando tu tarjeta BIP con Tarjeta Spin Visa",
+   "descripcion": "Recarga tu tarjeta BIP o BIP QR en Movired.cl con tu Tarjeta Spin Visa y recibe un 50% de devolución. Beneficio exclusivo para clientes que carguen su Tarjeta Bip! O Bip QR con Tarjeta Spin Visa en Movired.cl, recibirán un 50% de devolución en sus recargas (Tope dscto.mensual por cliente $10.000). El descuento se verá reflejado en el siguiente o subsiguiente estado de cuenta. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
    "codigos": [],
    "pct": 50,
    "rubro": "viajes",
@@ -97822,7 +97828,40 @@
    "modalidad": "Online",
    "vigencia_desde": "2026-01-01",
    "vigencia_hasta": "2026-12-31",
-   "url": "https://www.tarjetaspin.cl/seccion/beneficios",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-movired/",
+   "imagen": null,
+   "regiones": [],
+   "comunas": []
+  },
+  {
+   "id": "spin-f624c3a1d0c0",
+   "banco": "spin",
+   "comercio": "OXXO",
+   "titulo": "Aprovecha un 30% de descuento adicional en tiendas Oxxo",
+   "descripcion": "Aprovecha un 30% de descuento adicional pagando con tu Tarjeta Spin Visa en todos los locales Oxxo. Tope de devolución mensual por cliente de $5.000. Revisa condiciones en las Bases Legales . Válido desde el 01/01/2026 al hasta el 31/12/2026",
+   "codigos": [],
+   "pct": 30,
+   "rubro": "supermercados",
+   "dias": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "tarjetas": [
+    "Tarjeta Spin Visa"
+   ],
+   "tipos": [
+    "credito"
+   ],
+   "tope": "Tope de devolución mensual por cliente de $5.000",
+   "modalidad": null,
+   "vigencia_desde": "2026-01-01",
+   "vigencia_hasta": "2026-12-31",
+   "url": "https://www.tarjetaspin.cl/beneficios/descuento-oxxo/",
    "imagen": null,
    "regiones": [],
    "comunas": []
