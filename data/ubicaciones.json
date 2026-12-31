@@ -623,11 +623,6 @@
 "e"
 ],
 "d|anibal pinto 487|Iquique": null,
-"d|anibal pinto 684|Quilpué": [
--33.04596,
--71.44543,
-"e"
-],
 "d|anibal pinto n 540 anibal pinto ii|Concepción": [
 -36.82579,
 -73.0499,
@@ -3279,6 +3274,11 @@
 -70.54111,
 "a"
 ],
+"d|av las condes 9373|Las Condes": [
+-33.39056,
+-70.54111,
+"a"
+],
 "d|av las condes 9601|Las Condes": [
 -33.38813,
 -70.53915,
@@ -5277,11 +5277,6 @@
 -70.60918,
 "a"
 ],
-"d|avda san andres 37|Concepción": [
--36.79236,
--73.0631,
-"e"
-],
 "d|avda valparaiso 1070|Villa Alemana": [
 -33.04423,
 -71.37846,
@@ -6922,6 +6917,11 @@
 -70.64329,
 "e"
 ],
+"d|carmen 93|Santiago": [
+-33.4441,
+-70.64329,
+"e"
+],
 "d|carmencita 45|Las Condes": [
 -33.41628,
 -70.59846,
@@ -7579,11 +7579,6 @@
 "d|eliecer parada 1222|Providencia": [
 -33.44377,
 -70.59035,
-"e"
-],
-"d|en av luis pasteur 6709 vitacura y online|Vitacura": [
--33.38015,
--70.56983,
 "e"
 ],
 "d|encomenderos 138|Las Condes": [
@@ -8340,6 +8335,11 @@
 "d|isidora goyenechea 3275|Las Condes": [
 -33.41468,
 -70.59662,
+"e"
+],
+"d|isidora goyenechea 3477|Las Condes": [
+-33.41448,
+-70.59414,
 "e"
 ],
 "d|isla portezuelo 615|Pudahuel": [
@@ -10293,6 +10293,11 @@
 -70.75869,
 "a"
 ],
+"d|nilo azul 1737|Vitacura": [
+-33.38532,
+-70.55877,
+"a"
+],
 "d|nivel 0 mall plaza egana local s1004 av larrain 5862|Ñuñoa": null,
 "d|nivel 0 mall plaza los dominicos local 1008 a av padre hurtado sur 875|Las Condes": [
 -33.41554,
@@ -10415,7 +10420,6 @@
 "e"
 ],
 "d|ocarrol 1109|Rancagua": null,
-"d|oconnel 165|Las Condes": null,
 "d|oconnell 165 las condes|Las Condes": [
 -33.40731,
 -70.56852,
@@ -12251,7 +12255,6 @@
 "d|zerafin zamora 57|La Florida": null,
 "d|zona de embarque internacional zona embarque internacional aeropuerto|Pudahuel": null,
 "d|zona de embarque nacional zona embarque nacional aeropuerto|Pudahuel": null,
-"n|3820 records bar|Vitacura": null,
 "n|511 the hemingway room|Providencia": null,
 "n|7veinte|Castro": null,
 "n|7veinte|Chillán": null,
@@ -12287,7 +12290,6 @@
 "n|all play kids zone|Lo Barnechea": null,
 "n|allegro cafe gelato|Temuco": null,
 "n|alma chilanga|Las Condes": null,
-"n|alma restaurant|Maule": null,
 "n|alma restaurant|Talca": null,
 "n|alma salud chile|Las Condes": null,
 "n|alma salud|Las Condes": null,
@@ -12413,7 +12415,6 @@
 "n"
 ],
 "n|bar keller|Providencia": null,
-"n|bar la santoria|Providencia": null,
 "n|bar la trova|Santiago": null,
 "n|bar nomade|Antofagasta": null,
 "n|bar porfirio|Providencia": [
@@ -12777,13 +12778,6 @@
 "n"
 ],
 "n|burger king|Ñuñoa": null,
-"n|burgerbeef|Las Condes": null,
-"n|burgerbeef|Maipú": null,
-"n|burgerbeef|Peñalolén": null,
-"n|burgerbeef|Puente Alto": null,
-"n|burgerbeef|Recoleta": null,
-"n|burgerbeef|Vitacura": null,
-"n|burgerbeef|Ñuñoa": null,
 "n|burgery|Viña del Mar": null,
 "n|burton|Chillán": null,
 "n|burton|La Reina": null,
@@ -12838,7 +12832,6 @@
 "n|cantina meraki|Valparaíso": null,
 "n|cantina montt|Providencia": null,
 "n|cantina varas|Providencia": null,
-"n|caoba bar banca joven|Vitacura": null,
 "n|caoba bar|Vitacura": null,
 "n|capogrossi|Vitacura": [
 -33.40344,
@@ -12919,7 +12912,6 @@
 -71.54607,
 "n"
 ],
-"n|carnal|Vitacura": null,
 "n|carnes premium|Concepción": null,
 "n|carnes premium|La Reina": null,
 "n|carnes premium|San Pedro de la Paz": null,
@@ -13057,7 +13049,6 @@
 -70.60567,
 "n"
 ],
-"n|china 365|Lo Barnechea": null,
 "n|china wok|Cerrillos": null,
 "n|china wok|Concepción": [
 -36.83084,
@@ -13401,7 +13392,6 @@
 "n|danubio azul|Las Condes": null,
 "n|dc araucania|Temuco": null,
 "n|de barrio|Providencia": null,
-"n|de flores y floreros|Vitacura": null,
 "n|de lechon a salmon|Temuco": [
 -38.73952,
 -72.61787,
@@ -13806,6 +13796,7 @@
 "n|dublin bar barrio italia|Providencia": null,
 "n|ducha segura|Concepción": null,
 "n|ducha segura|Las Condes": null,
+"n|dulceria frutillar|Colina": null,
 "n|dulceria frutillar|Las Condes": [
 -33.41825,
 -70.57085,
@@ -14645,7 +14636,6 @@
 "n"
 ],
 "n|glowmed|La Florida": null,
-"n|good times hamburger|Colina": null,
 "n|gorilas|Concón": null,
 "n|gorilas|Las Condes": [
 -33.41841,
@@ -14669,6 +14659,11 @@
 "n"
 ],
 "n|gracielo bar|Providencia": [
+-33.42671,
+-70.61951,
+"n"
+],
+"n|gracielo|Providencia": [
 -33.42671,
 -70.61951,
 "n"
@@ -14702,6 +14697,7 @@
 "n|gregoria cocina|Lo Barnechea": null,
 "n|gregoria cocina|Vitacura": null,
 "n|greta|Talca": null,
+"n|guachita culebra|Providencia": null,
 "n|guaguitas a la moda|Las Condes": null,
 "n|gueros nunoa|Ñuñoa": null,
 "n|gueros terrazas san cristobal|Providencia": null,
@@ -16161,11 +16157,6 @@
 -70.58565,
 "n"
 ],
-"n|miscelaneo restobar|Vitacura": [
--33.3803,
--70.58565,
-"n"
-],
 "n|misky mikuy|La Reina": null,
 "n|mit burger casacostanera|Vitacura": null,
 "n|mito nikkei|Viña del Mar": null,
@@ -16195,7 +16186,6 @@
 "n|mr hern fish chips bistro|Puerto Montt": null,
 "n|mr sabroso|Ñuñoa": null,
 "n|mr smashed|Viña del Mar": null,
-"n|mr wurster|Talca": null,
 "n|muebles el cipres|Las Condes": null,
 "n|mulata|Iquique": null,
 "n|multicompany|Vitacura": null,
@@ -16274,6 +16264,7 @@
 "n|nice to meet|Providencia": null,
 "n|nikkei 419|Viña del Mar": null,
 "n|nina|Viña del Mar": null,
+"n|nolia|Vitacura": null,
 "n|nook heladeria|Las Condes": null,
 "n|nook|Las Condes": null,
 "n|norai|Providencia": null,
@@ -16325,18 +16316,21 @@
 "n|oh bok korean bbq|Vitacura": null,
 "n|ok parking express|Pudahuel": null,
 "n|olivia cuccina italiana|Providencia": null,
-"n|olivia trattoria concepcion|Concepción": null,
 "n|olivia trattoria|Las Condes": [
 -33.40719,
 -70.56841,
 "n"
 ],
-"n|omamori|Iquique": null,
 "n|omediterraneo|Quillota": null,
 "n|omediterraneo|Valparaíso": null,
 "n|onedent|Colina": null,
 "n|onedent|Pudahuel": null,
 "n|oporto salvaje|Las Condes": null,
+"n|oporto|Las Condes": [
+-33.4144,
+-70.59404,
+"n"
+],
 "n|optica look|Curicó": null,
 "n|optica tarapaca|Iquique": null,
 "n|opticas alemanas|Osorno": null,
@@ -16364,11 +16358,6 @@
 "n|orangepet|Vitacura": [
 -33.4025,
 -70.59097,
-"n"
-],
-"n|origami|Quilpué": [
--33.04596,
--71.44543,
 "n"
 ],
 "n|orquidea|Concepción": null,
@@ -17152,6 +17141,11 @@
 "n"
 ],
 "n|spa wellness dr roy sothers|Viña del Mar": null,
+"n|speedo|Las Condes": [
+-33.37072,
+-70.50663,
+"n"
+],
 "n|sportsalud|Las Condes": null,
 "n|starbucks|Antofagasta": null,
 "n|starbucks|Cerrillos": [
@@ -17327,7 +17321,6 @@
 ],
 "n|the color shop|Las Condes": null,
 "n|the color shop|Providencia": null,
-"n|the crust|Vitacura": null,
 "n|the elephant coffee|Las Condes": [
 -33.41849,
 -70.59931,
@@ -17465,7 +17458,6 @@
 "n|trek|Providencia": null,
 "n|trek|Valparaíso": null,
 "n|tres valles restaurant|Santiago": null,
-"n|tributo|Vitacura": null,
 "n|tropicalia beer garden|Vitacura": null,
 "n|tropicalia|Vitacura": [
 -33.39587,
