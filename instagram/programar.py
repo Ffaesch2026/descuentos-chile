@@ -103,7 +103,7 @@ def publicar_via_make(urls: list[str], texto: str, clave: str) -> dict:
     return {"id": None, "permalink": None, "via": "make", "respuesta": r.text[:200]}
 
 
-def generar(rubro: str, region: str, salida: Path, por_tarjeta: bool = True) -> list[Path]:
+def generar(rubro: str, region: str, salida: Path, por_tarjeta: bool = True, hoy: str | None = None) -> list[Path]:
     if rubro == "blackfriday":  # región = parte (1 o 2)
         subprocess.run([sys.executable, "-m", "instagram.blackfriday", "--parte", region if region in ("1", "2") else "0",
                         "--salida", str(salida)], check=True, cwd=ROOT)
@@ -117,6 +117,8 @@ def generar(rubro: str, region: str, salida: Path, por_tarjeta: bool = True) -> 
     args = [sys.executable, "-m", "instagram.generar", "--rubro", rubro, "--region", region, "--salida", str(salida)]
     if por_tarjeta:
         args.append("--por-tarjeta")
+    if hoy:
+        args += ["--hoy", hoy]
     subprocess.run(args, check=True, cwd=ROOT)
     return sorted(salida.glob("*.png"))
 
@@ -188,7 +190,7 @@ def main() -> int:
         try:
             print(f"[generando] {clave}")
             tmp = ROOT / "instagram" / "salida" / clave
-            pngs = generar(t["rubro"], t["region"], tmp, t.get("por_tarjeta", True))
+            pngs = generar(t["rubro"], t["region"], tmp, t.get("por_tarjeta", True), f"{hoy:%Y-%m-%d}")
             texto = (tmp / "texto.txt").read_text("utf-8")
             if not a.publicar:
                 print(f"[listo para subir a mano] {len(pngs)} imágenes y texto.txt en {tmp}")

@@ -12,8 +12,10 @@ import argparse
 import html
 import json
 import os
+from collections import Counter
 from datetime import datetime
 from pathlib import Path
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA = ROOT / "data" / "descuentos.json"
@@ -1215,6 +1217,7 @@ def main():
     ap.add_argument("--sin-nacionales", action="store_true", help="excluir descuentos válidos en todo Chile/online")
     ap.add_argument("--salida", default=None)
     ap.add_argument("--mes-color", type=int, help="usar los colores de otro mes (1-12), para probar")
+    ap.add_argument("--hoy", help="fecha de publicación, AAAA-MM-DD (por defecto, hoy en Chile): se omiten los descuentos ya vencidos")
     a = ap.parse_args()
 
     data = json.loads(DATA.read_text("utf-8"))
@@ -1229,6 +1232,13 @@ def main():
     if viejos:
         print(f"Se omiten por no estar actualizados este mes: {', '.join(sorted(viejos))}")
         data["descuentos"] = [d for d in data["descuentos"] if d["banco"] not in viejos]
+    # Descuentos ya vencidos a la fecha de publicación (el día 1 algunos bancos todavía muestran
+    # los del mes anterior). Los que no informan vigencia se mantienen
+    hoy = a.hoy or f"{datetime.now(ZoneInfo('America/Santiago')):%Y-%m-%d}"
+    vencidos = Counter(d["banco"] for d in data["descuentos"] if d.get("vigencia_hasta") and d["vigencia_hasta"] < hoy)
+    if vencidos:
+        print(f"Se omiten por estar vencidos al {hoy}: " + ", ".join(f"{b} {n}" for b, n in vencidos.most_common()))
+        data["descuentos"] = [d for d in data["descuentos"] if not d.get("vigencia_hasta") or d["vigencia_hasta"] >= hoy]
     mes_txt = f"{MESES[gen.month - 1].capitalize()} {gen.year}"
     if a.region == "CL":
         region_txt, region_en = "Todo Chile", "en todo Chile"

@@ -100,6 +100,8 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 - **Regiones** (`--region REG`): restaurantes por comuna fuera de la RM, de norte a sur, solo locales
   (≤ 4 comunas), los mejores de cada comuna.
 - Un banco sin datos del mes en curso **no aparece** (no publicar descuentos de un mes anterior).
+- Tampoco salen los descuentos **vencidos** a la fecha de publicación (`vigencia_hasta`; desde ene-2027): el día 1
+  BancoEstado aún mostraba 109 de 115 con vigencia al 31-dic. Los que no informan vigencia se mantienen.
 - Registro en `publicados.json` para no repetir; para republicar usar "Publicar aunque ya se haya publicado".
 - Lanzar a mano: Actions → Publicar en Instagram → Run workflow (rubro con nombre libre, región opcional).
 
