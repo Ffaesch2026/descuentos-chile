@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T22:10:35+00:00",
+ "generado": "2027-01-02T17:07:23+00:00",
  "bancos": {
   "bancochile": {
    "id": "bancochile",
@@ -34,7 +34,7 @@
    "sitio": "https://banco.santander.cl/beneficios",
    "estado": "ok",
    "cantidad": 166,
-   "actualizado": "2027-01-01T22:10:35+00:00",
+   "actualizado": "2027-01-02T17:07:23+00:00",
    "error": null
   },
   "cencosud": {
@@ -79,7 +79,7 @@
    "sitio": "https://www.bancoestado.cl/content/bancoestado-public/cl/es/home/home/todosuma---bancoestado-personas/todos-beneficios.html",
    "estado": "ok",
    "cantidad": 3,
-   "actualizado": "2027-01-01T22:10:35+00:00",
+   "actualizado": "2027-01-02T17:07:23+00:00",
    "error": null
   },
   "scotiabank": {
@@ -114,7 +114,7 @@
    "nombre": "Banco BICE",
    "sitio": "https://banco.bice.cl/personas/beneficios",
    "estado": "ok",
-   "cantidad": 137,
+   "cantidad": 136,
    "actualizado": "2027-01-01T20:09:20+00:00",
    "error": null
   },
@@ -88277,38 +88277,6 @@
    "comunas": [],
    "locales": [],
    "fuente": "https://banco.bice.cl/personas/beneficios/freemet",
-   "manual": true
-  },
-  {
-   "id": "bice-814cecbedd16",
-   "banco": "bice",
-   "comercio": "Green Glass",
-   "titulo": "Green Glass",
-   "descripcion": "Personas Beneficios BICE Green Glass Green Glass Shopping Fecha límite: Hasta 01 de Enero de 2027 ¿Dónde?: Tienda Online Visítanos en: Ciudades Online Ir a sitio web Descripción del beneficio: 15% de dcto. en el total de la compra en tienda online. Green Glass, que se dedica al reciclaje de botellas de vino transformándolas en unos bellos vasos. Para hacer válido el beneficio: Al momento de pagar ingresa como cupón de descuento: BSGREEN26 Recuerda pagar con tu Tarjeta de Crédito o Débito Banco BICE. Condiciones del beneficio: Descuento no aplica en fechas de eventos Cyber. No acumulable con ot",
-   "codigos": [
-    "BSGREEN26"
-   ],
-   "pct": 15,
-   "rubro": "otros",
-   "dias": [],
-   "tarjetas": [
-    "Tarjeta de crédito BICE",
-    "Tarjeta de débito BICE"
-   ],
-   "tipos": [
-    "credito",
-    "debito"
-   ],
-   "tope": null,
-   "modalidad": null,
-   "vigencia_desde": null,
-   "vigencia_hasta": "2027-01-01",
-   "url": "https://banco.bice.cl/personas/beneficios/green-glass",
-   "imagen": null,
-   "regiones": [],
-   "comunas": [],
-   "locales": [],
-   "fuente": "https://banco.bice.cl/personas/beneficios/green-glass",
    "manual": true
   },
   {

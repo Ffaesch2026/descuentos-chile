@@ -1,5 +1,5 @@
 {
- "generado": "2027-01-01T22:10:35+00:00",
+ "generado": "2027-01-02T17:07:22+00:00",
  "descuentos": [
   {
    "comercio": "Aguamarina Joyas",
@@ -328,21 +328,6 @@
    "vigencia_hasta": "2027-03-31",
    "url": "https://banco.bice.cl/personas/beneficios/grds",
    "fuente": "https://banco.bice.cl/personas/beneficios/grds"
-  },
-  {
-   "comercio": "Green Glass",
-   "titulo": "Green Glass",
-   "descripcion": "Personas Beneficios BICE Green Glass Green Glass Shopping Fecha límite: Hasta 01 de Enero de 2027 ¿Dónde?: Tienda Online Visítanos en: Ciudades Online Ir a sitio web Descripción del beneficio: 15% de dcto. en el total de la compra en tienda online. Green Glass, que se dedica al reciclaje de botellas de vino transformándolas en unos bellos vasos. Para hacer válido el beneficio: Al momento de pagar ingresa como cupón de descuento: BSGREEN26 Recuerda pagar con tu Tarjeta de Crédito o Débito Banco BICE. Condiciones del beneficio: Descuento no aplica en fechas de eventos Cyber. No acumulable con ot",
-   "pct": 15,
-   "rubro": null,
-   "dias": null,
-   "tarjetas": [
-    "Tarjeta de crédito BICE",
-    "Tarjeta de débito BICE"
-   ],
-   "vigencia_hasta": "2027-01-01",
-   "url": "https://banco.bice.cl/personas/beneficios/green-glass",
-   "fuente": "https://banco.bice.cl/personas/beneficios/green-glass"
   },
   {
    "comercio": "Hotel Corralco",
@@ -716,20 +701,6 @@
    "fuente": "https://banco.bice.cl/personas/beneficios/panorama-lumon"
   },
   {
-   "comercio": "PedidosYa",
-   "titulo": "PedidosYa",
-   "descripcion": "Personas Beneficios BICE PedidosYa PedidosYa Delivery Fecha límite: Hasta 01 de Enero de 2027 ¿Dónde?: PedidosYa Dirección Online Ciudades Online Ir a sitio web Descripción del beneficio: Exclusivo con tu Tarjeta de Crédito BICE ingresando el cupón BSPEYA127 1 cupón de 30% de dcto. en toda la App de PedidosYa. Tope de dcto: $6.000, disponible para 1 pedido. Para hacer válido el beneficio: Exclusivo al pagar con tu Tarjeta de Crédito Banco BICE. Se aplicará el descuento al seleccionar el medio de pago y seleccionar tu cupón a utilizar. Si no ves el descuento aplicado es por que ese local no apl",
-   "pct": 30,
-   "rubro": "delivery",
-   "dias": null,
-   "tarjetas": [
-    "Tarjeta de crédito BICE"
-   ],
-   "vigencia_hasta": "2027-01-01",
-   "url": "https://banco.bice.cl/personas/beneficios/pedidosya",
-   "fuente": "https://banco.bice.cl/personas/beneficios/pedidosya"
-  },
-  {
    "comercio": "Plant Me",
    "titulo": "Plant Me",
    "descripcion": "Personas Beneficios BICE Plant Me Plant Me Shopping Fecha límite: Hasta 31 de Diciembre de 2027 ¿Dónde?: Tienda Online - Presencial Visítanos en: Dirección General Obrien 2244, Vitacura. Ciudades Online - RM Ir a sitio web Descripción del beneficio: 20% de dcto. en compras en tienda online y físicas, los días martes y viernes. Pagando con tus Tarjetas Banco BICE. PlantMe es una empresa líder en Chile en la venta de plantas de interior y exterior, que nace con la misión de darle vida a los ambientes, trayendo lo mejor de la naturaleza a hogares, lugares de trabajo y espacios personales. Encuént",
@@ -780,20 +751,6 @@
    "vigencia_hasta": "2027-12-31",
    "url": "https://banco.bice.cl/personas/beneficios/pucon-chile-rafting",
    "fuente": "https://banco.bice.cl/personas/beneficios/pucon-chile-rafting"
-  },
-  {
-   "comercio": "Rappi",
-   "titulo": "Rappi",
-   "descripcion": "Personas Beneficios BICE Rappi Rappi Delivery Fecha límite: Hasta 01 de Enero de 2027 ¿Dónde?: Online Visítanos en: Ciudades Online Ir a sitio web Descripción del beneficio: Exclusivo con tu Tarjeta de Crédito BICE 1 cupón de 30% de dcto. en toda la App de Rappi Cupón: BSRAPPI127 Tope de dcto: $6.000, disponible para 1 pedido. Hasta agotar fondo promocional. Encuentra tu comida favorita en Rappi y te llevamos tu pedido a donde estés. ¡Pide ahora! Rappi se encarga automáticamente de mostrarte las tiendas que te quedan más cercanas. Tu salud es lo primero. Envío gratis en Farmacias. Entrega sin ",
-   "pct": 30,
-   "rubro": "delivery",
-   "dias": null,
-   "tarjetas": [
-    "Tarjeta de crédito BICE"
-   ],
-   "vigencia_hasta": "2027-01-01",
-   "url": "https://banco.bice.cl/personas/beneficios/rappi-bice",
-   "fuente": "https://banco.bice.cl/personas/beneficios/rappi-bice"
   },
   {
    "comercio": "Samsonite",
