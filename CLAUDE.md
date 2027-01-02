@@ -32,6 +32,9 @@ El README explica cómo usar el proyecto; este archivo explica **por qué** est�
 - Secretos en GitHub: `MAKE_WEBHOOK_URL` (en uso), `IG_TOKEN` y `GH_PAT` (alternativa con API propia, sin
   configurar: Meta for Developers no enviaba el SMS). **Nunca** escribir claves ni el webhook en archivos.
 - El día 1 GitHub a veces atrasa la actualización programada: si falta, lanzarla a mano (`actualizar.yml`).
+- **Reintento diario de BancoEstado** (pedido del dueño, ene-2027): retira el mes anterior y demora en cargar el nuevo. Si
+  tras la actualización del mes tiene menos de 40 vigentes (`MINIMO_VIGENTES` en `scraper/pendientes.py`), la tarea de las
+  9:00 vuelve a leer solo ese banco cada día hasta que esté completo.
 - El día 1 hay una segunda actualización por la tarde (19:37 UTC): algunos bancos cargan el mes nuevo tarde
   (Cencosud dic-2026: en la primera lectura solo tenía 11 de 40). Antes de publicar el día 2, revisar que
   ningún banco tenga muchos menos descuentos que el mes anterior.

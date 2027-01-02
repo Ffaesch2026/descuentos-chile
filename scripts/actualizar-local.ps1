@@ -27,8 +27,9 @@ function Invoke-Git { & git.exe -C $Repo @args; if ($LASTEXITCODE -ne 0) { throw
 function Leer-Bancos {
     Push-Location $Repo
     # BICE (sitio oficial, navegador visible): beneficios fuera de restaurantes. Si falla, se sigue igual.
+    # En los reintentos diarios no se vuelve a leer.
     $ErrorActionPreference = "Continue"
-    & $Python -m scraper.bice_sitio 2>&1 | ForEach-Object { Escribir $_ }
+    if (-not $Reintento) { & $Python -m scraper.bice_sitio 2>&1 | ForEach-Object { Escribir $_ } }
     # Python escribe avisos en stderr; no deben detener el script
     $ErrorActionPreference = "Continue"
     try {
@@ -37,26 +38,45 @@ function Leer-Bancos {
     } finally { Pop-Location }
 }
 
+# Bancos que aún no cargan los descuentos del mes (scraper/pendientes.py)
+function Obtener-Pendientes {
+    Push-Location $Repo
+    try {
+        $texto = & $Python -m scraper.pendientes
+        if ($LASTEXITCODE -ne 0) { throw "scraper.pendientes terminó con código $LASTEXITCODE" }
+    } finally { Pop-Location }
+    return @("$texto" -split " " | Where-Object { $_ })
+}
+
+$Reintento = $false
 $Marca = Join-Path $Repo "scripts\ultima-actualizacion.txt"
 
 try {
     # La tarea corre todos los días, pero solo actualiza una vez al mes: el día 1, o el primer día
-    # que el computador esté encendido si ese mes todavía no se ha actualizado
-    if (-not $Forzar -and (Test-Path $Marca)) {
-        $ultima = [datetime]::ParseExact((Get-Content $Marca -Raw).Trim(), "yyyy-MM-dd", $null)
-        $hoy = (Get-Date).Date
-        if ($ultima.Year -eq $hoy.Year -and $ultima.Month -eq $hoy.Month) {
-            Escribir "Última actualización: $($ultima.ToString('yyyy-MM-dd')). La próxima es el día 1 del mes siguiente."
-            exit 0
-        }
-    }
+    # que el computador esté encendido si ese mes todavía no se ha actualizado. Si después de eso algún
+    # banco aún no carga el mes (BancoEstado a veces demora), se vuelve a leer solo ese banco cada día
     if (-not (Test-Path $Python)) { throw "No existe $Python. Ejecuta primero scripts\instalar-tarea.ps1" }
-    Escribir "Inicio: $($Bancos -join ', ')"
 
     # Partir siempre desde la última versión publicada
     Invoke-Git fetch --quiet origin main
     Invoke-Git checkout --quiet main
     Invoke-Git reset --quiet --hard origin/main
+
+    if (-not $Forzar -and (Test-Path $Marca)) {
+        $ultima = [datetime]::ParseExact((Get-Content $Marca -Raw).Trim(), "yyyy-MM-dd", $null)
+        $hoy = (Get-Date).Date
+        if ($ultima.Year -eq $hoy.Year -and $ultima.Month -eq $hoy.Month) {
+            $pendientes = @(Obtener-Pendientes)
+            if ($pendientes.Count -eq 0) {
+                Escribir "Última actualización: $($ultima.ToString('yyyy-MM-dd')). La próxima es el día 1 del mes siguiente."
+                exit 0
+            }
+            $Reintento = $true
+            $Bancos = $pendientes
+            Escribir "Aún no cargan los descuentos del mes: $($Bancos -join ', '). Se vuelven a leer."
+        }
+    }
+    Escribir "Inicio: $($Bancos -join ', ')"
 
     for ($intento = 1; $intento -le 2; $intento++) {
         Leer-Bancos
@@ -73,6 +93,8 @@ try {
         if ($intento -eq 2) { throw "No se pudo subir después de 2 intentos" }
     }
     Set-Content -Path $Marca -Value (Get-Date -Format "yyyy-MM-dd") -Encoding ASCII
+    $faltan = @(Obtener-Pendientes)
+    if ($faltan.Count -gt 0) { Escribir "Todavía con pocos descuentos vigentes: $($faltan -join ', '). Se reintenta mañana a las 9:00." }
     Escribir "Fin."
 } catch {
     Escribir "ERROR: $_"
